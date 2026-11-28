@@ -1723,3 +1723,23 @@ Patched copy of `../originals/sahrani-plus/cfgweather.xml` (sha256 `75ecbe23571c
 | 5 | lightning from 0.7 overcast, every 20 s | Boss chose Nasdara-style weather (2026-11-28 02:03); values from Bohemia's dayzOffline.nasdara/cfgweather.xml; file stays enabled |
 
 Master sha256 `786045978885`. Verification: passed.
+
+## furniture_types.xml
+
+Patched copy of `../originals/sahrani-plus/CustomTypes/OH_Mods/furniture_types.xml` (sha256 `4e6cd5100af4`) → `mpmissions/dayzOffline.SahraniPlus/CustomTypes/OH_Mods/furniture_types.xml`.
+
+| # | Change | Why |
+|---|---|---|
+| 1 | commented out 28 types: OH_BunkerLamp, OH_BunkerLamp_all_light, OH_BunkerLampGreen, OH_chemlight, OH_chemlight_red, OH_chemlight_blue, OH_chemlight_yellow, OH_chemlight2, OH_chemlight_all_light, OH_chemlight2_all_light, OH_chemlight_red_all_light, OH_chemlight_blue_all_light, OH_chemlight_yellow_all_light, OH_GasLamp, OH_gerlyanda_static, OH_lamp_wall_statick, OH_lamp_wall_statick_all_light, OH_large_trash_box, OH_military_box_big_model_two_events, OH_military_haarbig_box_events, OH_old_sink, OH_OldLamp, OH_OldLamp_all_light, OH_Plastic_Water_Tank, OH_sink, OH_sink_2, OH_street_Lamp_pole, OH_street_Lamp_pole_1 | CE logs 'does not exist' for these on the 11/28 boots: the classes are not in the current OH build. Commented out to quiet the log (Boss, 2026-11-28 14:36) |
+
+Master sha256 `1228f1c9122f`. Verification: passed.
+
+## OH_Clothing_types.xml
+
+Patched copy of `../originals/sahrani-plus/CustomTypes/OH_Mods/OH_Clothing_types.xml` (sha256 `a23e8271f6c9`) → `mpmissions/dayzOffline.SahraniPlus/CustomTypes/OH_Mods/OH_Clothing_types.xml`.
+
+| # | Change | Why |
+|---|---|---|
+| 1 | commented out 7 types: OH_double_Armband_Blue, OH_double_Armband_Green, OH_double_Armband_Orange, OH_double_Armband_Pink, OH_double_Armband_Red, OH_double_Armband_White, OH_double_Armband_Yellow | CE logs 'does not exist' for these on the 11/28 boots: the classes are not in the current OH build. Commented out to quiet the log (Boss, 2026-11-28 14:36) |
+
+Master sha256 `d6f8c3c96c59`. Verification: passed.

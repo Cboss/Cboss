@@ -39,6 +39,10 @@ Recipe (paths are relative to the recipe file):
     A patch edit with "replace_all": N replaces every occurrence of "find"
     and stops the build unless there are exactly N.
 
+    A patch edit {"comment_types": ["Name", ...], "why": "..."} wraps each
+    whole <type name="Name">...</type> block in a comment; each must occur once.
+    Optional "label" text goes at the start of each comment.
+
     Patch "find" text must occur exactly once in the original. Write line
     breaks as \\n; they are matched against the file's own line endings. If an
     updated original no longer contains the text, the build stops and says
@@ -101,6 +105,32 @@ def patch(step: dict, here: Path) -> tuple[bytes, list[str], list[str]]:
                 problems.append(f"edit {n}: no <{tag}> elements in {step['from']}")
             summary = ed.get("summary") or (
                 f"{', '.join(f'{a} +{d}' for a, d in add.items())} on all {hits} <{tag}>")
+            r.append(f"| {n} | {summary} | {ed.get('why', '')} |")
+            continue
+        if "comment_types" in ed:
+            # Bulk edit: comment out whole <type name="X">...</type> blocks.
+            done, missing = [], []
+            for name in ed["comment_types"]:
+                pat = re.compile(rf'<type\s+name="{re.escape(name)}"\s*>.*?</type>', re.S)
+                found = pat.findall(text)
+                if len(found) != 1:
+                    missing.append(f"{name} ({len(found)} blocks)")
+                    continue
+                block = found[0]
+                # XML comments cannot nest: the author's own <!-- notes --> inside
+                # the block become [notes].
+                inner = re.sub(r"<!--(.*?)-->", r"[\1]", block, flags=re.S)
+                if "--" in inner:
+                    missing.append(f"{name} (block contains '--', cannot comment)")
+                    continue
+                label = ed.get("label")
+                new = f"<!-- {label} {inner} -->" if label else f"<!-- {inner} -->"
+                text = text.replace(block, new, 1)
+                done.append(name)
+            if missing:
+                problems.append(f"edit {n}: expected exactly one <type> block for "
+                                f"{', '.join(missing)} in {step['from']}")
+            summary = ed.get("summary") or f"commented out {len(done)} types: {', '.join(done)}"
             r.append(f"| {n} | {summary} | {ed.get('why', '')} |")
             continue
         find = ed["find"].replace("\n", nl)
