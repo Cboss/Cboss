@@ -1,0 +1,693 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+
+<spawnabletypes>
+	<!--
+	TIER 1 - NO KEY 
+	___________________________________________________
+	HM_Mystery_Box_Food
+	HM_Mystery_Box_Meds
+	HM_Mystery_Box_Ammo
+	HM_Mystery_Box_Clothes
+	HM_Mystery_Box_Tools
+	HM_Mystery_Box_BaseBuild
+	HM_Mystery_Box_Weapons
+	HM_Mystery_Box_Misc
+	HM_LC_Stash
+
+	TIER 1 - KEY
+	_______________________
+	SA_Loot_Chest_GREEN
+	SA_Loot_CaseA   <- TIER 2 WEAPONS
+
+	TIER 1 - SCIFI CRATE - GREEN
+	_______________________
+	SCIFI_Crate_Tier_1
+
+
+	TIER 2 - TOOL NEEDED
+	__________________________________________________
+	BRDK_SimpleLootbox
+	BRDK_SimpleLootbox_2
+	BRDK_SimpleLootbox_3
+
+	TIER 2 - SCIFI CRATE - BLUE
+	_______________________
+	SCIFI_Crate_Tier_2
+
+	TIER 2 - KEY
+	_______________________
+	SA_Loot_Chest_BLUE
+	SA_Loot_CaseB  <- TIER 3 WEAPONS
+
+
+	TIER 3 - KEYS AND CARDS NEEDED
+	___________________________________________________
+	HM_LC_Crate_Locked
+	SCIFI_Crate_Tier_3  - YELLOW
+	SA_Loot_Chest_Orange
+	SA_Loot_Chest_Yellow
+	SA_Loot_CaseC  <- TIER 3 WeAPONS
+	
+
+	TIER 4 - KEYS AND CARDS NEEDED
+	__________________________________________________
+	SCIFI_Crate_Tier_4
+	SA_Loot_Chest_Red
+	HM_LC_Safe_Locked
+	SA_Loot_CaseD
+	
+	-->
+
+	<!-- TIER 1 Mystery Crates | FOOD | MEDS | AMMO | CLOTHES | TOOLS  | Weapons | BASE BUILD | MISC -->
+	<!-- TIER 1 HAS NO TOOLS NEEDED TO OPEN -->
+
+	<!-- Tier 1 FOOD -->
+	<type name="HM_Mystery_Box_Food">
+		<cargo preset="Food_Tier1" />
+	</type>
+	<!-- Tier 1 MEDS -->
+	<type name="HM_Mystery_Box_Meds">
+		<cargo preset="Medical_Tier1" />
+	</type>
+	<!-- Tier 1 AMMO -->
+	<type name="HM_Mystery_Box_Ammo">
+		<cargo preset="Ammo_Tier1" />
+	</type>
+	<!-- Tier 1 CLOTHES -->
+	<type name="HM_Mystery_Box_Clothes">
+		<cargo preset="Clothing_Civi_Tier1" />
+	</type>
+	<!-- Tier 1 TOOLS -->
+	<type name="HM_Mystery_Box_Tools">
+		<cargo preset="Base_Storage_Misc_Tier1" />
+	</type>
+	<!-- Tier 1 BASE BUILD -->
+	<type name="HM_Mystery_Box_BaseBuild">
+		<cargo preset="Base_Storage_Misc_Tier1" />
+	</type>
+	<!-- Tier 1 WEAPONS -->
+	<type name="HM_Mystery_Box_Weapons">
+		<cargo preset="Weapon_Tier1" />
+	</type>
+	<!-- Tier 1 MISC -->
+	<type name="HM_Mystery_Box_Misc">
+		<cargo preset="Mags_Tier1" />
+		<cargo preset="Melee_Tier1" />
+		<cargo preset="Scopes_Tier1" />
+	</type>
+
+	<!-- Tier 1 -->
+	<type name="HM_LC_Stash">
+		<attachments preset="Mags_Tier1" />
+		<!-- -->
+		<attachments preset="Attachments_Tier2" />
+		<!-- -->
+		<attachments preset="Clothing_Civi_Tier1" />
+		<!-- -->
+		<attachments preset="Melee_Tier1" />
+		<!-- -->
+		<attachments preset="Scopes_Tier1" />
+		<!-- -->
+		<attachments preset="Base_Storage_Misc_Tier1" />
+		<!-- -->
+		<cargo preset="Ammo_Tier1" />
+		<!-- -->
+		<cargo preset="Food_Tier1" />
+		<!-- -->
+		<cargo preset="Medical_Tier1" />
+		<!-- -->
+		<cargo preset="Base_Storage_Misc_Tier1" />
+	</type>
+	<!-- <type name="SA_Loot_CaseA">
+		<attachments preset="Weapon_Tier2" />
+		
+		<attachments preset="Mags_Tier1" />
+		<attachments preset="Mags_Tier1" />
+		
+		<attachments preset="Attachments_Tier2" />
+		<attachments preset="Attachments_Tier2" />
+		
+		<attachments preset="Scopes_Tier1" />
+		
+	</type> -->
+
+	<!-- Tier 1  SCIFI CRATE GREEN -->
+	<type name="SCIFI_Crate_Tier_1">
+		<attachments preset="Weapon_Tier1" />
+		<!-- -->
+		<attachments preset="Mags_Tier1" />
+		<!-- -->
+		<attachments preset="Attachments_Tier2" />
+		<!-- -->
+		<attachments preset="Clothing_Civi_Tier1" />
+		<!-- -->
+		<attachments preset="Clothing_Military_Tier1" />
+		<!-- -->
+		<attachments preset="Melee_Tier1" />
+		<!-- -->
+		<attachments preset="Scopes_Tier1" />
+		<!-- -->
+		<attachments preset="Explosives_Tier1" />
+		<!-- -->
+		<attachments preset="Base_Storage_Misc_Tier1" />
+		<!-- -->
+		<cargo preset="Ammo_Tier1" />
+		<!-- -->
+		<cargo preset="Food_Tier1" />
+		<!-- -->
+		<cargo preset="Medical_Tier1" />
+		<!-- -->
+		<cargo preset="Base_Storage_Misc_Tier1" />
+	</type>
+
+	<!-- Tier 1  LOOT CHEST GREEN -->
+	<type name="SA_Loot_Chest_GREEN">
+		<attachments preset="Weapon_Tier1" />
+		<!-- -->
+		<attachments preset="Mags_Tier1" />
+		<!-- -->
+		<attachments preset="Attachments_Tier2" />
+		<!-- -->
+		<attachments preset="Clothing_Civi_Tier1" />
+		<!-- -->
+		<attachments preset="Clothing_Military_Tier1" />
+		<!-- -->
+		<attachments preset="Melee_Tier1" />
+		<!-- -->
+		<attachments preset="Scopes_Tier1" />
+		<!-- -->
+		<attachments preset="Explosives_Tier1" />
+		<!-- -->
+		<attachments preset="Base_Storage_Misc_Tier1" />
+		<!-- -->
+		<cargo preset="Ammo_Tier1" />
+		<!-- -->
+		<cargo preset="Food_Tier1" />
+		<!-- -->
+		<cargo preset="Medical_Tier1" />
+		<!-- -->
+		<cargo preset="Base_Storage_Misc_Tier1" />
+	</type>
+
+	<!-- TIER 2 SIMPLE LOOT BOXES | ALL CATEGORIES -->
+	<!-- TIER 2 HAS TOOLS NEEDED TO OPEN | CROWBAR | HAMMER | ETC. -->
+
+	<!-- Tier 2 -->
+	<type name="BRDK_SimpleLootbox">
+		<attachments preset="Weapon_Tier2" />
+		<!-- -->
+		<attachments preset="Mags_Tier2" />
+		<!-- -->
+		<attachments preset="Attachments_Tier2" />
+		<!-- -->
+		<attachments preset="Clothing_Civi_Tier2" />
+		<!-- -->
+		<attachments preset="Clothing_Military_Tier2" />
+		<!-- -->
+		<attachments preset="Melee_Tier2" />
+		<!-- -->
+		<attachments preset="Scopes_Tier2" />
+		<!-- -->
+		<attachments preset="Explosives_Tier2" />
+		<!-- -->
+		<attachments preset="Base_Storage_Misc_Tier2" />
+		<!-- -->
+		<cargo preset="Ammo_Tier2" />
+		<!-- -->
+		<cargo preset="Food_Tier2" />
+		<!-- -->
+		<cargo preset="Medical_Tier2" />
+		<!-- -->
+		<cargo preset="Base_Storage_Misc_Tier2" />
+	</type>
+
+	<type name="BRDK_SimpleLootbox_2">
+		<attachments preset="Weapon_Tier2" />
+		<!-- -->
+		<attachments preset="Mags_Tier2" />
+		<!-- -->
+		<attachments preset="Attachments_Tier2" />
+		<!-- -->
+		<attachments preset="Clothing_Civi_Tier2" />
+		<!-- -->
+		<attachments preset="Clothing_Military_Tier2" />
+		<!-- -->
+		<attachments preset="Melee_Tier2" />
+		<!-- -->
+		<attachments preset="Scopes_Tier2" />
+		<!-- -->
+		<attachments preset="Explosives_Tier2" />
+		<!-- -->
+		<attachments preset="Base_Storage_Misc_Tier2" />
+		<!-- -->
+		<cargo preset="Ammo_Tier2" />
+		<!-- -->
+		<cargo preset="Food_Tier2" />
+		<!-- -->
+		<cargo preset="Medical_Tier2" />
+		<!-- -->
+		<cargo preset="Base_Storage_Misc_Tier2" />
+	</type>
+
+	<type name="BRDK_SimpleLootbox_3">
+		<attachments preset="Weapon_Tier2" />
+		<!-- -->
+		<attachments preset="Mags_Tier2" />
+		<!-- -->
+		<attachments preset="Attachments_Tier2" />
+		<!-- -->
+		<attachments preset="Clothing_Civi_Tier2" />
+		<!-- -->
+		<attachments preset="Clothing_Military_Tier2" />
+		<!-- -->
+		<attachments preset="Melee_Tier2" />
+		<!-- -->
+		<attachments preset="Scopes_Tier2" />
+		<!-- -->
+		<attachments preset="Explosives_Tier2" />
+		<!-- -->
+		<attachments preset="Base_Storage_Misc_Tier2" />
+		<!-- -->
+		<cargo preset="Ammo_Tier2" />
+		<!-- -->
+		<cargo preset="Food_Tier2" />
+		<!-- -->
+		<cargo preset="Medical_Tier2" />
+		<!-- -->
+		<cargo preset="Base_Storage_Misc_Tier2" />
+	</type>
+
+	<!-- <type name="SA_Loot_CaseB">
+		<attachments preset="Weapon_Tier2" />
+		
+		<attachments preset="Attachments_Tier2" />
+		
+		<attachments preset="Scopes_Tier2" />
+		
+		<cargo preset="Mags_Tier2" />
+		
+	</type> -->
+
+	<type name="SA_Loot_Chest_Blue">
+		<attachments preset="Weapon_Tier2" />
+		<!-- -->
+		<attachments preset="Mags_Tier2" />
+		<!-- -->
+		<attachments preset="Clothing_Military_Tier2" />
+		<!-- -->
+		<attachments preset="Melee_Tier2" />
+		<!-- -->
+		<attachments preset="Scopes_Tier2" />
+		<!-- -->
+		<attachments preset="Explosives_Tier2" />
+		<!-- -->
+		<cargo preset="Ammo_Tier1" />
+		<cargo preset="Keys" />
+	</type>
+
+	<type name="SCIFI_Crate_Tier_2">
+		<attachments preset="Weapon_Tier2" />
+		<!-- -->
+		<attachments preset="Mags_Tier2" />
+		<!-- -->
+		<attachments preset="Attachments_Tier2" />
+		<!-- -->
+		<attachments preset="Clothing_Civi_Tier2" />
+		<!-- -->
+		<attachments preset="Clothing_Military_Tier2" />
+		<!-- -->
+		<attachments preset="Melee_Tier2" />
+		<!-- -->
+		<attachments preset="Scopes_Tier2" />
+		<!-- -->
+		<attachments preset="Explosives_Tier2" />
+		<!-- -->
+		<attachments preset="Base_Storage_Misc_Tier2" />
+		<!-- -->
+		<cargo preset="Ammo_Tier2" />
+		<!-- -->
+		<cargo preset="Food_Tier2" />
+		<!-- -->
+		<cargo preset="Medical_Tier2" />
+		<!-- -->
+		<cargo preset="Base_Storage_Misc_Tier2" />
+		<cargo preset="Keys" />
+	</type>
+	
+	<!-- TIER 3 LOCKED LOOT CHESTS | ALL CATEGORIES -->
+	<!-- TIER 3 HAS KEYS NEEDED TO OPEN | ORANGE | YELLOW | KEY. -->
+
+	<!-- Tier 3 -->
+	<type name="SCIFI_Crate_Tier_3">
+		<attachments preset="Weapon_Tier3" />
+		<!-- -->
+		<attachments preset="Mags_Tier3" />
+		<attachments preset="Mags_Tier3" />
+		<!-- -->
+		<attachments preset="Attachments_Tier3" />
+		<attachments preset="Attachments_Tier3" />
+		<!-- -->
+		<attachments preset="Clothing_Military_Tier3" />
+		<attachments preset="Clothing_Military_Tier3" />
+		<!-- -->
+		<attachments preset="NVG_TAC" />
+		<!-- -->
+		<attachments preset="Scopes_Tier3" />
+		<!-- -->
+		<attachments preset="Explosives_Tier3" />
+		<!-- -->
+		<cargo preset="Ammo_Tier3" />
+		<cargo preset="Ammo_Tier3" />
+		<cargo preset="Ammo_Tier3" />
+		<!-- -->
+		<cargo preset="Food_Tier3" />
+		<cargo preset="Food_Tier3" />
+		<!-- -->
+		<cargo preset="Medical_Tier3" />
+		<cargo preset="Medical_Tier3" />
+		<!-- -->
+		<cargo preset="Base_Storage_Misc_Tier3" />
+		<cargo preset="Base_Storage_Misc_Tier3" />
+		<cargo preset="Keys" />
+	</type>
+
+	<!-- Tier 3 -->
+	<type name="HM_LC_Crate_Locked">
+		<attachments preset="Weapon_Tier3" />
+		<!-- -->
+		<attachments preset="Mags_Tier3" />
+		<attachments preset="Mags_Tier3" />
+		<!-- -->
+		<attachments preset="Attachments_Tier3" />
+		<attachments preset="Attachments_Tier3" />
+		<!-- -->
+		<attachments preset="Clothing_Military_Tier3" />
+		<attachments preset="Clothing_Military_Tier3" />
+		<!-- -->
+		<attachments preset="NVG_TAC" />
+		<!-- -->
+		<attachments preset="Scopes_Tier3" />
+		<!-- -->
+		<attachments preset="Explosives_Tier3" />
+		<!-- -->
+		<cargo preset="Ammo_Tier3" />
+		<cargo preset="Ammo_Tier3" />
+		<cargo preset="Ammo_Tier3" />
+		<!-- -->
+		<cargo preset="Food_Tier3" />
+		<cargo preset="Food_Tier3" />
+		<!-- -->
+		<cargo preset="Medical_Tier3" />
+		<cargo preset="Medical_Tier3" />
+		<!-- -->
+		<cargo preset="Base_Storage_Misc_Tier3" />
+		<cargo preset="Base_Storage_Misc_Tier3" />
+		<cargo preset="Keys" />
+	</type>
+
+	<!-- Tier 3 -->
+	<type name="SA_Loot_Chest_Orange">
+		<attachments preset="Weapon_Tier3" />
+		<!-- -->
+		<attachments preset="Mags_Tier3" />
+		<attachments preset="Mags_Tier3" />
+		<!-- -->
+		<attachments preset="Attachments_Tier3" />
+		<attachments preset="Attachments_Tier3" />
+		<!-- -->
+		<attachments preset="Clothing_Military_Tier3" />
+		<attachments preset="Clothing_Military_Tier3" />
+		<!-- -->
+		<attachments preset="NVG_TAC" />
+		<!-- -->
+		<attachments preset="Explosives_Tier3" />
+		<!-- -->
+		<cargo preset="Ammo_Tier3" />
+		<cargo preset="Ammo_Tier3" />
+		<cargo preset="Ammo_Tier3" />
+		<!-- -->
+		<cargo preset="Food_Tier3" />
+		<cargo preset="Food_Tier3" />
+		<!-- -->
+		<cargo preset="Medical_Tier3" />
+		<cargo preset="Medical_Tier3" />
+		<!-- -->
+		<cargo preset="Base_Storage_Misc_Tier3" />
+		<cargo preset="Base_Storage_Misc_Tier3" />
+		<cargo preset="Keys" />
+	</type>
+
+	<!-- Tier 3 -->
+	<type name="SA_Loot_Chest_Yellow">
+		<attachments preset="Weapon_Tier3" />
+		<!-- -->
+		<attachments preset="Mags_Tier3" />
+		<attachments preset="Mags_Tier3" />
+		<!-- -->
+		<attachments preset="Attachments_Tier3" />
+		<attachments preset="Attachments_Tier3" />
+		<!-- -->
+		<attachments preset="Clothing_Military_Tier3" />
+		<attachments preset="Clothing_Military_Tier3" />
+		<!-- -->
+		<attachments preset="Scopes_Tier3" />
+		<!-- -->
+		<attachments preset="Explosives_Tier3" />
+		<!-- -->
+		<cargo preset="Ammo_Tier3" />
+		<cargo preset="Ammo_Tier3" />
+		<cargo preset="Ammo_Tier3" />
+		<!-- -->
+		<cargo preset="Food_Tier3" />
+		<cargo preset="Food_Tier3" />
+		<!-- -->
+		<cargo preset="Medical_Tier3" />
+		<cargo preset="Medical_Tier3" />
+		<!-- -->
+		<cargo preset="Base_Storage_Misc_Tier3" />
+		<cargo preset="Base_Storage_Misc_Tier3" />
+		<cargo preset="Keys" />
+	</type>
+
+	<!-- <type name="SA_Loot_CaseC">
+		<attachments preset="Weapon_Tier3" />
+		
+		<attachments preset="Attachments_Tier3" />
+		
+		<attachments preset="Scopes_Tier3" />
+		
+		<cargo preset="Mags_Tier3" />
+		
+	</type> -->
+
+	<!-- TIER 4 LOCKED LOOT CHESTS | ALL CATEGORIES -->
+	<!-- TIER 4 HAS KEYS NEEDED TO OPEN | RED | SAFE  -->
+	
+	<!-- Tier 4 -->
+	<type name="SCIFI_Crate_Tier_4">
+		<attachments preset="Weapon_Tier4" />
+		<attachments preset="Weapon_Rare" />
+		<!-- -->
+		<attachments preset="Mags_Tier4" />
+		<attachments preset="Mags_Rare" />
+		<!-- -->
+		<attachments preset="Attachments_Tier4" />
+		<attachments preset="Attachments_Tier4" />
+		<!-- -->
+		<attachments preset="Clothing_Military_Tier4" />
+		<attachments preset="Clothing_Military_Tier4" />
+		<!-- -->
+		<attachments preset="NVG_TAC" />
+		<!-- -->
+		<attachments preset="Scopes_Tier4" />
+		<!-- -->
+		<attachments preset="Explosives_Tier4" />
+		<!-- -->
+		<cargo preset="Mags_Tier4" />
+		<cargo preset="Mags_Tier4" />
+		<!-- -->
+		<cargo preset="Ammo_Tier4" />
+		<cargo preset="Ammo_Tier4" />
+		<cargo preset="Ammo_Tier4" />
+		<!-- -->
+		<cargo preset="Food_Tier4" />
+		<cargo preset="Food_Tier4" />
+		<!-- -->
+		<cargo preset="Medical_Tier4" />
+		<cargo preset="Medical_Tier4" />
+		<!-- -->
+		<cargo preset="Base_Storage_Misc_Tier4" />
+		<cargo preset="Base_Storage_Misc_Tier4" />
+		<cargo preset="Keys" />
+	</type>
+
+	<!-- Tier 4 -->
+	<type name="SA_Loot_Chest_Red">
+		<attachments preset="Weapon_Tier4" />
+		<attachments preset="Weapon_Tier4" />
+		<!-- -->
+		<attachments preset="Mags_Tier4" />
+		<attachments preset="Mags_Tier4" />
+		<!-- -->
+		<attachments preset="Attachments_Tier4" />
+		<attachments preset="Attachments_Tier4" />
+		<!-- -->
+		<attachments preset="Clothing_Military_Tier4" />
+		<attachments preset="Clothing_Military_Tier4" />
+		<!-- -->
+		<attachments preset="NVG_TAC" />
+		<!-- -->
+		<attachments preset="Scopes_Tier4" />
+		<!-- -->
+		<attachments preset="Explosives_Tier4" />
+		<!-- -->
+		<cargo preset="Mags_Tier4" />
+		<cargo preset="Mags_Tier4" />
+		<!-- -->
+		<cargo preset="Ammo_Tier4" />
+		<cargo preset="Ammo_Tier4" />
+		<cargo preset="Ammo_Tier4" />
+		<!-- -->
+		<cargo preset="Food_Tier4" />
+		<cargo preset="Food_Tier4" />
+		<!-- -->
+		<cargo preset="Medical_Tier4" />
+		<cargo preset="Medical_Tier4" />
+		<!-- -->
+		<cargo preset="Base_Storage_Misc_Tier4" />
+		<cargo preset="Base_Storage_Misc_Tier4" />
+		<cargo preset="Keys" />
+	</type>
+
+	<!-- Tier 4 -->
+	<type name="HM_LC_Safe_Locked">
+		<attachments preset="Weapon_Tier4" />
+		<attachments preset="Weapon_Tier4" />
+		<!-- -->
+		<attachments preset="Mags_Tier4" />
+		<attachments preset="Mags_Tier4" />
+		<!-- -->
+		<attachments preset="Attachments_Tier4" />
+		<attachments preset="Attachments_Tier4" />
+		<!-- -->
+		<attachments preset="Clothing_Military_Tier4" />
+		<attachments preset="Clothing_Military_Tier4" />
+		<!-- -->
+		<attachments preset="NVG_TAC" />
+		<!-- -->
+		<attachments preset="Scopes_Tier4" />
+		<!-- -->
+		<attachments preset="Explosives_Tier4" />
+		<!-- -->
+		<cargo preset="Mags_Tier4" />
+		<cargo preset="Mags_Tier4" />
+		<!-- -->
+		<cargo preset="Ammo_Tier4" />
+		<cargo preset="Ammo_Tier4" />
+		<cargo preset="Ammo_Tier4" />
+		<!-- -->
+		<cargo preset="Food_Tier4" />
+		<cargo preset="Food_Tier4" />
+		<!-- -->
+		<cargo preset="Medical_Tier4" />
+		<cargo preset="Medical_Tier4" />
+		<!-- -->
+		<cargo preset="Base_Storage_Misc_Tier4" />
+		<cargo preset="Base_Storage_Misc_Tier4" />
+		<cargo preset="Keys" />
+	</type>
+
+	<!-- <type name="SA_Loot_CaseD">
+		<attachments preset="Weapon_Tier4" />
+		
+		<attachments preset="Attachments_Tier4" />
+		
+		<attachments preset="Scopes_Tier4" />
+		
+		<cargo preset="Mags_Tier4" />
+		
+	</type> -->
+	
+	
+	<!-- V2 Tier 2 -->
+	<!--
+	<type name="TYPE_NAME_HEAR">
+		<attachments chance="1.00">
+			<item name="Winchester70_Black" chance="0.34"/>
+			<item name="Winchester70_Green" chance="0.33"/>
+			<item name="Winchester70" chance="0.33"/>
+		</attachments>
+		<attachments chance="1.00">
+			<item name="CZ550" chance="1.00" />
+		</attachments>
+		<attachments chance="1.00">
+			<item name="Mag_CZ550_10Rnd" chance="1.00" />
+		</attachments>
+		<attachments chance="1.00">
+			<item name="HuntingOptic" chance="1.00" />
+		</attachments>
+		<attachments chance="1.00">
+			<item name="HuntingOptic" chance="1.00" />
+		</attachments>
+		<attachments chance="1.00">
+			<item name="Mag_CZ550_10Rnd" chance="1.00" />
+		</attachments>
+		
+		<attachments chance="1.00">
+			<item name="HuntingJacket_Spring" chance="1.00" />
+		</attachments>
+		<attachments chance="1.00">
+			<item name="HunterPants_Spring" chance="1.00" />
+		</attachments>
+		<attachments chance="1.00">
+			<item name="Shemag_Brown" chance="1.00" />
+		</attachments>
+		<attachments chance="1.00">
+			<item name="HuntingBag" chance="1.00" />
+		</attachments>
+		<attachments chance="1.00">
+			<item name="PaddedGloves_Brown" chance="1.00" />
+		</attachments>
+		<attachments chance="1.00">
+			<item name="HikingBoots_Black" chance="1.00" />
+		</attachments>
+		
+		<cargo chance="1.00">
+			<item name="Mag_CZ550_10Rnd" chance="1.00" />
+		</cargo>
+		<cargo chance="1.00">
+			<item name="Mag_CZ550_10Rnd" chance="1.00" />
+		</cargo>
+		<cargo chance="1.00">
+			<item name="AmmoBox_308Win_20Rnd" chance="1.00" />
+		</cargo>
+		<cargo chance="1.00">
+			<item name="AmmoBox_308Win_20Rnd" chance="1.00" />
+		</cargo>
+		<cargo chance="1.00">
+			<item name="AmmoBox_308Win_20Rnd" chance="1.00" />
+		</cargo>
+		
+		<cargo chance="1.00">
+			<item name="AmmoBox_762x54_20Rnd" chance="1.00" />
+		</cargo>
+		<cargo chance="1.00">
+			<item name="AmmoBox_762x54_20Rnd" chance="1.00" />
+		</cargo>
+		<cargo chance="1.00">
+			<item name="AmmoBox_762x54_20Rnd" chance="1.00" />
+		</cargo>
+		
+		<cargo preset="Food_Tier2" />
+		<cargo preset="Food_Tier2" />
+		<cargo preset="Food_Tier2" />
+		
+		<cargo preset="Medical_Tier2" />
+		<cargo preset="Medical_Tier2" />
+		<cargo preset="Medical_Tier2" />
+		
+		<cargo preset="Base_Storage_Misc_Tier2" />
+		<cargo preset="Base_Storage_Misc_Tier2" />
+	</type>
+	-->
+</spawnabletypes>
