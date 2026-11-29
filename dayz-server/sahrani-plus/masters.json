@@ -586,6 +586,11 @@
           "find": "<var name=\"AnimalMaxCount\" type=\"0\" value=\"300\"/>",
           "replace": "<var name=\"AnimalMaxCount\" type=\"0\" value=\"450\"/>",
           "why": "room for the bigger animal counts (Boss, 2026-11-28 21:54); live since 22:07. ZombieMaxCount stays 1800 for now"
+        },
+        {
+          "find": "<var name=\"ZombieMaxCount\" type=\"0\" value=\"1800\"/>",
+          "replace": "<var name=\"ZombieMaxCount\" type=\"0\" value=\"2100\"/>",
+          "why": "room for the extra military infected without starving towns (2026-11-28 22:11)"
         }
       ]
     },
@@ -652,9 +657,9 @@
     },
     {
       "type": "copy",
-      "from": "../originals/sahrani-plus/env/sheep_goat_territories.xml",
+      "from": "../originals/generated-predator-zones/bighorn_ram_territories.xml",
       "output": "mpmissions/dayzOffline.SahraniPlus/env/bighorn_ram_territories.xml",
-      "why": "BighornRam's own territory file (Boss, 2026-11-27). Zones are a copy of the map's sheep_goat_territories.xml for now, the stopgap it used before; redraw to give BighornRam its own areas"
+      "why": "bighorn ram: own spread-out territories on its own ground, outside the Predator Zone (Boss, 2026-11-28 'spread out the animals')"
     },
     {
       "type": "copy",
@@ -670,33 +675,33 @@
     },
     {
       "type": "copy",
-      "from": "../originals/sahrani-plus/env/wild_boar_territories.xml",
+      "from": "../originals/generated-predator-zones/tapir_territories.xml",
       "output": "mpmissions/dayzOffline.SahraniPlus/env/tapir_territories.xml",
-      "why": "Tapir's own territory file (Boss, 2026-11-27). Zones are a copy of the map's wild_boar_territories.xml for now, the stopgap it used before; redraw to give Tapir its own areas"
+      "why": "tapir: own spread-out territories on its own ground, outside the Predator Zone (Boss, 2026-11-28 'spread out the animals')"
     },
     {
       "type": "copy",
-      "from": "../originals/sahrani-plus/env/roe_deer_territories.xml",
+      "from": "../originals/generated-predator-zones/ostrich_territories.xml",
       "output": "mpmissions/dayzOffline.SahraniPlus/env/ostrich_territories.xml",
-      "why": "Ostrich's own territory file (Boss, 2026-11-27). Zones are a copy of the map's roe_deer_territories.xml for now, the stopgap it used before; redraw to give Ostrich its own areas"
+      "why": "ostrich: own spread-out territories on its own ground, outside the Predator Zone (Boss, 2026-11-28 'spread out the animals')"
     },
     {
       "type": "copy",
-      "from": "../originals/sahrani-plus/env/domestic_animals_territories.xml",
+      "from": "../originals/generated-predator-zones/donkey_territories.xml",
       "output": "mpmissions/dayzOffline.SahraniPlus/env/donkey_territories.xml",
-      "why": "Donkey's own territory file (Boss, 2026-11-27). Zones are a copy of the map's domestic_animals_territories.xml for now, the stopgap it used before; redraw to give Donkey its own areas"
+      "why": "donkey: own spread-out territories on its own ground, outside the Predator Zone (Boss, 2026-11-28 'spread out the animals')"
     },
     {
       "type": "copy",
-      "from": "../originals/sahrani-plus/env/red_deer_territories.xml",
+      "from": "../originals/generated-predator-zones/horse_territories.xml",
       "output": "mpmissions/dayzOffline.SahraniPlus/env/horse_territories.xml",
-      "why": "Horse's own territory file (Boss, 2026-11-27). Zones are a copy of the map's red_deer_territories.xml for now, the stopgap it used before; redraw to give Horse its own areas"
+      "why": "horse: own spread-out territories on its own ground, outside the Predator Zone (Boss, 2026-11-28 'spread out the animals')"
     },
     {
       "type": "copy",
-      "from": "../originals/sahrani-plus/env/roe_deer_territories.xml",
+      "from": "../originals/generated-predator-zones/antelope_territories.xml",
       "output": "mpmissions/dayzOffline.SahraniPlus/env/antelope_territories.xml",
-      "why": "Antelope's own territory file (Boss, 2026-11-27). Zones are a copy of the map's roe_deer_territories.xml for now, the stopgap it used before; redraw to give Antelope its own areas"
+      "why": "antelope: own spread-out territories on its own ground, outside the Predator Zone (Boss, 2026-11-28 'spread out the animals')"
     },
     {
       "type": "copy",
@@ -706,9 +711,9 @@
     },
     {
       "type": "copy",
-      "from": "../originals/sahrani-plus/env/cattle_territories.xml",
+      "from": "../originals/generated-predator-zones/rhinoceros_territories.xml",
       "output": "mpmissions/dayzOffline.SahraniPlus/env/rhinoceros_territories.xml",
-      "why": "Rhinoceros's own territory file (Boss, 2026-11-27). Zones are a copy of the map's cattle_territories.xml for now, the stopgap it used before; redraw to give Rhinoceros its own areas"
+      "why": "rhinoceros: own spread-out territories on its own ground, outside the Predator Zone (Boss, 2026-11-28 'spread out the animals')"
     },
     {
       "type": "patch",
@@ -854,6 +859,15 @@
             "dmax": 2
           },
           "why": "Boss, 2026-11-27: up the zombie counts a little, by 1 or 2. Each zone's dynamic count goes up 1 (min) and 2 (max)"
+        },
+        {
+          "tag": "zone",
+          "add_to_attrs": {
+            "dmin": 2,
+            "dmax": 3
+          },
+          "name_match": "^InfectedArmy",
+          "why": "more dangerous around military bases and airfields (Boss, 2026-11-28 22:10); live 22:11"
         }
       ]
     },

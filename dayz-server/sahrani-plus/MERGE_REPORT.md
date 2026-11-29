@@ -1487,8 +1487,9 @@ Patched copy of `../originals/sahrani-plus/db/globals.xml` (sha256 `83bb76aa9435
 | # | Change | Why |
 |---|---|---|
 | 1 | replaced `<var name="AnimalMaxCount" type="0" value="300"/>` | room for the bigger animal counts (Boss, 2026-11-28 21:54); live since 22:07. ZombieMaxCount stays 1800 for now |
+| 2 | replaced `<var name="ZombieMaxCount" type="0" value="1800"/>` | room for the extra military infected without starving towns (2026-11-28 22:11) |
 
-Master sha256 `e0812e87667e`. Verification: passed.
+Master sha256 `8c7cb8c7e1ac`. Verification: passed.
 
 ## cfgenvironment.xml
 
@@ -1528,7 +1529,7 @@ Unchanged copy of `../originals/predator-zone/leopard_territories.xml` (sha256 `
 
 ## bighorn_ram_territories.xml
 
-Unchanged copy of `../originals/sahrani-plus/env/sheep_goat_territories.xml` (sha256 `e845965d8d1e`). BighornRam's own territory file (Boss, 2026-11-27). Zones are a copy of the map's sheep_goat_territories.xml for now, the stopgap it used before; redraw to give BighornRam its own areas
+Unchanged copy of `../originals/generated-predator-zones/bighorn_ram_territories.xml` (sha256 `3f9070934e64`). bighorn ram: own spread-out territories on its own ground, outside the Predator Zone (Boss, 2026-11-28 'spread out the animals')
 
 ## black_bear_territories.xml
 
@@ -1540,23 +1541,23 @@ Unchanged copy of `../originals/predator-zone/bear_territories.xml` (sha256 `7c6
 
 ## tapir_territories.xml
 
-Unchanged copy of `../originals/sahrani-plus/env/wild_boar_territories.xml` (sha256 `6371bb58dde9`). Tapir's own territory file (Boss, 2026-11-27). Zones are a copy of the map's wild_boar_territories.xml for now, the stopgap it used before; redraw to give Tapir its own areas
+Unchanged copy of `../originals/generated-predator-zones/tapir_territories.xml` (sha256 `d0ac5ac44027`). tapir: own spread-out territories on its own ground, outside the Predator Zone (Boss, 2026-11-28 'spread out the animals')
 
 ## ostrich_territories.xml
 
-Unchanged copy of `../originals/sahrani-plus/env/roe_deer_territories.xml` (sha256 `5640669fcaef`). Ostrich's own territory file (Boss, 2026-11-27). Zones are a copy of the map's roe_deer_territories.xml for now, the stopgap it used before; redraw to give Ostrich its own areas
+Unchanged copy of `../originals/generated-predator-zones/ostrich_territories.xml` (sha256 `2da63d65f640`). ostrich: own spread-out territories on its own ground, outside the Predator Zone (Boss, 2026-11-28 'spread out the animals')
 
 ## donkey_territories.xml
 
-Unchanged copy of `../originals/sahrani-plus/env/domestic_animals_territories.xml` (sha256 `79866942173d`). Donkey's own territory file (Boss, 2026-11-27). Zones are a copy of the map's domestic_animals_territories.xml for now, the stopgap it used before; redraw to give Donkey its own areas
+Unchanged copy of `../originals/generated-predator-zones/donkey_territories.xml` (sha256 `239aabebddf8`). donkey: own spread-out territories on its own ground, outside the Predator Zone (Boss, 2026-11-28 'spread out the animals')
 
 ## horse_territories.xml
 
-Unchanged copy of `../originals/sahrani-plus/env/red_deer_territories.xml` (sha256 `6dae219cdccb`). Horse's own territory file (Boss, 2026-11-27). Zones are a copy of the map's red_deer_territories.xml for now, the stopgap it used before; redraw to give Horse its own areas
+Unchanged copy of `../originals/generated-predator-zones/horse_territories.xml` (sha256 `0570ee4962cf`). horse: own spread-out territories on its own ground, outside the Predator Zone (Boss, 2026-11-28 'spread out the animals')
 
 ## antelope_territories.xml
 
-Unchanged copy of `../originals/sahrani-plus/env/roe_deer_territories.xml` (sha256 `5640669fcaef`). Antelope's own territory file (Boss, 2026-11-27). Zones are a copy of the map's roe_deer_territories.xml for now, the stopgap it used before; redraw to give Antelope its own areas
+Unchanged copy of `../originals/generated-predator-zones/antelope_territories.xml` (sha256 `c292b36cb57e`). antelope: own spread-out territories on its own ground, outside the Predator Zone (Boss, 2026-11-28 'spread out the animals')
 
 ## hippo_territories.xml
 
@@ -1564,7 +1565,7 @@ Unchanged copy of `../originals/sahrani-plus/env/Crocodile_territories.xml` (sha
 
 ## rhinoceros_territories.xml
 
-Unchanged copy of `../originals/sahrani-plus/env/cattle_territories.xml` (sha256 `62c1e5775e35`). Rhinoceros's own territory file (Boss, 2026-11-27). Zones are a copy of the map's cattle_territories.xml for now, the stopgap it used before; redraw to give Rhinoceros its own areas
+Unchanged copy of `../originals/generated-predator-zones/rhinoceros_territories.xml` (sha256 `5b1530f3b3d6`). rhinoceros: own spread-out territories on its own ground, outside the Predator Zone (Boss, 2026-11-28 'spread out the animals')
 
 ## serverDZ.cfg
 
@@ -1641,9 +1642,10 @@ Patched copy of `../originals/sahrani-plus/env/zombie_territories.xml` (sha256 `
 
 | # | Change | Why |
 |---|---|---|
-| 1 | dmin +1, dmax +2 on all 546 <zone> | Boss, 2026-11-27: up the zombie counts a little, by 1 or 2. Each zone's dynamic count goes up 1 (min) and 2 (max) |
+| 1 | dmin +1, dmax +2 on 546 <zone> | Boss, 2026-11-27: up the zombie counts a little, by 1 or 2. Each zone's dynamic count goes up 1 (min) and 2 (max) |
+| 2 | dmin +2, dmax +3 on 143 <zone> named /^InfectedArmy/ | more dangerous around military bases and airfields (Boss, 2026-11-28 22:10); live 22:11 |
 
-Master sha256 `6d6dd6e2a6b3`. Verification: passed.
+Master sha256 `7e2614283f78`. Verification: passed.
 
 ## NM_TYPES.xml
 

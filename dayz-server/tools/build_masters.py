@@ -35,6 +35,7 @@ Recipe (paths are relative to the recipe file):
 
     A patch edit can instead be {"tag": "zone", "add_to_attrs": {"dmin": 1},
     "why": "..."}: add a number to that attribute on every <zone> element.
+    Optional "name_match": a regex; only elements whose name="" matches change.
 
     A patch edit with "replace_all": N replaces every occurrence of "find"
     and stops the build unless there are exactly N.
@@ -92,9 +93,14 @@ def patch(step: dict, here: Path) -> tuple[bytes, list[str], list[str]]:
             tag, add = ed["tag"], ed["add_to_attrs"]
             hits = 0
 
+            only = re.compile(ed["name_match"]) if "name_match" in ed else None
+
             def bump(m: "re.Match[str]") -> str:
                 nonlocal hits
                 el = m.group(0)
+                nm = re.search(r'\sname="([^"]*)"', el)
+                if only and not (nm and only.search(nm.group(1))):
+                    return el
                 for attr, delta in add.items():
                     el = re.sub(rf'(\s{attr}=")(-?\d+)(")',
                                 lambda a: f"{a.group(1)}{int(a.group(2)) + delta}{a.group(3)}", el)
@@ -104,7 +110,8 @@ def patch(step: dict, here: Path) -> tuple[bytes, list[str], list[str]]:
             if not hits:
                 problems.append(f"edit {n}: no <{tag}> elements in {step['from']}")
             summary = ed.get("summary") or (
-                f"{', '.join(f'{a} +{d}' for a, d in add.items())} on all {hits} <{tag}>")
+                f"{', '.join(f'{a} +{d}' for a, d in add.items())} on {hits} <{tag}>"
+                + (f" named /{ed['name_match']}/" if 'name_match' in ed else ""))
             r.append(f"| {n} | {summary} | {ed.get('why', '')} |")
             continue
         if "comment_types" in ed:
