@@ -21,4 +21,3 @@ Every version received, newest last. Files are stored exactly as received; git h
 | 2026-11-27 | `types.xml` | `bd4f418e661a` | 10890 | LF | Sahrani Plus types/types.xml from Boss, 2026-11-27 (first upload). 873 types; not listed in cfgeconomycore.xml |
 | 2026-11-27 | `vehicles_types.xml` | `5d0655ee40de` | 2413 | CRLF | Sahrani Plus types/ file from Boss, 2026-11-27 (first upload) |
 | 2026-11-27 | `zmb_types.xml` | `5262235779fc` | 1797 | CRLF | Sahrani Plus types/ file from Boss, 2026-11-27 (first upload) |
-| 2026-11-29 | `ammo_types.xml` | `7e48d066dcad` | 778 | CRLF | live 2026-11-29: Ammo_Flare* nominal 12->2, min 6->1 (Boss) |
