@@ -1090,35 +1090,6 @@
 			<item name="My_Backpacks_military_backpack_2" chance="0.05" />
 			<item name="My_Backpacks_military_tactical_backpack" chance="0.05" />
 			<item name="My_Backpacks_EUForce_Combat_Backpack" chance="0.05" />
-			<item name="My_DF_Gear_Backpacks_3H" chance="0.05" />
-			<item name="My_DF_Gear_Backpacks_ALS" chance="0.05" />
-			<item name="My_DF_Gear_Backpacks_D2" chance="0.05" />
-			<item name="My_DF_Gear_Backpacks_D3" chance="0.05" />
-			<item name="My_DF_Gear_Backpacks_D7" chance="0.05" />
-			<item name="My_DF_Gear_Backpacks_DASH" chance="0.05" />
-			<item name="My_DF_Gear_Backpacks_DG" chance="0.05" />
-			<item name="My_DF_Gear_Backpacks_GA" chance="0.05" />
-			<item name="My_DF_Gear_Backpacks_GT1" chance="0.05" />
-			<item name="My_DF_Gear_Backpacks_GT5" chance="0.05" />
-			<item name="My_DF_Gear_Backpacks_GTO" chance="0.05" />
-			<item name="My_DF_Gear_Backpacks_HLS2" chance="0.05" />
-			<item name="My_DF_Gear_Backpacks_Kai" chance="0.05" />
-			<item name="My_DF_Gear_Backpacks_Kai_Haavk" chance="0.05" />
-			<item name="My_DF_Gear_Backpacks_king" chance="0.05" />
-			<item name="My_DF_Gear_Backpacks_MAP" chance="0.05" />
-			<item name="My_DF_Gear_Backpacks_Raid_Tactical" chance="0.05" />
-			<item name="My_DF_Gear_Backpacks_Rocket" chance="0.05" />
-			<item name="My_DF_Gear_Backpacks_Rucksack" chance="0.05" />
-			<item name="My_DF_Gear_Backpacks_Tactical" chance="0.05" />
-			<item name="My_DF_Gear_Backpacks_Roy" chance="0.05" />
-			<item name="My_DF_Gear_Backpacks_Engineering_Shield_LV1" chance="0.05" />
-			<item name="My_DF_Gear_Backpacks_Engineering_Shield_LV2" chance="0.05" />
-			<item name="My_DF_Gear_Backpacks_Engineering_Shield_LV3" chance="0.05" />
-			<item name="My_DF_Gear_Backpacks_Engineering_Shield_LV4" chance="0.05" />
-			<item name="My_DF_Gear_Backpacks_Shiled" chance="0.05" />
-			<item name="My_DF_Gear_Backpacks_Shiled2" chance="0.05" />
-			<item name="My_DF_Gear_Backpacks_SergeantWilson" chance="0.05" />
-			<item name="My_DF_Gear_Backpacks_Terry" chance="0.05" />
 			<item name="SC_SHAbackpacks" chance="0.05" />
 			<item name="SC_MilitaryBackpack_LightBrown" chance="0.05" />
 			<item name="Massbag" chance="0.05" />
