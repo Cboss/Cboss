@@ -622,9 +622,9 @@
     },
     {
       "type": "copy",
-      "from": "../originals/sahrani-plus/env/bear_territories.xml",
+      "from": "../originals/predator-zone/bengal_tiger_territories.xml",
       "output": "mpmissions/dayzOffline.SahraniPlus/env/bengal_tiger_territories.xml",
-      "why": "BengalTiger's own territory file (Boss, 2026-11-27). Zones are a copy of the map's bear_territories.xml for now, the stopgap it used before; redraw to give BengalTiger its own areas"
+      "why": "NW Predator Zone: bengal tiger lives only in the NW highlands, own strip (Boss, 2026-11-28); live since 22:10"
     },
     {
       "type": "copy",
@@ -640,15 +640,15 @@
     },
     {
       "type": "copy",
-      "from": "../originals/sahrani-plus/env/bear_territories.xml",
+      "from": "../originals/predator-zone/jaguar_territories.xml",
       "output": "mpmissions/dayzOffline.SahraniPlus/env/jaguar_territories.xml",
-      "why": "Jaguar's own territory file (Boss, 2026-11-27). Zones are a copy of the map's bear_territories.xml for now, the stopgap it used before; redraw to give Jaguar its own areas"
+      "why": "NW Predator Zone: jaguar lives only in the NW highlands, own strip (Boss, 2026-11-28); live since 22:10"
     },
     {
       "type": "copy",
-      "from": "../originals/sahrani-plus/env/bear_territories.xml",
+      "from": "../originals/predator-zone/leopard_territories.xml",
       "output": "mpmissions/dayzOffline.SahraniPlus/env/leopard_territories.xml",
-      "why": "Leopard's own territory file (Boss, 2026-11-27). Zones are a copy of the map's bear_territories.xml for now, the stopgap it used before; redraw to give Leopard its own areas"
+      "why": "NW Predator Zone: leopard lives only in the NW highlands, own strip (Boss, 2026-11-28); live since 22:10"
     },
     {
       "type": "copy",
@@ -658,9 +658,15 @@
     },
     {
       "type": "copy",
-      "from": "../originals/sahrani-plus/env/bear_territories.xml",
+      "from": "../originals/predator-zone/black_bear_territories.xml",
       "output": "mpmissions/dayzOffline.SahraniPlus/env/black_bear_territories.xml",
-      "why": "BlackBear's own territory file (Boss, 2026-11-27). Zones are a copy of the map's bear_territories.xml for now, the stopgap it used before; redraw to give BlackBear its own areas"
+      "why": "NW Predator Zone: black bear lives only in the NW highlands, own strip (Boss, 2026-11-28); live since 22:10"
+    },
+    {
+      "type": "copy",
+      "from": "../originals/predator-zone/bear_territories.xml",
+      "output": "mpmissions/dayzOffline.SahraniPlus/env/bear_territories.xml",
+      "why": "NW Predator Zone: bear lives only in the NW highlands, own strip (Boss, 2026-11-28); live since 22:10"
     },
     {
       "type": "copy",

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate animal territory files for Sahrani from the map author's own zones.
+"""Generate spread-out territory files for Sahrani's huntable game from the map author's own zones.
 
 Every zone point comes from the map author's env/*_territories.xml (so it is on
 land), and each predator gets its own territories, placed where few buildings
@@ -23,30 +23,24 @@ PREDATOR_ZONE = (6000.0, 10000.0, 15500.0, 17750.0)  # x0, x1, z0, z1
 HUNT = ("HuntingGround", "Rest", "Graze")
 GRAZE = ("Graze", "Rest", "Water")
 
-# species: (territories, habitat, max buildings within 400 m, zone names,
+# species: (territories (about event nominal + 1), habitat, max buildings within 400 m, zone names,
 #           bias, box, same-species gap, gap to others, cluster radius)
 # habitat None = any author zone; box limits seeds and zones to that area.
-PZ = dict(box=PREDATOR_ZONE, same=700.0, other=400.0, cluster=350.0)
+PZ = dict(box=PREDATOR_ZONE, same=500.0, other=200.0, cluster=300.0)
 MAP = dict(box=None, same=1800.0, other=900.0, cluster=600.0)
 SPECIES = {
-    # Predator Zone
-    "bengal_tiger": (5, None, 8, HUNT, None, PZ),
-    "jaguar":       (4, None, 8, HUNT, None, PZ),
-    "leopard":      (5, None, 8, HUNT, None, PZ),
-    "black_bear":   (5, None, 8, HUNT, None, PZ),
-    "bear":         (4, None, 8, HUNT, None, PZ),
-    # Open-ground predators
-    "lion":         (8, OPEN, 4, ("HuntingGround", "Rest", "Water"), "south", MAP),
-    "hyena":        (8, OPEN, 4, ("HuntingGround", "Rest", "Water"), None, MAP),
-    "coyote":       (7, None, 10, ("HuntingGround", "Rest", "Water"), None, MAP),
+    # The Predator Zone files (tiger, jaguar, leopard, black bear, brown bear)
+    # were laid out by hand on the live server on 2026-11-28 and are stored in
+    # originals/predator-zone. Lion and hyena come from the first run of this
+    # script (originals/generated-predator-zones); coyote stays map-wide.
     # Huntable game, each spread out on its own ground
-    "rhinoceros":   (6, OPEN, 4, GRAZE, "south", MAP),
-    "antelope":     (8, OPEN, 6, GRAZE, None, MAP),
-    "ostrich":      (7, OPEN, 6, GRAZE, "south", MAP),
-    "horse":        (7, OPEN | FOREST, 6, GRAZE, None, MAP),
-    "tapir":        (7, FOREST, 6, GRAZE, "south", MAP),
-    "bighorn_ram":  (7, FOREST, 6, GRAZE, "north", MAP),
-    "donkey":       (7, OPEN, 15, GRAZE, None, MAP),
+    "rhinoceros":   (5, OPEN, 4, GRAZE, "south", MAP),
+    "antelope":     (7, OPEN, 6, GRAZE, None, MAP),
+    "ostrich":      (5, OPEN, 6, GRAZE, "south", MAP),
+    "horse":        (5, OPEN | FOREST, 6, GRAZE, None, MAP),
+    "tapir":        (5, FOREST, 6, GRAZE, "south", MAP),
+    "bighorn_ram":  (6, FOREST, 10, GRAZE, "north", MAP),
+    "donkey":       (5, OPEN, 15, GRAZE, None, MAP),
 }
 COLORS = ("1073698048", "1107252480")
 
@@ -92,7 +86,12 @@ def main(out):
         c = [i for i, p in enumerate(pool) if d[i] <= maxd and (hab is None or p[0] in hab)
              and inbox(g["box"], p[2], p[3])
              # nobody else seeds inside the Predator Zone
-             and (g["box"] is not None or not inbox(PREDATOR_ZONE, p[2], p[3]))]
+             and (g["box"] is not None or not inbox(PREDATOR_ZONE, p[2], p[3]))
+             # a seed needs 2+ land points around it, so every territory has
+             # at least one feeding zone and one rest zone
+             and sum(1 for j, q in enumerate(pool) if j != i and q[1] != "Water"
+                     and d[j] <= max(maxd, 8) and inbox(g["box"], q[2], q[3])
+                     and dist((q[2], q[3]), (p[2], p[3])) <= g["cluster"]) >= 2]
         key = lambda i: (d[i], -pool[i][3] if bias == "north" else pool[i][3] if bias == "south" else 0, i)
         cands[s] = sorted(c, key=key)
     for rnd in range(max(v[0] for v in SPECIES.values())):

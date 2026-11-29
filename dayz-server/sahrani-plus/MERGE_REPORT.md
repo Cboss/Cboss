@@ -1508,7 +1508,7 @@ Unchanged copy of `../originals/generated-predator-zones/lion_territories.xml` (
 
 ## bengal_tiger_territories.xml
 
-Unchanged copy of `../originals/sahrani-plus/env/bear_territories.xml` (sha256 `01a2f27857bc`). BengalTiger's own territory file (Boss, 2026-11-27). Zones are a copy of the map's bear_territories.xml for now, the stopgap it used before; redraw to give BengalTiger its own areas
+Unchanged copy of `../originals/predator-zone/bengal_tiger_territories.xml` (sha256 `6936a4311ab7`). NW Predator Zone: bengal tiger lives only in the NW highlands, own strip (Boss, 2026-11-28); live since 22:10
 
 ## hyena_territories.xml
 
@@ -1520,11 +1520,11 @@ Unchanged copy of `../originals/sahrani-plus/env/dog_territories.xml` (sha256 `b
 
 ## jaguar_territories.xml
 
-Unchanged copy of `../originals/sahrani-plus/env/bear_territories.xml` (sha256 `01a2f27857bc`). Jaguar's own territory file (Boss, 2026-11-27). Zones are a copy of the map's bear_territories.xml for now, the stopgap it used before; redraw to give Jaguar its own areas
+Unchanged copy of `../originals/predator-zone/jaguar_territories.xml` (sha256 `5d9b95ed6bb8`). NW Predator Zone: jaguar lives only in the NW highlands, own strip (Boss, 2026-11-28); live since 22:10
 
 ## leopard_territories.xml
 
-Unchanged copy of `../originals/sahrani-plus/env/bear_territories.xml` (sha256 `01a2f27857bc`). Leopard's own territory file (Boss, 2026-11-27). Zones are a copy of the map's bear_territories.xml for now, the stopgap it used before; redraw to give Leopard its own areas
+Unchanged copy of `../originals/predator-zone/leopard_territories.xml` (sha256 `3523885e2f5f`). NW Predator Zone: leopard lives only in the NW highlands, own strip (Boss, 2026-11-28); live since 22:10
 
 ## bighorn_ram_territories.xml
 
@@ -1532,7 +1532,11 @@ Unchanged copy of `../originals/sahrani-plus/env/sheep_goat_territories.xml` (sh
 
 ## black_bear_territories.xml
 
-Unchanged copy of `../originals/sahrani-plus/env/bear_territories.xml` (sha256 `01a2f27857bc`). BlackBear's own territory file (Boss, 2026-11-27). Zones are a copy of the map's bear_territories.xml for now, the stopgap it used before; redraw to give BlackBear its own areas
+Unchanged copy of `../originals/predator-zone/black_bear_territories.xml` (sha256 `14c5660ea583`). NW Predator Zone: black bear lives only in the NW highlands, own strip (Boss, 2026-11-28); live since 22:10
+
+## bear_territories.xml
+
+Unchanged copy of `../originals/predator-zone/bear_territories.xml` (sha256 `7c68e44589d0`). NW Predator Zone: bear lives only in the NW highlands, own strip (Boss, 2026-11-28); live since 22:10
 
 ## tapir_territories.xml
 
