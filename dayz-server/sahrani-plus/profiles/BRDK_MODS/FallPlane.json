@@ -28,8 +28,8 @@
     {
       "LocationName": "Northwest Ridge",
       "PlaneClassName": "BRDK_FallPlane",
-      "FinishCord": "4705.810 354.146 10074.900",
-      "StartCord": "5785.810 354.146 10074.900",
+      "FinishCord": "6900.000 54.180 16300.000",
+      "StartCord": "5820.000 54.180 16300.000",
       "FlySpeed": 35.0,
       "FlyHeight": 200.0,
       "BrakingDistance": 50.0,
