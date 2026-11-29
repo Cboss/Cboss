@@ -1623,8 +1623,9 @@ Patched copy of `../originals/sahrani-plus/cfgeconomycore.xml` (sha256 `8b088584
 | 3 | load the MaharlikaPH Boats types and spawnabletypes | Boss is adding MaharlikaPH Boats (@3354681846); the two files are the mod's own Info\ files copied unchanged into CustomTypes/MaharlikaPH_Boats (2026-11-27); CookZ (@3302732231) types load from CustomTypes/CookZ (Boss, 2026-11-27); AP kamikaze and patrol drone types load from CustomTypes/AP (Boss, 2026-11-27); Expansion economy files load from expansion_ce (Boss, 2026-11-27) |
 | 4 | load Apokot fishing types from CustomTypes/Apokot_Fish | Boss added this block on the live server, 2026-11-27 (Apokot_fishing_mod_Fix @3837317482); expansion_ce block (types + spawnabletypes, no events) placed here to mirror Boss's live edit (19:27, 2026-11-27); BSG Pack 2 (CandyWeapons, CandyClothes) registered (Boss, 2026-11-27 23:17); MunghardsItempack registered 2026-11-28 00:30, then dropped (mod caused a crash loop and is off; Boss, 2026-11-28 19:17); CustomTypes/AZREAL block added by Boss on the live server (seen 2026-11-28 19:20); old CustomTypes/AP block dropped since AZREAL holds the same files (Boss, 2026-11-28 19:30) |
 | 5 | OH mods types switched on | Boss turned the OH mods (BSG Pack 7) on, live edit 2026-11-27 15:16 |
+| 6 | registered 14 CustomTypes folders (MedPlus, CZ/Candy cars, Sibnic heli, SIB boats, Delta Force gear, DeltaGear, SetComplete, Real_Clothing, backpacks, SportRing, Tweaks, VanillaAttachments) | Boss, 2026-11-29 02:22/02:28: register all unlisted CustomTypes except Mass and YRTSK (not on yet); duplicates resolved in the folders on the server |
 
-Master sha256 `b07742155e48`. Verification: passed.
+Master sha256 `9faa3c0b61b7`. Verification: passed.
 
 ## cfgeventspawns.xml
 

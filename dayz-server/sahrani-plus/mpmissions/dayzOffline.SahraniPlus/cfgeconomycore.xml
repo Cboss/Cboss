@@ -132,4 +132,73 @@ Do not forget to add attribute act="car", if root class represents moveable vehi
 	<ce folder="CustomTypes/CookZ">
 			<file name="cookz_types.xml" type="types" />
 		</ce>
+	<!-- CustomTypes added 2026-11-29 (Boss: register all unlisted CustomTypes) -->
+	<ce folder="CustomTypes/Cars_CandyVehicles">
+		<file name="Candy_RamTRX_types.xml" type="types" />
+		<file name="JeepGlad_types.xml" type="types" />
+		<file name="JLTV_types.xml" type="types" />
+		<file name="SWAT_types.xml" type="types" />
+	</ce>
+	<ce folder="CustomTypes/Cars_CZ">
+		<file name="AudiRS6_types.xml" type="types" />
+		<file name="BentleyMullinerBacalar_types.xml" type="types" />
+		<file name="BlackMamba_types.xml" type="types" />
+		<file name="FordFocus_types.xml" type="types" />
+		<file name="LANEvoque2016_types.xml" type="types" />
+		<file name="Mercedes_AMG_types.xml" type="types" />
+		<file name="MercedesBenzUnimog_types.xml" type="types" />
+		<file name="Nissan350Z_types.xml" type="types" />
+		<file name="Porsche911GT3RS2018_types.xml" type="types" />
+		<file name="ShelbySuperSnake19_types.xml" type="types" />
+		<file name="types_BTR4E.xml" type="types" />
+		<file name="types_FordRaptorTruck.xml" type="types" />
+		<file name="types_HEMTTBox.xml" type="types" />
+		<file name="types_JeepGladiatorRubicon.xml" type="types" />
+		<file name="types_LAPV.xml" type="types" />
+		<file name="types_MercedesG63AMG.xml" type="types" />
+		<file name="types_MercedesZetros.xml" type="types" />
+		<file name="types_MRAPPunisher.xml" type="types" />
+		<file name="types_SubaruImprezaWRXF4.xml" type="types" />
+		<file name="types_WarthogM12S.xml" type="types" />
+		<file name="VWGolfGTI_types.xml" type="types" />
+	</ce>
+	<ce folder="CustomTypes/DeltaGear">
+		<file name="DeltaGear_Types.xml" type="types" />
+	</ce>
+	<ce folder="CustomTypes/Heli_Sibnic">
+		<file name="SibnicHeli_Types.xml" type="types" />
+	</ce>
+	<ce folder="CustomTypes/MedPlus">
+		<file name="medplus_types.xml" type="types" />
+	</ce>
+	<ce folder="CustomTypes/MyBackPacks">
+		<file name="types.xml" type="types" />
+	</ce>
+	<ce folder="CustomTypes/MyDeltaForceGear">
+		<file name="Delta_Force_Gear_Types.xml" type="types" />
+		<file name="Delta_Force_Medical_types.xml" type="types" />
+		<file name="PSY_types_BlackOut.xml" type="types" />
+	</ce>
+	<ce folder="CustomTypes/NomadBackPack">
+		<file name="types_nomadbackpack.xml" type="types" />
+	</ce>
+	<ce folder="CustomTypes/Real_Clothing">
+		<file name="typesRealClothing.xml" type="types" />
+		<file name="cfgspawnabletypesRealClothing.xml" type="spawnabletypes" />
+	</ce>
+	<ce folder="CustomTypes/SetComplete">
+		<file name="SetComplete_Types.xml" type="types" />
+	</ce>
+	<ce folder="CustomTypes/SIB_Boats">
+		<file name="types.xml" type="types" />
+	</ce>
+	<ce folder="CustomTypes/SportRing">
+		<file name="Sport_types.xml" type="types" />
+	</ce>
+	<ce folder="CustomTypes/TweaksItemPack">
+		<file name="types.xml" type="types" />
+	</ce>
+	<ce folder="CustomTypes/VanillaAttachments_Expansion">
+		<file name="types.xml" type="types" />
+	</ce>
 </economycore>
