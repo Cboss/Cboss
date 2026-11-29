@@ -3712,7 +3712,7 @@
         <value name="Tier2"/>
     </type>
 	<!-- AMMO -->
-	<type name="Expansion_Ammo_8mm">
+	<!-- not in the individual Expansion mods (2026-11-29) <type name="Expansion_Ammo_8mm">
         <nominal>10</nominal>
         <lifetime>7200</lifetime>
         <restock>800</restock>
@@ -3727,8 +3727,8 @@
 		<usage name="Hunting"/>
 		<value name="Tier1"/>
         <value name="Tier2"/>
-    </type>
-	<type name="ExpansionAmmoRPG">
+    </type> -->
+	<!-- not in the individual Expansion mods (2026-11-29) <type name="ExpansionAmmoRPG">
         <nominal>0</nominal>
         <lifetime>10800</lifetime>
         <restock>10800</restock>
@@ -3741,8 +3741,8 @@
         <usage name="Military"/>
         <value name="Tier3"/>
         <value name="Tier4"/>
-    </type>
-	<type name="ExpansionAmmoLAW">
+    </type> -->
+	<!-- not in the individual Expansion mods (2026-11-29) <type name="ExpansionAmmoLAW">
         <nominal>0</nominal>
         <lifetime>10800</lifetime>
         <restock>10800</restock>
@@ -3755,7 +3755,7 @@
         <usage name="Military"/>
         <value name="Tier3"/>
         <value name="Tier4"/>
-    </type>
+    </type> -->
 	<type name="Ammo_Expansion_M203_Smoke_White">
         <nominal>0</nominal>
         <lifetime>7200</lifetime>
@@ -3948,7 +3948,7 @@
         <category name="weapons"/>
         <usage name="Military"/>
     </type>
-    <type name="Expansion_Ammo_ArrowBolt">
+    <!-- not in the individual Expansion mods (2026-11-29) <type name="Expansion_Ammo_ArrowBolt">
         <nominal>25</nominal>
         <lifetime>10800</lifetime>
         <restock>0</restock>
@@ -3961,7 +3961,7 @@
         <usage name="Farm"/>
         <usage name="Village"/>
         <usage name="Hunting"/>
-    </type>
+    </type> -->
 	<!-- MAGAZINES -->
 	<type name="Mag_Expansion_Taser">
         <nominal>4</nominal>
@@ -4147,7 +4147,7 @@
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
     </type>
-    <type name="ExpansionBanknoteUSD">
+    <!-- not in the individual Expansion mods (2026-11-29) <type name="ExpansionBanknoteUSD">
         <nominal>0</nominal>
         <lifetime>10800</lifetime>
         <restock>1800</restock>
@@ -4156,8 +4156,8 @@
         <quantmax>30</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
-    </type>
-    <type name="ExpansionBanknoteEuro">
+    </type> -->
+    <!-- not in the individual Expansion mods (2026-11-29) <type name="ExpansionBanknoteEuro">
         <nominal>0</nominal>
         <lifetime>10800</lifetime>
         <restock>1800</restock>
@@ -4166,8 +4166,8 @@
         <quantmax>30</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
-    </type>
-    <type name="ExpansionBanknoteHryvnia">
+    </type> -->
+    <!-- not in the individual Expansion mods (2026-11-29) <type name="ExpansionBanknoteHryvnia">
         <nominal>0</nominal>
         <lifetime>10800</lifetime>
         <restock>1800</restock>
@@ -4176,7 +4176,7 @@
         <quantmax>30</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
-    </type>
+    </type> -->
     <!-- OTHER MARKET ITEMS -->
     <type name="ExpansionTemporaryOwnedContainer">
         <nominal>0</nominal>
@@ -4203,7 +4203,7 @@
         <category name="tools"/>
     </type>
 	-->
-	<type name="ExpansionLumber1">
+	<!-- not in the individual Expansion mods (2026-11-29) <type name="ExpansionLumber1">
         <nominal>0</nominal>
         <lifetime>7200</lifetime>
         <restock>0</restock>
@@ -4213,8 +4213,8 @@
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
         <category name="tools"/>
-    </type>
-	<type name="ExpansionLumber1_5">
+    </type> -->
+	<!-- not in the individual Expansion mods (2026-11-29) <type name="ExpansionLumber1_5">
         <nominal>0</nominal>
         <lifetime>7200</lifetime>
         <restock>0</restock>
@@ -4224,8 +4224,8 @@
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
         <category name="tools"/>
-    </type>
-	<type name="ExpansionLumber3">
+    </type> -->
+	<!-- not in the individual Expansion mods (2026-11-29) <type name="ExpansionLumber3">
         <nominal>0</nominal>
         <lifetime>7200</lifetime>
         <restock>0</restock>
@@ -4235,8 +4235,8 @@
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
         <category name="tools"/>
-    </type>
-	<type name="ExpansionFloorKit">
+    </type> -->
+	<!-- not in the individual Expansion mods (2026-11-29) <type name="ExpansionFloorKit">
         <nominal>0</nominal>
         <lifetime>7200</lifetime>
         <restock>0</restock>
@@ -4246,8 +4246,8 @@
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
         <category name="tools"/>
-    </type>
-	<type name="ExpansionWoodPillarKit">
+    </type> -->
+	<!-- not in the individual Expansion mods (2026-11-29) <type name="ExpansionWoodPillarKit">
         <nominal>0</nominal>
         <lifetime>7200</lifetime>
         <restock>0</restock>
@@ -4257,8 +4257,8 @@
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
         <category name="tools"/>
-    </type>
-	<type name="ExpansionRampKit">
+    </type> -->
+	<!-- not in the individual Expansion mods (2026-11-29) <type name="ExpansionRampKit">
         <nominal>0</nominal>
         <lifetime>7200</lifetime>
         <restock>0</restock>
@@ -4268,8 +4268,8 @@
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
         <category name="tools"/>
-    </type>
-	<type name="ExpansionStairKit">
+    </type> -->
+	<!-- not in the individual Expansion mods (2026-11-29) <type name="ExpansionStairKit">
         <nominal>0</nominal>
         <lifetime>7200</lifetime>
         <restock>0</restock>
@@ -4279,8 +4279,8 @@
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
         <category name="tools"/>
-    </type>
-	<type name="ExpansionWallKit">
+    </type> -->
+	<!-- not in the individual Expansion mods (2026-11-29) <type name="ExpansionWallKit">
         <nominal>0</nominal>
         <lifetime>7200</lifetime>
         <restock>0</restock>
@@ -4290,8 +4290,8 @@
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
         <category name="tools"/>
-    </type>
-	<type name="ExpansionCamoBoxKit">
+    </type> -->
+	<!-- not in the individual Expansion mods (2026-11-29) <type name="ExpansionCamoBoxKit">
         <nominal>0</nominal>
         <lifetime>7200</lifetime>
         <restock>0</restock>
@@ -4304,8 +4304,8 @@
         <usage name="Town"/>
         <usage name="Village"/>
         <usage name="Hunting"/>
-    </type>
-    <type name="ExpansionBarrierGateKit">
+    </type> -->
+    <!-- not in the individual Expansion mods (2026-11-29) <type name="ExpansionBarrierGateKit">
         <nominal>0</nominal>
         <lifetime>7200</lifetime>
         <restock>0</restock>
@@ -4318,8 +4318,8 @@
         <usage name="Town"/>
         <usage name="Village"/>
         <usage name="Hunting"/>
-    </type>
-	<type name="ExpansionCamoTentKit">
+    </type> -->
+	<!-- not in the individual Expansion mods (2026-11-29) <type name="ExpansionCamoTentKit">
         <nominal>0</nominal>
         <lifetime>7200</lifetime>
         <restock>0</restock>
@@ -4332,8 +4332,8 @@
         <usage name="Town"/>
         <usage name="Village"/>
         <usage name="Hunting"/>
-    </type>
-	<type name="ExpansionSafeLarge">
+    </type> -->
+	<!-- not in the individual Expansion mods (2026-11-29) <type name="ExpansionSafeLarge">
         <nominal>0</nominal>
         <lifetime>3888000</lifetime>
         <restock>0</restock>
@@ -4346,8 +4346,8 @@
         <tag name="floor"/>
         <usage name="Town"/>
         <usage name="Military"/>
-    </type>
-	<type name="ExpansionSafeMini">
+    </type> -->
+	<!-- not in the individual Expansion mods (2026-11-29) <type name="ExpansionSafeMini">
         <nominal>0</nominal>
         <lifetime>3888000</lifetime>
         <restock>0</restock>
@@ -4360,8 +4360,8 @@
         <tag name="floor"/>
         <usage name="Town"/>
         <usage name="Military"/>
-    </type>
-	<type name="ExpansionSafeMedium">
+    </type> -->
+	<!-- not in the individual Expansion mods (2026-11-29) <type name="ExpansionSafeMedium">
         <nominal>0</nominal>
         <lifetime>3888000</lifetime>
         <restock>0</restock>
@@ -4374,7 +4374,7 @@
         <tag name="floor"/>
         <usage name="Town"/>
         <usage name="Military"/>
-    </type>
+    </type> -->
 	<type name="ExpansionGunrack">
         <nominal>0</nominal>
         <lifetime>3888000</lifetime>
@@ -4388,7 +4388,7 @@
         <tag name="floor"/>
         <usage name="Military"/>
     </type>
-	<type name="ExpansionHelipadKit">
+	<!-- not in the individual Expansion mods (2026-11-29) <type name="ExpansionHelipadKit">
         <nominal>0</nominal>
         <lifetime>7200</lifetime>
         <restock>0</restock>
@@ -4399,8 +4399,8 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
         <category name="tools"/>
         <usage name="Military"/>
-    </type>
-    <type name="ExpansionBarbedWireKit">
+    </type> -->
+    <!-- not in the individual Expansion mods (2026-11-29) <type name="ExpansionBarbedWireKit">
         <nominal>0</nominal>
         <lifetime>7200</lifetime>
         <restock>0</restock>
@@ -4411,8 +4411,8 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
         <category name="tools"/>
         <usage name="Military"/>
-    </type>
-    <type name="ExpansionHescoKit">
+    </type> -->
+    <!-- not in the individual Expansion mods (2026-11-29) <type name="ExpansionHescoKit">
         <nominal>0</nominal>
         <lifetime>7200</lifetime>
         <restock>0</restock>
@@ -4423,8 +4423,8 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
         <category name="tools"/>
         <usage name="Military"/>
-    </type>
-	<type name="ExpansionCodeLock">
+    </type> -->
+	<!-- not in the individual Expansion mods (2026-11-29) <type name="ExpansionCodeLock">
         <nominal>10</nominal>
         <lifetime>7200</lifetime>
         <restock>0</restock>
@@ -4436,7 +4436,7 @@
         <category name="tools"/>
         <usage name="Industrial"/>
         <usage name="Farm"/>
-    </type>
+    </type> -->
     <type name="ExpansionCone">
         <lifetime>3888000</lifetime>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
@@ -4457,59 +4457,59 @@
         <lifetime>3888000</lifetime>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
     </type>
-    <type name="ExpansionBarbedWire">
+    <!-- not in the individual Expansion mods (2026-11-29) <type name="ExpansionBarbedWire">
         <lifetime>3888000</lifetime>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
-    </type>
-    <type name="ExpansionHesco">
+    </type> -->
+    <!-- not in the individual Expansion mods (2026-11-29) <type name="ExpansionHesco">
         <lifetime>3888000</lifetime>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
-    </type>
-    <type name="ExpansionBarrierGate">
+    </type> -->
+    <!-- not in the individual Expansion mods (2026-11-29) <type name="ExpansionBarrierGate">
         <lifetime>3888000</lifetime>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
-    </type>
-	<type name="ExpansionCamoBox">
+    </type> -->
+	<!-- not in the individual Expansion mods (2026-11-29) <type name="ExpansionCamoBox">
         <lifetime>3888000</lifetime>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
-    </type>
-    <type name="ExpansionCamoTent">
+    </type> -->
+    <!-- not in the individual Expansion mods (2026-11-29) <type name="ExpansionCamoTent">
         <lifetime>3888000</lifetime>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
-    </type>
-	<type name="ExpansionHelipad">
+    </type> -->
+	<!-- not in the individual Expansion mods (2026-11-29) <type name="ExpansionHelipad">
         <lifetime>3888000</lifetime>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
-    </type>
+    </type> -->
 	<type name="ExpansionStove">
         <lifetime>3888000</lifetime>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
     </type>
-	<type name="ExpansionWoodPillar">
+	<!-- not in the individual Expansion mods (2026-11-29) <type name="ExpansionWoodPillar">
         <lifetime>3888000</lifetime>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
-    </type>
-	<type name="ExpansionWall6x3">
+    </type> -->
+	<!-- not in the individual Expansion mods (2026-11-29) <type name="ExpansionWall6x3">
         <lifetime>3888000</lifetime>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
-    </type>
-	<type name="ExpansionFloor6x6">
+    </type> -->
+	<!-- not in the individual Expansion mods (2026-11-29) <type name="ExpansionFloor6x6">
         <lifetime>3888000</lifetime>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
-    </type>
-	<type name="ExpansionFloor3x3">
+    </type> -->
+	<!-- not in the individual Expansion mods (2026-11-29) <type name="ExpansionFloor3x3">
         <lifetime>3888000</lifetime>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
-    </type>
-	<type name="ExpansionRamp6x1_5x6">
+    </type> -->
+	<!-- not in the individual Expansion mods (2026-11-29) <type name="ExpansionRamp6x1_5x6">
         <lifetime>3888000</lifetime>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
-    </type>
-	<type name="ExpansionStairS1_5x3x3">
+    </type> -->
+	<!-- not in the individual Expansion mods (2026-11-29) <type name="ExpansionStairS1_5x3x3">
         <lifetime>3888000</lifetime>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
-    </type>
-    <type name="ExpansionParkingMeter">
+    </type> -->
+    <!-- not in the individual Expansion mods (2026-11-29) <type name="ExpansionParkingMeter">
         <nominal>0</nominal>
         <lifetime>604800</lifetime>
         <restock>0</restock>
@@ -4519,8 +4519,8 @@
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
         <category name="tools"/>
-    </type>
-    <type name="ExpansionParkingMeterKit">
+    </type> -->
+    <!-- not in the individual Expansion mods (2026-11-29) <type name="ExpansionParkingMeterKit">
         <nominal>0</nominal>
         <lifetime>14400</lifetime>
         <restock>0</restock>
@@ -4530,7 +4530,7 @@
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="1" deloot="0"/>
         <category name="tools"/>
-    </type>
+    </type> -->
     <type name="ExpansionCircuitBoard_MK1">
         <nominal>0</nominal>
         <lifetime>7200</lifetime>
@@ -4606,7 +4606,7 @@
         <value name="Tier3"/>
         <value name="Tier4"/>
     </type>
-	<type name="ExpansionBoltCutters">
+	<!-- not in the individual Expansion mods (2026-11-29) <type name="ExpansionBoltCutters">
         <nominal>2</nominal>
         <lifetime>7200</lifetime>
         <restock>0</restock>
@@ -4617,8 +4617,8 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
         <category name="tools"/>
         <usage name="Industrial"/>
-    </type>
-	<type name="ExpansionPropaneTorch">
+    </type> -->
+	<!-- not in the individual Expansion mods (2026-11-29) <type name="ExpansionPropaneTorch">
         <nominal>5</nominal>
         <lifetime>7200</lifetime>
         <restock>0</restock>
@@ -4629,8 +4629,8 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
         <category name="tools"/>
         <usage name="Industrial"/>
-    </type>
-	<type name="ExpansionToolBox">
+    </type> -->
+	<!-- not in the individual Expansion mods (2026-11-29) <type name="ExpansionToolBox">
         <nominal>0</nominal>
         <lifetime>7200</lifetime>
         <restock>0</restock>
@@ -4641,7 +4641,7 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
         <category name="tools"/>
         <usage name="Industrial"/>
-    </type>
+    </type> -->
 	<!-- MISC END -->
 	<!-- CONSUMABLES TYPES -->
 	<type name="ExpansionMilkBottle">

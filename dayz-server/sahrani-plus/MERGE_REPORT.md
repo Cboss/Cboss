@@ -1703,8 +1703,9 @@ Patched copy of `../originals/sahrani-plus/expansion_ce/expansion_types.xml` (sh
 |---|---|---|
 | 1 | comment out Expansion's duplicate GlowPlug | GlowPlug is also defined in the vanilla types/misc_types.xml; Boss chose to keep the vanilla copy (2026-11-27) |
 | 2 | comment out Expansion's duplicate WoodenLog | WoodenLog is also defined in the vanilla types/misc_types.xml; Boss chose to keep the vanilla copy (2026-11-27) |
+| 3 | commented out 42 types: Expansion_Ammo_8mm, Expansion_Ammo_ArrowBolt, ExpansionAmmoLAW, ExpansionAmmoRPG, ExpansionBanknoteEuro, ExpansionBanknoteHryvnia, ExpansionBanknoteUSD, ExpansionBarbedWire, ExpansionBarbedWireKit, ExpansionBarrierGate, ExpansionBarrierGateKit, ExpansionBoltCutters, ExpansionCamoBox, ExpansionCamoBoxKit, ExpansionCamoTent, ExpansionCamoTentKit, ExpansionCodeLock, ExpansionFloor3x3, ExpansionFloor6x6, ExpansionFloorKit, ExpansionHelipad, ExpansionHelipadKit, ExpansionHesco, ExpansionHescoKit, ExpansionLumber1, ExpansionLumber1_5, ExpansionLumber3, ExpansionParkingMeter, ExpansionParkingMeterKit, ExpansionPropaneTorch, ExpansionRamp6x1_5x6, ExpansionRampKit, ExpansionSafeLarge, ExpansionSafeMedium, ExpansionSafeMini, ExpansionStairKit, ExpansionStairS1_5x3x3, ExpansionToolBox, ExpansionWall6x3, ExpansionWallKit, ExpansionWoodPillar, ExpansionWoodPillarKit | Bundle swapped for individual Expansion mods without BaseBuilding, Market and Garage; these classes no longer exist (Boss, 2026-11-29) |
 
-Master sha256 `5869c041466d`. Verification: passed.
+Master sha256 `eb3e5d410970`. Verification: passed.
 
 ## Candy_VHQ_Weapons_Types.xml
 
