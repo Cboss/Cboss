@@ -196,4 +196,31 @@ Do not forget to add attribute act="car", if root class represents moveable vehi
 	<ce folder="CustomTypes/VanillaAttachments_Expansion">
 		<file name="types.xml" type="types" />
 	</ce>
+	<!-- KHAOS Pack 8 (2026-11-29): clothes at nominal 1, loot-box spawnabletypes; item types not loaded yet -->
+	<ce folder="CustomTypes/KHAOS_Clothes">
+		<file name="Types_Beige.xml" type="types" />
+		<file name="Types_Camel.xml" type="types" />
+		<file name="Types_CAMO01.xml" type="types" />
+		<file name="Types_CAMO02.xml" type="types" />
+		<file name="Types_CAMO03.xml" type="types" />
+		<file name="Types_CAMO04.xml" type="types" />
+		<file name="Types_CAMO05.xml" type="types" />
+		<file name="Types_CAMO06.xml" type="types" />
+		<file name="Types_CAMO07.xml" type="types" />
+		<file name="Types_CAMO08.xml" type="types" />
+		<file name="Types_CAMO09.xml" type="types" />
+		<file name="Types_CAMO10.xml" type="types" />
+		<file name="Types_CAMO11.xml" type="types" />
+		<file name="Types_Charcoal.xml" type="types" />
+		<file name="Types_Khaki.xml" type="types" />
+		<file name="Types_Mocha.xml" type="types" />
+		<file name="Types_NavyBlue.xml" type="types" />
+		<file name="Types_Olive.xml" type="types" />
+		<file name="Types_Sand.xml" type="types" />
+		<file name="Types_Tan.xml" type="types" />
+		<file name="Types_Taupe.xml" type="types" />
+	</ce>
+	<ce folder="CustomTypes/KHAOS">
+		<file name="spawnabletypes_Khaos.xml" type="spawnabletypes" />
+	</ce>
 </economycore>
