@@ -487,7 +487,7 @@
             <child lootmax="5" lootmin="0" max="0" min="3" type="BRDK_DeadBandit_skr"/>
             <child lootmax="5" lootmin="0" max="0" min="2" type="BRDK_Guy_zmb"/>
             <child lootmax="5" lootmin="0" max="0" min="3" type="BRDK_Turist_skr"/>
-            <child lootmax="5" lootmin="0" max="0" min="2" type="BRDK_Chimp_zmb"/>
+            <child lootmax="5" lootmin="0" max="0" min="8" type="BRDK_Chimp_zmb"/>
             <child lootmax="5" lootmin="0" max="0" min="2" type="ZmbF_BlueCollarFat_White"/>
             <child lootmax="5" lootmin="0" max="0" min="1" type="ZmbF_CitizenANormal_Beige"/>
             <child lootmax="5" lootmin="0" max="0" min="1" type="ZmbF_CitizenANormal_Blue"/>
@@ -562,7 +562,7 @@
             <child lootmax="5" lootmin="0" max="0" min="6" type="BRDK_Guy_zmb"/>
             <child lootmax="5" lootmin="0" max="0" min="6" type="BRDK_Turist_skr"/>
             <!-- build_masters.py: removed child CDAJ_ZmbM_LostInfected: CDAJ zombie mod isn't on the server (Boss, 2026-11-27) -->
-            <child lootmax="5" lootmin="0" max="0" min="2" type="BRDK_Chimp_zmb"/>
+            <child lootmax="5" lootmin="0" max="0" min="8" type="BRDK_Chimp_zmb"/>
 		</children>
 	</event>
 	<event name="InfectedFirefighterNorth">
@@ -645,7 +645,7 @@
             <child lootmax="5" lootmin="0" max="0" min="4" type="ZmbM_OffshoreWorker_Yellow"/>
             <child lootmax="5" lootmin="0" max="0" min="4" type="BRDK_Shipworker_Blue_skr"/>
             <child lootmax="5" lootmin="0" max="0" min="4" type="BRDK_Shipworker_White_skr"/>
-            <child lootmax="5" lootmin="0" max="0" min="2" type="BRDK_Chimp_zmb"/>
+            <child lootmax="5" lootmin="0" max="0" min="8" type="BRDK_Chimp_zmb"/>
 		</children>
 	</event>
 	<event name="InfectedMedic">
@@ -969,7 +969,7 @@
 			<child lootmax="5" lootmin="0" max="0" min="10" type="ZmbM_Jacket_magenta"/>
 			<child lootmax="5" lootmin="0" max="0" min="10" type="ZmbM_JoggerSkinny_Red"/>
 			<child lootmax="5" lootmin="0" max="0" min="5" type="ZmbM_VillagerOld_Green"/>
-			<child lootmax="5" lootmin="0" max="0" min="2" type="BRDK_Chimp_zmb"/>
+			<child lootmax="5" lootmin="0" max="0" min="8" type="BRDK_Chimp_zmb"/>
             <child lootmax="5" lootmin="0" max="0" min="4" type="BRDK_Biker_skr"/>
             <child lootmax="5" lootmin="0" max="0" min="4" type="BRDK_CivMan_skr"/>
             <child lootmax="5" lootmin="0" max="0" min="5" type="BRDK_CivWalker_skr"/>

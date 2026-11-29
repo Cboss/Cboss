@@ -32,7 +32,7 @@ Entry merge: `../originals/sahrani-plus/db/events.xml` (Sahrani Plus (map author
 |---|---|---|---|
 | Sahrani Plus (map author) | `9f046db0618d` | 1744 | 80 |
 | Bohemia vanilla Chernarus | `4089710dfa15` | 1230 | 61 |
-| **Master** | `6927076d637b` | 1909 | 90 |
+| **Master** | `24e328513b26` | 1909 | 90 |
 
 Verification: passed. Line endings: LF, as in the map file.
 
@@ -1471,6 +1471,10 @@ Verification: passed. Line endings: LF, as in the map file.
 - `event:AnimalPig`: nominal/min/max 6/1/2 -> 4/1/2 (animal balance closer to even dangerous/huntable (Boss, 2026-11-28 21:54); live since 22:07)
 - `event:AnimalGoat`: nominal/min/max 8/1/3 -> 6/1/3 (animal balance closer to even dangerous/huntable (Boss, 2026-11-28 21:54); live since 22:07)
 - `event:AnimalSheep`: nominal/min/max 5/4/5 -> 4/3/4 (animal balance closer to even dangerous/huntable (Boss, 2026-11-28 21:54); live since 22:07)
+- `event:InfectedCity`: chimp zombie weight 2 -> 8 (about 2% -> 8% of spawns) (more monkeys, they fit the map (Boss, 2026-11-29 01:08))
+- `event:InfectedCityTier1`: chimp zombie weight 2 -> 8 (about 2% -> 8% of spawns) (more monkeys, they fit the map (Boss, 2026-11-29 01:08))
+- `event:InfectedIndustrial`: chimp zombie weight 2 -> 8 (about 2% -> 8% of spawns) (more monkeys, they fit the map (Boss, 2026-11-29 01:08))
+- `event:InfectedVillageTier1`: chimp zombie weight 2 -> 8 (about 2% -> 8% of spawns) (more monkeys, they fit the map (Boss, 2026-11-29 01:08))
 
 **Removed from the map file:** none
 

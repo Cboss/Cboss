@@ -574,6 +574,46 @@
           ],
           "summary": "nominal/min/max 5/4/5 -> 4/3/4",
           "why": "animal balance closer to even dangerous/huntable (Boss, 2026-11-28 21:54); live since 22:07"
+        },
+        "event:InfectedCity": {
+          "edits": [
+            {
+              "find": "max=\"0\" min=\"2\" type=\"BRDK_Chimp_zmb\"",
+              "replace": "max=\"0\" min=\"8\" type=\"BRDK_Chimp_zmb\""
+            }
+          ],
+          "summary": "chimp zombie weight 2 -> 8 (about 2% -> 8% of spawns)",
+          "why": "more monkeys, they fit the map (Boss, 2026-11-29 01:08)"
+        },
+        "event:InfectedCityTier1": {
+          "edits": [
+            {
+              "find": "max=\"0\" min=\"2\" type=\"BRDK_Chimp_zmb\"",
+              "replace": "max=\"0\" min=\"8\" type=\"BRDK_Chimp_zmb\""
+            }
+          ],
+          "summary": "chimp zombie weight 2 -> 8 (about 2% -> 8% of spawns)",
+          "why": "more monkeys, they fit the map (Boss, 2026-11-29 01:08)"
+        },
+        "event:InfectedIndustrial": {
+          "edits": [
+            {
+              "find": "max=\"0\" min=\"2\" type=\"BRDK_Chimp_zmb\"",
+              "replace": "max=\"0\" min=\"8\" type=\"BRDK_Chimp_zmb\""
+            }
+          ],
+          "summary": "chimp zombie weight 2 -> 8 (about 2% -> 8% of spawns)",
+          "why": "more monkeys, they fit the map (Boss, 2026-11-29 01:08)"
+        },
+        "event:InfectedVillageTier1": {
+          "edits": [
+            {
+              "find": "max=\"0\" min=\"2\" type=\"BRDK_Chimp_zmb\"",
+              "replace": "max=\"0\" min=\"8\" type=\"BRDK_Chimp_zmb\""
+            }
+          ],
+          "summary": "chimp zombie weight 2 -> 8 (about 2% -> 8% of spawns)",
+          "why": "more monkeys, they fit the map (Boss, 2026-11-29 01:08)"
         }
       }
     },
