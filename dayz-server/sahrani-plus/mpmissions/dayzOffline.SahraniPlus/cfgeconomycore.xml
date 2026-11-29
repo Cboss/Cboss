@@ -61,6 +61,9 @@ Do not forget to add attribute act="car", if root class represents moveable vehi
 			<file name="types_AzraelKamikazeMod.xml" type="types" />
 			<file name="types_PatrolDrone.xml" type="types" />
 		</ce>
+	<ce folder="CustomTypes/BetterFirstAid_Pouches">
+			<file name="Better_First_Aid_Types.xml" type="types" />
+		</ce>
 	<ce folder="expansion_ce">
 			<file name="expansion_types.xml" type="types" />
 			<file name="expansion_spawnabletypes.xml" type="spawnabletypes" />

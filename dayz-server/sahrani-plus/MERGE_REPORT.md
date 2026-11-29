@@ -1624,8 +1624,9 @@ Patched copy of `../originals/sahrani-plus/cfgeconomycore.xml` (sha256 `8b088584
 | 4 | load Apokot fishing types from CustomTypes/Apokot_Fish | Boss added this block on the live server, 2026-11-27 (Apokot_fishing_mod_Fix @3837317482); expansion_ce block (types + spawnabletypes, no events) placed here to mirror Boss's live edit (19:27, 2026-11-27); BSG Pack 2 (CandyWeapons, CandyClothes) registered (Boss, 2026-11-27 23:17); MunghardsItempack registered 2026-11-28 00:30, then dropped (mod caused a crash loop and is off; Boss, 2026-11-28 19:17); CustomTypes/AZREAL block added by Boss on the live server (seen 2026-11-28 19:20); old CustomTypes/AP block dropped since AZREAL holds the same files (Boss, 2026-11-28 19:30) |
 | 5 | OH mods types switched on | Boss turned the OH mods (BSG Pack 7) on, live edit 2026-11-27 15:16 |
 | 6 | registered 14 CustomTypes folders (MedPlus, CZ/Candy cars, Sibnic heli, SIB boats, Delta Force gear, DeltaGear, SetComplete, Real_Clothing, backpacks, SportRing, Tweaks, VanillaAttachments) | Boss, 2026-11-29 02:22/02:28: register all unlisted CustomTypes except Mass and YRTSK (not on yet); duplicates resolved in the folders on the server |
+| 7 | replaced `<file name="types_PatrolDrone.xml" type="types" />` |  |
 
-Master sha256 `4c4a1550c0eb`. Verification: passed.
+Master sha256 `ff031d399149`. Verification: passed.
 
 ## cfgeventspawns.xml
 
