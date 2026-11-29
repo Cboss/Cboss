@@ -394,8 +394,200 @@
           ],
           "summary": "switched off",
           "why": "fixed-position event with no positions in cfgeventspawns, and StaticObj_Wreck_Uaz_colored_DE is not a class here; off until it gets positions (cleanup pass, 2026-11-27)"
+        },
+        "event:AnimalWolf": {
+          "edits": [
+            {
+              "find": "        <nominal>8</nominal>\n        <min>4</min>\n        <max>6</max>",
+              "replace": "        <nominal>10</nominal>\n        <min>4</min>\n        <max>6</max>"
+            }
+          ],
+          "summary": "nominal/min/max 8/4/6 -> 10/4/6",
+          "why": "animal balance closer to even dangerous/huntable (Boss, 2026-11-28 21:54); live since 22:07"
+        },
+        "event:AnimalLion": {
+          "edits": [
+            {
+              "find": "\t\t<nominal>5</nominal>\n\t\t<min>2</min>\n\t\t<max>5</max>",
+              "replace": "\t\t<nominal>8</nominal>\n\t\t<min>4</min>\n\t\t<max>8</max>"
+            }
+          ],
+          "summary": "nominal/min/max 5/2/5 -> 8/4/8",
+          "why": "animal balance closer to even dangerous/huntable (Boss, 2026-11-28 21:54); live since 22:07"
+        },
+        "event:AnimalHyena": {
+          "edits": [
+            {
+              "find": "\t\t<nominal>5</nominal>\n\t\t<min>2</min>\n\t\t<max>5</max>",
+              "replace": "\t\t<nominal>8</nominal>\n\t\t<min>4</min>\n\t\t<max>8</max>"
+            }
+          ],
+          "summary": "nominal/min/max 5/2/5 -> 8/4/8",
+          "why": "animal balance closer to even dangerous/huntable (Boss, 2026-11-28 21:54); live since 22:07"
+        },
+        "event:AnimalBengalTiger": {
+          "edits": [
+            {
+              "find": "\t\t<nominal>5</nominal>\n\t\t<min>2</min>\n\t\t<max>5</max>",
+              "replace": "\t\t<nominal>8</nominal>\n\t\t<min>4</min>\n\t\t<max>8</max>"
+            }
+          ],
+          "summary": "nominal/min/max 5/2/5 -> 8/4/8",
+          "why": "animal balance closer to even dangerous/huntable (Boss, 2026-11-28 21:54); live since 22:07"
+        },
+        "event:AnimalJaguar": {
+          "edits": [
+            {
+              "find": "\t\t<nominal>4</nominal>\n\t\t<min>2</min>\n\t\t<max>4</max>",
+              "replace": "\t\t<nominal>8</nominal>\n\t\t<min>4</min>\n\t\t<max>8</max>"
+            }
+          ],
+          "summary": "nominal/min/max 4/2/4 -> 8/4/8",
+          "why": "animal balance closer to even dangerous/huntable (Boss, 2026-11-28 21:54); live since 22:07"
+        },
+        "event:AnimalLeopard": {
+          "edits": [
+            {
+              "find": "\t\t<nominal>6</nominal>\n\t\t<min>4</min>\n\t\t<max>6</max>",
+              "replace": "\t\t<nominal>8</nominal>\n\t\t<min>4</min>\n\t\t<max>8</max>"
+            }
+          ],
+          "summary": "nominal/min/max 6/4/6 -> 8/4/8",
+          "why": "animal balance closer to even dangerous/huntable (Boss, 2026-11-28 21:54); live since 22:07"
+        },
+        "event:AnimalBlackBear": {
+          "edits": [
+            {
+              "find": "\t\t<nominal>6</nominal>\n\t\t<min>4</min>\n\t\t<max>6</max>",
+              "replace": "\t\t<nominal>8</nominal>\n\t\t<min>4</min>\n\t\t<max>8</max>"
+            }
+          ],
+          "summary": "nominal/min/max 6/4/6 -> 8/4/8",
+          "why": "animal balance closer to even dangerous/huntable (Boss, 2026-11-28 21:54); live since 22:07"
+        },
+        "event:AnimalCoyote": {
+          "edits": [
+            {
+              "find": "\t\t<nominal>5</nominal>\n\t\t<min>2</min>\n\t\t<max>5</max>",
+              "replace": "\t\t<nominal>6</nominal>\n\t\t<min>3</min>\n\t\t<max>6</max>"
+            }
+          ],
+          "summary": "nominal/min/max 5/2/5 -> 6/3/6",
+          "why": "animal balance closer to even dangerous/huntable (Boss, 2026-11-28 21:54); live since 22:07"
+        },
+        "event:AnimalHippo": {
+          "edits": [
+            {
+              "find": "\t\t<nominal>10</nominal>\n\t\t<min>5</min>\n\t\t<max>10</max>",
+              "replace": "\t\t<nominal>6</nominal>\n\t\t<min>3</min>\n\t\t<max>6</max>"
+            }
+          ],
+          "summary": "nominal/min/max 10/5/10 -> 6/3/6",
+          "why": "animal balance closer to even dangerous/huntable (Boss, 2026-11-28 21:54); live since 22:07"
+        },
+        "event:AnimalHorse": {
+          "edits": [
+            {
+              "find": "\t\t<nominal>6</nominal>\n\t\t<min>4</min>\n\t\t<max>6</max>",
+              "replace": "\t\t<nominal>4</nominal>\n\t\t<min>2</min>\n\t\t<max>4</max>"
+            }
+          ],
+          "summary": "nominal/min/max 6/4/6 -> 4/2/4",
+          "why": "animal balance closer to even dangerous/huntable (Boss, 2026-11-28 21:54); live since 22:07"
+        },
+        "event:AnimalDonkey": {
+          "edits": [
+            {
+              "find": "\t\t<nominal>6</nominal>\n\t\t<min>4</min>\n\t\t<max>6</max>",
+              "replace": "\t\t<nominal>4</nominal>\n\t\t<min>2</min>\n\t\t<max>4</max>"
+            }
+          ],
+          "summary": "nominal/min/max 6/4/6 -> 4/2/4",
+          "why": "animal balance closer to even dangerous/huntable (Boss, 2026-11-28 21:54); live since 22:07"
+        },
+        "event:AnimalCattle": {
+          "edits": [
+            {
+              "find": "\t\t<nominal>6</nominal>\n\t\t<min>4</min>\n\t\t<max>6</max>",
+              "replace": "\t\t<nominal>4</nominal>\n\t\t<min>2</min>\n\t\t<max>4</max>"
+            }
+          ],
+          "summary": "nominal/min/max 6/4/6 -> 4/2/4",
+          "why": "animal balance closer to even dangerous/huntable (Boss, 2026-11-28 21:54); live since 22:07"
+        },
+        "event:AnimalOstrich": {
+          "edits": [
+            {
+              "find": "\t\t<nominal>6</nominal>\n\t\t<min>4</min>\n\t\t<max>6</max>",
+              "replace": "\t\t<nominal>4</nominal>\n\t\t<min>2</min>\n\t\t<max>4</max>"
+            }
+          ],
+          "summary": "nominal/min/max 6/4/6 -> 4/2/4",
+          "why": "animal balance closer to even dangerous/huntable (Boss, 2026-11-28 21:54); live since 22:07"
+        },
+        "event:AnimalTapir": {
+          "edits": [
+            {
+              "find": "\t\t<nominal>6</nominal>\n\t\t<min>4</min>\n\t\t<max>6</max>",
+              "replace": "\t\t<nominal>4</nominal>\n\t\t<min>2</min>\n\t\t<max>4</max>"
+            }
+          ],
+          "summary": "nominal/min/max 6/4/6 -> 4/2/4",
+          "why": "animal balance closer to even dangerous/huntable (Boss, 2026-11-28 21:54); live since 22:07"
+        },
+        "event:AnimalBighornRam": {
+          "edits": [
+            {
+              "find": "\t\t<nominal>6</nominal>\n\t\t<min>4</min>\n\t\t<max>6</max>",
+              "replace": "\t\t<nominal>5</nominal>\n\t\t<min>3</min>\n\t\t<max>5</max>"
+            }
+          ],
+          "summary": "nominal/min/max 6/4/6 -> 5/3/5",
+          "why": "animal balance closer to even dangerous/huntable (Boss, 2026-11-28 21:54); live since 22:07"
+        },
+        "event:AnimalPig": {
+          "edits": [
+            {
+              "find": "        <nominal>6</nominal>\n        <min>1</min>\n        <max>2</max>",
+              "replace": "        <nominal>4</nominal>\n        <min>1</min>\n        <max>2</max>"
+            }
+          ],
+          "summary": "nominal/min/max 6/1/2 -> 4/1/2",
+          "why": "animal balance closer to even dangerous/huntable (Boss, 2026-11-28 21:54); live since 22:07"
+        },
+        "event:AnimalGoat": {
+          "edits": [
+            {
+              "find": "        <nominal>8</nominal>\n        <min>1</min>\n        <max>3</max>",
+              "replace": "        <nominal>6</nominal>\n        <min>1</min>\n        <max>3</max>"
+            }
+          ],
+          "summary": "nominal/min/max 8/1/3 -> 6/1/3",
+          "why": "animal balance closer to even dangerous/huntable (Boss, 2026-11-28 21:54); live since 22:07"
+        },
+        "event:AnimalSheep": {
+          "edits": [
+            {
+              "find": "        <nominal>5</nominal>\n        <min>4</min>\n        <max>5</max>",
+              "replace": "        <nominal>4</nominal>\n        <min>3</min>\n        <max>4</max>"
+            }
+          ],
+          "summary": "nominal/min/max 5/4/5 -> 4/3/4",
+          "why": "animal balance closer to even dangerous/huntable (Boss, 2026-11-28 21:54); live since 22:07"
         }
       }
+    },
+    {
+      "type": "patch",
+      "from": "../originals/sahrani-plus/db/globals.xml",
+      "output": "mpmissions/dayzOffline.SahraniPlus/db/globals.xml",
+      "edits": [
+        {
+          "find": "<var name=\"AnimalMaxCount\" type=\"0\" value=\"300\"/>",
+          "replace": "<var name=\"AnimalMaxCount\" type=\"0\" value=\"450\"/>",
+          "why": "room for the bigger animal counts (Boss, 2026-11-28 21:54); live since 22:07. ZombieMaxCount stays 1800 for now"
+        }
+      ]
     },
     {
       "type": "patch",
@@ -424,9 +616,9 @@
     },
     {
       "type": "copy",
-      "from": "../originals/sahrani-plus/env/wolf_territories.xml",
+      "from": "../originals/generated-predator-zones/lion_territories.xml",
       "output": "mpmissions/dayzOffline.SahraniPlus/env/lion_territories.xml",
-      "why": "Lion's own territory file (Boss, 2026-11-27). Zones are a copy of the map's wolf_territories.xml for now, the stopgap it used before; redraw to give Lion its own areas"
+      "why": "Lion's own open-ground territories (9), generated by tools/make_predator_zones.py from the map author's zones (Boss, 2026-11-28); live since 22:07"
     },
     {
       "type": "copy",
@@ -436,9 +628,9 @@
     },
     {
       "type": "copy",
-      "from": "../originals/sahrani-plus/env/wolf_territories.xml",
+      "from": "../originals/generated-predator-zones/hyena_territories.xml",
       "output": "mpmissions/dayzOffline.SahraniPlus/env/hyena_territories.xml",
-      "why": "Hyena's own territory file (Boss, 2026-11-27). Zones are a copy of the map's wolf_territories.xml for now, the stopgap it used before; redraw to give Hyena its own areas"
+      "why": "Hyena's own open-ground territories (9), generated by tools/make_predator_zones.py from the map author's zones (Boss, 2026-11-28); live since 22:07"
     },
     {
       "type": "copy",

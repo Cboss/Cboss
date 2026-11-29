@@ -32,7 +32,7 @@ Entry merge: `../originals/sahrani-plus/db/events.xml` (Sahrani Plus (map author
 |---|---|---|---|
 | Sahrani Plus (map author) | `9f046db0618d` | 1744 | 80 |
 | Bohemia vanilla Chernarus | `4089710dfa15` | 1230 | 61 |
-| **Master** | `b4d0d939876a` | 1909 | 90 |
+| **Master** | `6927076d637b` | 1909 | 90 |
 
 Verification: passed. Line endings: LF, as in the map file.
 
@@ -1453,6 +1453,24 @@ Verification: passed. Line endings: LF, as in the map file.
 - `event:VehicleOffroad02`: switched on, nominal 2 / min 1 / max 2 (map shipped all car events off; Boss wants cars on but minimal (2026-11-27))
 - `event:VehicleTruck01`: switched on, nominal 2 / min 1 / max 3 (map shipped all car events off; Boss wants cars on but minimal (2026-11-27))
 - `event:StaticUAZCustom`: switched off (fixed-position event with no positions in cfgeventspawns, and StaticObj_Wreck_Uaz_colored_DE is not a class here; off until it gets positions (cleanup pass, 2026-11-27))
+- `event:AnimalWolf`: nominal/min/max 8/4/6 -> 10/4/6 (animal balance closer to even dangerous/huntable (Boss, 2026-11-28 21:54); live since 22:07)
+- `event:AnimalLion`: nominal/min/max 5/2/5 -> 8/4/8 (animal balance closer to even dangerous/huntable (Boss, 2026-11-28 21:54); live since 22:07)
+- `event:AnimalHyena`: nominal/min/max 5/2/5 -> 8/4/8 (animal balance closer to even dangerous/huntable (Boss, 2026-11-28 21:54); live since 22:07)
+- `event:AnimalBengalTiger`: nominal/min/max 5/2/5 -> 8/4/8 (animal balance closer to even dangerous/huntable (Boss, 2026-11-28 21:54); live since 22:07)
+- `event:AnimalJaguar`: nominal/min/max 4/2/4 -> 8/4/8 (animal balance closer to even dangerous/huntable (Boss, 2026-11-28 21:54); live since 22:07)
+- `event:AnimalLeopard`: nominal/min/max 6/4/6 -> 8/4/8 (animal balance closer to even dangerous/huntable (Boss, 2026-11-28 21:54); live since 22:07)
+- `event:AnimalBlackBear`: nominal/min/max 6/4/6 -> 8/4/8 (animal balance closer to even dangerous/huntable (Boss, 2026-11-28 21:54); live since 22:07)
+- `event:AnimalCoyote`: nominal/min/max 5/2/5 -> 6/3/6 (animal balance closer to even dangerous/huntable (Boss, 2026-11-28 21:54); live since 22:07)
+- `event:AnimalHippo`: nominal/min/max 10/5/10 -> 6/3/6 (animal balance closer to even dangerous/huntable (Boss, 2026-11-28 21:54); live since 22:07)
+- `event:AnimalHorse`: nominal/min/max 6/4/6 -> 4/2/4 (animal balance closer to even dangerous/huntable (Boss, 2026-11-28 21:54); live since 22:07)
+- `event:AnimalDonkey`: nominal/min/max 6/4/6 -> 4/2/4 (animal balance closer to even dangerous/huntable (Boss, 2026-11-28 21:54); live since 22:07)
+- `event:AnimalCattle`: nominal/min/max 6/4/6 -> 4/2/4 (animal balance closer to even dangerous/huntable (Boss, 2026-11-28 21:54); live since 22:07)
+- `event:AnimalOstrich`: nominal/min/max 6/4/6 -> 4/2/4 (animal balance closer to even dangerous/huntable (Boss, 2026-11-28 21:54); live since 22:07)
+- `event:AnimalTapir`: nominal/min/max 6/4/6 -> 4/2/4 (animal balance closer to even dangerous/huntable (Boss, 2026-11-28 21:54); live since 22:07)
+- `event:AnimalBighornRam`: nominal/min/max 6/4/6 -> 5/3/5 (animal balance closer to even dangerous/huntable (Boss, 2026-11-28 21:54); live since 22:07)
+- `event:AnimalPig`: nominal/min/max 6/1/2 -> 4/1/2 (animal balance closer to even dangerous/huntable (Boss, 2026-11-28 21:54); live since 22:07)
+- `event:AnimalGoat`: nominal/min/max 8/1/3 -> 6/1/3 (animal balance closer to even dangerous/huntable (Boss, 2026-11-28 21:54); live since 22:07)
+- `event:AnimalSheep`: nominal/min/max 5/4/5 -> 4/3/4 (animal balance closer to even dangerous/huntable (Boss, 2026-11-28 21:54); live since 22:07)
 
 **Removed from the map file:** none
 
@@ -1461,6 +1479,16 @@ Verification: passed. Line endings: LF, as in the map file.
 **Only in Bohemia vanilla Chernarus, not added:** `event:AnimalCow`, `event:InfectedArmy`, `event:InfectedArmyDesert`, `event:InfectedArmyHard`, `event:InfectedFirefighter`, `event:InfectedPolice`, `event:InfectedPoliceHard`, `event:InfectedSpooky`, `event:StaticMilitaryConvoy`, `event:StaticPoliceCar`, `event:StaticPoliceSituation`, `event:VehicleCivilianSedan`, `event:VehicleHatchback02`, `event:VehicleMotorbike`, `event:VehicleOffroadHatchback`, `event:VehicleSedan02`
 
 **Only in the map file, kept:** 45
+
+## globals.xml
+
+Patched copy of `../originals/sahrani-plus/db/globals.xml` (sha256 `83bb76aa9435`) → `mpmissions/dayzOffline.SahraniPlus/db/globals.xml`.
+
+| # | Change | Why |
+|---|---|---|
+| 1 | replaced `<var name="AnimalMaxCount" type="0" value="300"/>` | room for the bigger animal counts (Boss, 2026-11-28 21:54); live since 22:07. ZombieMaxCount stays 1800 for now |
+
+Master sha256 `e0812e87667e`. Verification: passed.
 
 ## cfgenvironment.xml
 
@@ -1476,7 +1504,7 @@ Master sha256 `17bbc6534e28`. Verification: passed.
 
 ## lion_territories.xml
 
-Unchanged copy of `../originals/sahrani-plus/env/wolf_territories.xml` (sha256 `a7c3086b7a80`). Lion's own territory file (Boss, 2026-11-27). Zones are a copy of the map's wolf_territories.xml for now, the stopgap it used before; redraw to give Lion its own areas
+Unchanged copy of `../originals/generated-predator-zones/lion_territories.xml` (sha256 `9bb56b203541`). Lion's own open-ground territories (9), generated by tools/make_predator_zones.py from the map author's zones (Boss, 2026-11-28); live since 22:07
 
 ## bengal_tiger_territories.xml
 
@@ -1484,7 +1512,7 @@ Unchanged copy of `../originals/sahrani-plus/env/bear_territories.xml` (sha256 `
 
 ## hyena_territories.xml
 
-Unchanged copy of `../originals/sahrani-plus/env/wolf_territories.xml` (sha256 `a7c3086b7a80`). Hyena's own territory file (Boss, 2026-11-27). Zones are a copy of the map's wolf_territories.xml for now, the stopgap it used before; redraw to give Hyena its own areas
+Unchanged copy of `../originals/generated-predator-zones/hyena_territories.xml` (sha256 `cd5ecbcdaf6a`). Hyena's own open-ground territories (9), generated by tools/make_predator_zones.py from the map author's zones (Boss, 2026-11-28); live since 22:07
 
 ## coyote_territories.xml
 

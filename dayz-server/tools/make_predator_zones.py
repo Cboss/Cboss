@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate predator territory files for Sahrani from the map author's own zones.
+"""Generate animal territory files for Sahrani from the map author's own zones.
 
 Every zone point comes from the map author's env/*_territories.xml (so it is on
 land), and each predator gets its own territories, placed where few buildings
@@ -16,19 +16,43 @@ ORIG = os.path.join(HERE, "..", "originals")
 FOREST = {"bear", "wolf", "red_deer", "roe_deer", "wild_boar"}
 OPEN = {"cattle", "sheep_goat", "hare", "domestic_animals", "pig"}
 
-# species: (territories, habitat, max buildings within 400 m, zone names, north bias)
+# The Predator Zone (Boss, 2026-11-28): the NW highlands. Big cats and bears
+# live only here; lion and hyena get open ground elsewhere; wolf and coyote
+# stay map-wide.
+PREDATOR_ZONE = (6000.0, 10000.0, 15500.0, 17750.0)  # x0, x1, z0, z1
+HUNT = ("HuntingGround", "Rest", "Graze")
+GRAZE = ("Graze", "Rest", "Water")
+
+# species: (territories, habitat, max buildings within 400 m, zone names,
+#           bias, box, same-species gap, gap to others, cluster radius)
+# habitat None = any author zone; box limits seeds and zones to that area.
+PZ = dict(box=PREDATOR_ZONE, same=700.0, other=400.0, cluster=350.0)
+MAP = dict(box=None, same=1800.0, other=900.0, cluster=600.0)
 SPECIES = {
-    "bengal_tiger": (7, FOREST, 4, ("HuntingGround", "Rest", "Graze"), None),
-    "jaguar":       (6, FOREST, 4, ("HuntingGround", "Rest", "Graze"), "south"),
-    "leopard":      (8, FOREST, 4, ("HuntingGround", "Rest", "Graze"), None),
-    "black_bear":   (8, FOREST, 4, ("HuntingGround", "Rest", "Graze"), "north"),
-    "lion":         (9, OPEN,   4, ("HuntingGround", "Rest", "Water"), "south"),
-    "hyena":        (9, OPEN,   4, ("HuntingGround", "Rest", "Water"), None),
-    "rhinoceros":   (6, OPEN,   4, ("Graze", "Rest", "Water"), "south"),
-    "coyote":       (7, None,  10, ("HuntingGround", "Rest", "Water"), None),
+    # Predator Zone
+    "bengal_tiger": (5, None, 8, HUNT, None, PZ),
+    "jaguar":       (4, None, 8, HUNT, None, PZ),
+    "leopard":      (5, None, 8, HUNT, None, PZ),
+    "black_bear":   (5, None, 8, HUNT, None, PZ),
+    "bear":         (4, None, 8, HUNT, None, PZ),
+    # Open-ground predators
+    "lion":         (8, OPEN, 4, ("HuntingGround", "Rest", "Water"), "south", MAP),
+    "hyena":        (8, OPEN, 4, ("HuntingGround", "Rest", "Water"), None, MAP),
+    "coyote":       (7, None, 10, ("HuntingGround", "Rest", "Water"), None, MAP),
+    # Huntable game, each spread out on its own ground
+    "rhinoceros":   (6, OPEN, 4, GRAZE, "south", MAP),
+    "antelope":     (8, OPEN, 6, GRAZE, None, MAP),
+    "ostrich":      (7, OPEN, 6, GRAZE, "south", MAP),
+    "horse":        (7, OPEN | FOREST, 6, GRAZE, None, MAP),
+    "tapir":        (7, FOREST, 6, GRAZE, "south", MAP),
+    "bighorn_ram":  (7, FOREST, 6, GRAZE, "north", MAP),
+    "donkey":       (7, OPEN, 15, GRAZE, None, MAP),
 }
-SAME_GAP, OTHER_GAP, CLUSTER_R = 1800.0, 900.0, 600.0
 COLORS = ("1073698048", "1107252480")
+
+
+def inbox(box, x, z):
+    return box is None or (box[0] <= x <= box[1] and box[2] <= z <= box[3])
 
 
 def load():
@@ -64,25 +88,31 @@ def main(out):
     # Pick seeds round-robin so no species takes all the best spots.
     picked = {s: [] for s in SPECIES}
     cands = {}
-    for s, (n, hab, maxd, _, bias) in SPECIES.items():
-        c = [i for i, p in enumerate(pool) if d[i] <= maxd and (hab is None or p[0] in hab)]
+    for s, (n, hab, maxd, _, bias, g) in SPECIES.items():
+        c = [i for i, p in enumerate(pool) if d[i] <= maxd and (hab is None or p[0] in hab)
+             and inbox(g["box"], p[2], p[3])
+             # nobody else seeds inside the Predator Zone
+             and (g["box"] is not None or not inbox(PREDATOR_ZONE, p[2], p[3]))]
         key = lambda i: (d[i], -pool[i][3] if bias == "north" else pool[i][3] if bias == "south" else 0, i)
         cands[s] = sorted(c, key=key)
     for rnd in range(max(v[0] for v in SPECIES.values())):
-        for s, (n, *_rest) in SPECIES.items():
+        for s, (n, *_r, g) in SPECIES.items():
             if len(picked[s]) >= n:
                 continue
             for i in cands[s]:
                 pt = (pool[i][2], pool[i][3])
-                if all(dist(pt, (x, z)) >= (SAME_GAP if o == s else OTHER_GAP) for o, x, z in seeds):
+                if all(dist(pt, (x, z)) >= (g["same"] if o == s else
+                                            min(g["other"], SPECIES[o][5]["other"]))
+                       for o, x, z in seeds):
                     seeds.append((s, *pt)); picked[s].append(i); break
     waters = [p for p in pool if p[1] == "Water"]
-    for s, (n, hab, maxd, names, _) in SPECIES.items():
+    for s, (n, hab, maxd, names, _, g) in SPECIES.items():
         lines = ['<?xml version="1.0" encoding="UTF-8"?>', "<territory-type>"]
         for t, i in enumerate(picked[s]):
             sx, sz = pool[i][2], pool[i][3]
             near = sorted((j for j, p in enumerate(pool) if j != i and d[j] <= max(maxd, 8)
-                           and p[1] != "Water" and dist((p[2], p[3]), (sx, sz)) <= CLUSTER_R),
+                           and p[1] != "Water" and inbox(g["box"], p[2], p[3])
+                           and dist((p[2], p[3]), (sx, sz)) <= g["cluster"]),
                           key=lambda j: (dist((pool[j][2], pool[j][3]), (sx, sz)), j))
             pts = [i] + near[:4]
             zones = []
@@ -92,7 +122,8 @@ def main(out):
                     nm = names[2]
                 zones.append((nm, pool[j][2], pool[j][3], min(max(pool[j][4], 100), 200)))
             if names[2] == "Water":
-                w = min(waters, key=lambda p: dist((p[2], p[3]), (sx, sz)))
+                w = min((p for p in waters if inbox(g["box"], p[2], p[3])),
+                        key=lambda p: dist((p[2], p[3]), (sx, sz)))
                 if dist((w[2], w[3]), (sx, sz)) <= 1500:
                     zones.append(("Water", w[2], w[3], min(max(w[4], 100), 150)))
             lines.append(f'    <territory color="{COLORS[t % 2]}">')
