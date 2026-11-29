@@ -174,11 +174,6 @@ Do not forget to add attribute act="car", if root class represents moveable vehi
 	<ce folder="CustomTypes/MyBackPacks">
 		<file name="types.xml" type="types" />
 	</ce>
-	<ce folder="CustomTypes/MyDeltaForceGear">
-		<file name="Delta_Force_Gear_Types.xml" type="types" />
-		<file name="Delta_Force_Medical_types.xml" type="types" />
-		<file name="PSY_types_BlackOut.xml" type="types" />
-	</ce>
 	<ce folder="CustomTypes/NomadBackPack">
 		<file name="types_nomadbackpack.xml" type="types" />
 	</ce>
