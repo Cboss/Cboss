@@ -424,9 +424,9 @@
     },
     {
       "type": "copy",
-      "from": "../originals/generated-predator-zones/lion_territories.xml",
+      "from": "../originals/sahrani-plus/env/wolf_territories.xml",
       "output": "mpmissions/dayzOffline.SahraniPlus/env/lion_territories.xml",
-      "why": "Lion's own territories on open ground away from towns, not shared with any other animal (Boss asked for proper predator zones, 2026-11-28 21:54)"
+      "why": "Lion's own territory file (Boss, 2026-11-27). Zones are a copy of the map's wolf_territories.xml for now, the stopgap it used before; redraw to give Lion its own areas"
     },
     {
       "type": "copy",
@@ -436,9 +436,9 @@
     },
     {
       "type": "copy",
-      "from": "../originals/generated-predator-zones/hyena_territories.xml",
+      "from": "../originals/sahrani-plus/env/wolf_territories.xml",
       "output": "mpmissions/dayzOffline.SahraniPlus/env/hyena_territories.xml",
-      "why": "Hyena's own territories on open ground away from towns, not shared with any other animal (Boss asked for proper predator zones, 2026-11-28 21:54)"
+      "why": "Hyena's own territory file (Boss, 2026-11-27). Zones are a copy of the map's wolf_territories.xml for now, the stopgap it used before; redraw to give Hyena its own areas"
     },
     {
       "type": "copy",
@@ -656,13 +656,6 @@
             "dmax": 2
           },
           "why": "Boss, 2026-11-27: up the zombie counts a little, by 1 or 2. Each zone's dynamic count goes up 1 (min) and 2 (max)"
-        },
-        {
-          "tag": "zone",
-          "add_to_attrs": {
-            "dmin": 1
-          },
-          "why": "more infected: +1 minimum per zone to fill the raised ZombieMaxCount 2200 (Boss, 2026-11-28 21:46)"
         }
       ]
     },
@@ -1017,18 +1010,6 @@
           ],
           "why": "CE logs 'does not exist' for these on the 11/28 boots: the classes are not in the current OH build. Commented out to quiet the log (Boss, 2026-11-28 14:36)",
           "label": "not in current OH build (2026-11-28)"
-        }
-      ]
-    },
-    {
-      "type": "patch",
-      "from": "../originals/sahrani-plus/db/globals.xml",
-      "output": "mpmissions/dayzOffline.SahraniPlus/db/globals.xml",
-      "edits": [
-        {
-          "find": "<var name=\"ZombieMaxCount\" type=\"0\" value=\"1800\"/>",
-          "replace": "<var name=\"ZombieMaxCount\" type=\"0\" value=\"2200\"/>",
-          "why": "more infected; the 1800 cap was holding the zones back (Boss, 2026-11-28 21:46)"
         }
       ]
     }

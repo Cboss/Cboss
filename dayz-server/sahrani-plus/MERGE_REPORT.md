@@ -1476,7 +1476,7 @@ Master sha256 `17bbc6534e28`. Verification: passed.
 
 ## lion_territories.xml
 
-Unchanged copy of `../originals/generated-predator-zones/lion_territories.xml` (sha256 `9bb56b203541`). Lion's own territories on open ground away from towns, not shared with any other animal (Boss asked for proper predator zones, 2026-11-28 21:54)
+Unchanged copy of `../originals/sahrani-plus/env/wolf_territories.xml` (sha256 `a7c3086b7a80`). Lion's own territory file (Boss, 2026-11-27). Zones are a copy of the map's wolf_territories.xml for now, the stopgap it used before; redraw to give Lion its own areas
 
 ## bengal_tiger_territories.xml
 
@@ -1484,7 +1484,7 @@ Unchanged copy of `../originals/sahrani-plus/env/bear_territories.xml` (sha256 `
 
 ## hyena_territories.xml
 
-Unchanged copy of `../originals/generated-predator-zones/hyena_territories.xml` (sha256 `cd5ecbcdaf6a`). Hyena's own territories on open ground away from towns, not shared with any other animal (Boss asked for proper predator zones, 2026-11-28 21:54)
+Unchanged copy of `../originals/sahrani-plus/env/wolf_territories.xml` (sha256 `a7c3086b7a80`). Hyena's own territory file (Boss, 2026-11-27). Zones are a copy of the map's wolf_territories.xml for now, the stopgap it used before; redraw to give Hyena its own areas
 
 ## coyote_territories.xml
 
@@ -1610,9 +1610,8 @@ Patched copy of `../originals/sahrani-plus/env/zombie_territories.xml` (sha256 `
 | # | Change | Why |
 |---|---|---|
 | 1 | dmin +1, dmax +2 on all 546 <zone> | Boss, 2026-11-27: up the zombie counts a little, by 1 or 2. Each zone's dynamic count goes up 1 (min) and 2 (max) |
-| 2 | dmin +1 on all 546 <zone> | more infected: +1 minimum per zone to fill the raised ZombieMaxCount 2200 (Boss, 2026-11-28 21:46) |
 
-Master sha256 `4479cf952a04`. Verification: passed.
+Master sha256 `6d6dd6e2a6b3`. Verification: passed.
 
 ## NM_TYPES.xml
 
@@ -1744,13 +1743,3 @@ Patched copy of `../originals/sahrani-plus/CustomTypes/OH_Mods/OH_Clothing_types
 | 1 | commented out 7 types: OH_double_Armband_Blue, OH_double_Armband_Green, OH_double_Armband_Orange, OH_double_Armband_Pink, OH_double_Armband_Red, OH_double_Armband_White, OH_double_Armband_Yellow | CE logs 'does not exist' for these on the 11/28 boots: the classes are not in the current OH build. Commented out to quiet the log (Boss, 2026-11-28 14:36) |
 
 Master sha256 `d6f8c3c96c59`. Verification: passed.
-
-## globals.xml
-
-Patched copy of `../originals/sahrani-plus/db/globals.xml` (sha256 `83bb76aa9435`) → `mpmissions/dayzOffline.SahraniPlus/db/globals.xml`.
-
-| # | Change | Why |
-|---|---|---|
-| 1 | replaced `<var name="ZombieMaxCount" type="0" value="1800"/>` | more infected; the 1800 cap was holding the zones back (Boss, 2026-11-28 21:46) |
-
-Master sha256 `b33ffb5bc15d`. Verification: passed.
