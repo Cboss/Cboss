@@ -62,6 +62,8 @@ World script 32635/33554 kB (97%), about 900 kB left. CE init OK, 258 ignored ty
 | 52 | @3827406739 | Better First Aid |
 | 53 | @3277130230 | Dynamic AI Missions for Expansion AI |
 
+Added 16:51 boot (55 mods): Marmite Hip Bag, Marmite Belt Medkit (no types needed). World 32662/33554 kB.
+
 Not on the line: Pack 5, Pack 11 (@3725623071), MunghardsItempack (@1734713776, crashes CE init).
 
 ## Types on disk, deliberately not registered
