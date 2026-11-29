@@ -1888,7 +1888,7 @@
         </children>
     </event>
     <event name="AnimalWolf">
-        <nominal>10</nominal>
+        <nominal>14</nominal>
         <min>4</min>
         <max>6</max>
         <lifetime>180</lifetime>
