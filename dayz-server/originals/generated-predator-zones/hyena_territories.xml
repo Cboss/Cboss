@@ -54,4 +54,15 @@
         <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="8312" z="15404.8" r="100"/>
         <zone name="Water" smin="0" smax="0" dmin="0" dmax="0" x="8329.38" z="15185.6" r="100"/>
     </territory>
+    <territory color="1107252480">
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="5422" z="15592" r="100"/>
+    </territory>
+    <territory color="1073698048">
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="15626" z="9434" r="100"/>
+        <zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="15724" z="9532" r="100"/>
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="15702" z="9636" r="100"/>
+        <zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="15796.4" z="9658.18" r="100"/>
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="15286" z="9430" r="100"/>
+        <zone name="Water" smin="0" smax="0" dmin="0" dmax="0" x="15314.5" z="9745.45" r="100"/>
+    </territory>
 </territory-type>

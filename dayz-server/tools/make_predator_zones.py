@@ -22,8 +22,8 @@ SPECIES = {
     "jaguar":       (6, FOREST, 4, ("HuntingGround", "Rest", "Graze"), "south"),
     "leopard":      (8, FOREST, 4, ("HuntingGround", "Rest", "Graze"), None),
     "black_bear":   (8, FOREST, 4, ("HuntingGround", "Rest", "Graze"), "north"),
-    "lion":         (7, OPEN,   4, ("HuntingGround", "Rest", "Water"), "south"),
-    "hyena":        (7, OPEN,   4, ("HuntingGround", "Rest", "Water"), None),
+    "lion":         (9, OPEN,   4, ("HuntingGround", "Rest", "Water"), "south"),
+    "hyena":        (9, OPEN,   4, ("HuntingGround", "Rest", "Water"), None),
     "rhinoceros":   (6, OPEN,   4, ("Graze", "Rest", "Water"), "south"),
     "coyote":       (7, None,  10, ("HuntingGround", "Rest", "Water"), None),
 }

@@ -38,4 +38,20 @@
         <zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="15054" z="8578" r="100"/>
         <zone name="Water" smin="0" smax="0" dmin="0" dmax="0" x="14754" z="8790.1" r="100"/>
     </territory>
+    <territory color="1107252480">
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="11254" z="10346" r="100"/>
+        <zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="11223.8" z="10182.5" r="100"/>
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="11128" z="10458" r="100"/>
+        <zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="10908" z="10694" r="100"/>
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="10784" z="10488" r="100"/>
+        <zone name="Water" smin="0" smax="0" dmin="0" dmax="0" x="11195.7" z="9207.86" r="100"/>
+    </territory>
+    <territory color="1073698048">
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="15338" z="12890" r="100"/>
+        <zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="15366" z="12702" r="100"/>
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="15396" z="13076" r="100"/>
+        <zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="15360" z="12534" r="100"/>
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="15314" z="12396" r="100"/>
+        <zone name="Water" smin="0" smax="0" dmin="0" dmax="0" x="15792" z="13392" r="125"/>
+    </territory>
 </territory-type>

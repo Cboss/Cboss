@@ -1476,7 +1476,7 @@ Master sha256 `17bbc6534e28`. Verification: passed.
 
 ## lion_territories.xml
 
-Unchanged copy of `../originals/generated-predator-zones/lion_territories.xml` (sha256 `856f1169439f`). Lion's own territories on open ground away from towns, not shared with any other animal (Boss asked for proper predator zones, 2026-11-28 21:54)
+Unchanged copy of `../originals/generated-predator-zones/lion_territories.xml` (sha256 `9bb56b203541`). Lion's own territories on open ground away from towns, not shared with any other animal (Boss asked for proper predator zones, 2026-11-28 21:54)
 
 ## bengal_tiger_territories.xml
 
@@ -1484,7 +1484,7 @@ Unchanged copy of `../originals/sahrani-plus/env/bear_territories.xml` (sha256 `
 
 ## hyena_territories.xml
 
-Unchanged copy of `../originals/generated-predator-zones/hyena_territories.xml` (sha256 `9f90b1100855`). Hyena's own territories on open ground away from towns, not shared with any other animal (Boss asked for proper predator zones, 2026-11-28 21:54)
+Unchanged copy of `../originals/generated-predator-zones/hyena_territories.xml` (sha256 `cd5ecbcdaf6a`). Hyena's own territories on open ground away from towns, not shared with any other animal (Boss asked for proper predator zones, 2026-11-28 21:54)
 
 ## coyote_territories.xml
 
