@@ -62,3 +62,6 @@ Open (report only, not edited): Ambulance zombies are Chernarus names (use ZmbM_
 
 ## 2026-11-30 CookZ removed (Boss dropped CookZ)
 Food.json 181->112 (69 CookZ_* removed) EF354CD1->1051437BD8AC1ED6667B7E85EF233F4DAF42DD521B5C20F7050A296514B4884A. No other pool or HM file had CookZ.
+
+## 2026-11-30 creatures removed (Boss: not realistic)
+Survival.json 116->90 (26 BRDK creature-pack parts removed) E0A3E932->136B16D251FC30E323A944A2EB1CA8A6B146F3E33D7DC5F67B15C6AF8A96738D.

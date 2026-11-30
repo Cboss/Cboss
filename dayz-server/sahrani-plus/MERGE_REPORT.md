@@ -1743,8 +1743,10 @@ Patched copy of `../originals/sahrani-plus/cfgeconomycore.xml` (sha256 `8b088584
 | 6 | registered 14 CustomTypes folders (MedPlus, CZ/Candy cars, Sibnic heli, SIB boats, Delta Force gear, DeltaGear, SetComplete, Real_Clothing, backpacks, SportRing, Tweaks, VanillaAttachments) | Boss, 2026-11-29 02:22/02:28: register all unlisted CustomTypes except Mass and YRTSK (not on yet); duplicates resolved in the folders on the server |
 | 7 | replaced `<file name="types_PatrolDrone.xml" type="types" />` |  |
 | 8 | register CustomTypes/BeetleAnimals + register CustomTypes/YRTSK_Mods (5 files) | Boss 2026-11-29: adding Cheetah + Beetle animal pack (Rhino, Camel, Tiger, Panther); live 2026-11-30 (1B17DDBB); YRTSK registered per Boss 2026-11-29 22:48 (E610E9CD) |
+| 9 | BRDK creature pack types off | Boss 2026-11-30: creatures 'not realistic', removed everywhere; BRDK_ZMB_type.xml is all ZMB_PACK_01 creature zombies |
+| 10 | BRDK ZMB_PACK_01 creature zombie types off | Boss 2026-11-30: creatures 'not realistic', removed everywhere; BRDK_ZMB_type.xml is all ZMB_PACK_01 creature zombies |
 
-Master sha256 `4d621e258f73`. Verification: passed.
+Master sha256 `c82e5c4525bd`. Verification: passed.
 
 ## cfgeventspawns.xml
 
