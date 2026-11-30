@@ -1769,11 +1769,11 @@ Patched copy of `../originals/sahrani-plus/cfgweather.xml` (sha256 `75ecbe23571c
 |---|---|---|
 | 1 | overcast 0-0.3 -> 0-1.0 (start 0.45, change every 10-15 min) | Boss chose Nasdara-style weather (2026-11-28 02:03); values from Bohemia's dayzOffline.nasdara/cfgweather.xml; file stays enabled |
 | 2 | fog fixed 0-0.1 -> variable 0.02-0.13 | Boss chose Nasdara-style weather (2026-11-28 02:03); values from Bohemia's dayzOffline.nasdara/cfgweather.xml; file stays enabled |
-| 3 | rain off -> 0-1.0 | Boss chose Nasdara-style weather (2026-11-28 02:03); values from Bohemia's dayzOffline.nasdara/cfgweather.xml; file stays enabled |
-| 4 | rain starts above 0.6 overcast (was 0.8) | Boss chose Nasdara-style weather (2026-11-28 02:03); values from Bohemia's dayzOffline.nasdara/cfgweather.xml; file stays enabled |
+| 3 | rain off -> 0-0.7 (Boss 2026-11-29: a little less rain; was 0-1.0) | Boss chose Nasdara-style weather (2026-11-28 02:03); values from Bohemia's dayzOffline.nasdara/cfgweather.xml; file stays enabled |
+| 4 | rain starts above 0.7 overcast (Boss 2026-11-29: a little less rain; Nasdara 0.6, stock 0.8) | Boss chose Nasdara-style weather (2026-11-28 02:03); values from Bohemia's dayzOffline.nasdara/cfgweather.xml; file stays enabled |
 | 5 | lightning from 0.7 overcast, every 20 s | Boss chose Nasdara-style weather (2026-11-28 02:03); values from Bohemia's dayzOffline.nasdara/cfgweather.xml; file stays enabled |
 
-Master sha256 `786045978885`. Verification: passed.
+Master sha256 `367ebaded3b6`. Verification: passed.
 
 ## furniture_types.xml
 

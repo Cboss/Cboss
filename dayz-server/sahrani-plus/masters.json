@@ -1257,14 +1257,14 @@
         },
         {
           "find": "<current actual=\"0.0\" time=\"120\" duration=\"240\" />\n        <!-- What is the range of the rain value (0..1) -->\n        <limits min=\"0.0\" max=\"0.0\" />\n        <!-- How long does it take to the rain to change from one value to other (time in seconds) -->\n        <timelimits min=\"300\" max=\"600\" />\n        <!-- How much should the rain change (0..1) -->\n        <changelimits min=\"0.0\" max=\"0.0\" />",
-          "replace": "<current actual=\"0.0\" time=\"60\" duration=\"120\" />\n        <!-- What is the range of the rain value (0..1) -->\n        <limits min=\"0.0\" max=\"1.0\" />\n        <!-- How long does it take to the rain to change from one value to other (time in seconds) -->\n        <timelimits min=\"60\" max=\"120\" />\n        <!-- How much should the rain change (0..1) -->\n        <changelimits min=\"0.0\" max=\"1.0\" />",
-          "summary": "rain off -> 0-1.0",
+          "replace": "<current actual=\"0.0\" time=\"60\" duration=\"120\" />\n        <!-- What is the range of the rain value (0..1) -->\n        <limits min=\"0.0\" max=\"0.7\" />\n        <!-- How long does it take to the rain to change from one value to other (time in seconds) -->\n        <timelimits min=\"60\" max=\"120\" />\n        <!-- How much should the rain change (0..1) -->\n        <changelimits min=\"0.0\" max=\"1.0\" />",
+          "summary": "rain off -> 0-0.7 (Boss 2026-11-29: a little less rain; was 0-1.0)",
           "why": "Boss chose Nasdara-style weather (2026-11-28 02:03); values from Bohemia's dayzOffline.nasdara/cfgweather.xml; file stays enabled"
         },
         {
           "find": "<thresholds min=\"0.8\" max=\"1.0\" end=\"60\" />",
-          "replace": "<thresholds min=\"0.6\" max=\"1.0\" end=\"60\" />",
-          "summary": "rain starts above 0.6 overcast (was 0.8)",
+          "replace": "<thresholds min=\"0.7\" max=\"1.0\" end=\"60\" />",
+          "summary": "rain starts above 0.7 overcast (Boss 2026-11-29: a little less rain; Nasdara 0.6, stock 0.8)",
           "why": "Boss chose Nasdara-style weather (2026-11-28 02:03); values from Bohemia's dayzOffline.nasdara/cfgweather.xml; file stays enabled"
         },
         {
