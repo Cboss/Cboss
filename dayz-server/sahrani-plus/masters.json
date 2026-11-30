@@ -1599,8 +1599,8 @@
       "edits": [
         {
           "find": "<current actual=\"0.0\" time=\"120\" duration=\"240\" />\n        <!-- What is the range of the overcast value (0..1) -->\n        <limits min=\"0.0\" max=\"0.3\" />\n        <!-- How long does it take to the overcast to change from one value to other (time in seconds) -->\n        <timelimits min=\"1200\" max=\"2100\" />\n        <!-- How much should the overcast change (0..1) -->\n        <changelimits min=\"0.0\" max=\"0.3\" />",
-          "replace": "<current actual=\"0.45\" time=\"120\" duration=\"240\" />\n        <!-- What is the range of the overcast value (0..1) -->\n        <limits min=\"0.0\" max=\"1.0\" />\n        <!-- How long does it take to the overcast to change from one value to other (time in seconds) -->\n        <timelimits min=\"600\" max=\"900\" />\n        <!-- How much should the overcast change (0..1) -->\n        <changelimits min=\"0.0\" max=\"1.0\" />",
-          "summary": "overcast 0-0.3 -> 0-1.0 (start 0.45, change every 10-15 min)",
+          "replace": "<current actual=\"0.45\" time=\"120\" duration=\"240\" />\n        <!-- What is the range of the overcast value (0..1) -->\n        <limits min=\"0.0\" max=\"1.0\" />\n        <!-- How long does it take to the overcast to change from one value to other (time in seconds) -->\n        <timelimits min=\"1800\" max=\"3600\" />\n        <!-- How much should the overcast change (0..1) -->\n        <changelimits min=\"0.0\" max=\"0.3\" />",
+          "summary": "overcast 0-0.3 -> 0-1.0 (start 0.45); changes at most 0.3 every 30-60 min (2026-11-30 smoothing)",
           "why": "Boss chose Nasdara-style weather (2026-11-28 02:03); values from Bohemia's dayzOffline.nasdara/cfgweather.xml; file stays enabled"
         },
         {
@@ -1623,9 +1623,15 @@
         },
         {
           "find": "<storm density=\"1.0\" threshold=\"0.9\" timeout=\"45\"/>",
-          "replace": "<storm density=\"1.0\" threshold=\"0.7\" timeout=\"20\"/>",
-          "summary": "lightning from 0.7 overcast, every 20 s",
+          "replace": "<storm density=\"1.0\" threshold=\"0.85\" timeout=\"20\"/>",
+          "summary": "lightning from 0.85 overcast (was 0.7 until 2026-11-30), every 20 s",
           "why": "Boss chose Nasdara-style weather (2026-11-28 02:03); values from Bohemia's dayzOffline.nasdara/cfgweather.xml; file stays enabled"
+        },
+        {
+          "find": "<limits min=\"0.0\" max=\"20.0\" />\n        <!-- How long does it take to the wind magnitude to change from one value to other (time in seconds) -->\n        <timelimits min=\"120\" max=\"240\" />\n        <!-- How much should the wind change -->\n        <changelimits min=\"0.0\" max=\"20.0\" />",
+          "replace": "<limits min=\"0.0\" max=\"14.0\" />\n        <!-- How long does it take to the wind magnitude to change from one value to other (time in seconds) -->\n        <timelimits min=\"300\" max=\"600\" />\n        <!-- How much should the wind change -->\n        <changelimits min=\"0.0\" max=\"5.0\" />",
+          "summary": "wind max 20 -> 14 m/s, steps of at most 5 m/s every 5-10 min",
+          "why": "Boss 2026-11-30 card: wind roared then stopped every 10-15 min; smooth overcast/wind swings"
         }
       ]
     },
