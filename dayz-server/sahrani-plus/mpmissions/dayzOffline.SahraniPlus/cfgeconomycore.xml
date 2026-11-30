@@ -132,9 +132,6 @@ Do not forget to add attribute act="car", if root class represents moveable vehi
 			<file name="maharlikaph_boats_types.xml" type="types" />
 			<file name="maharlikaph_boats_spawnabletypes.xml" type="spawnabletypes" />
 		</ce>
-	<ce folder="CustomTypes/CookZ">
-			<file name="cookz_types.xml" type="types" />
-		</ce>
 	<!-- CustomTypes added 2026-11-29 (Boss: register all unlisted CustomTypes) -->
 	<ce folder="CustomTypes/Cars_CandyVehicles">
 		<file name="Candy_RamTRX_types.xml" type="types" />

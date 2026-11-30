@@ -59,3 +59,6 @@ Open (report only, not edited): Ambulance zombies are Chernarus names (use ZmbM_
 - HM_Settings_Bunker_Event.json F19D603621B2B8F3 -> 6DE28B38A3AF9BA0: all 4 lists + SP north_soldier(+Heavy), ussoldier_desert/woodland(+Heavy), ZmbM_usSoldier_normal_Woodland.
 - HM_Settings_Mystery_Boxes.json E7C11F46F87A6BA6 -> C376A234704DF2FF: 17 loose Ammo_* -> matching AmmoBox_*; Mp133Shotgun -> Izh43Shotgun (FNP45_MRDSOptic dropped).
 - HM logs nothing for non-existent Chernarus zombie names (silent no-spawn).
+
+## 2026-11-30 CookZ removed (Boss dropped CookZ)
+Food.json 181->112 (69 CookZ_* removed) EF354CD1->1051437BD8AC1ED6667B7E85EF233F4DAF42DD521B5C20F7050A296514B4884A. No other pool or HM file had CookZ.
