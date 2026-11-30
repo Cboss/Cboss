@@ -226,4 +226,7 @@ Do not forget to add attribute act="car", if root class represents moveable vehi
 	<ce folder="CustomTypes/KHAOS">
 		<file name="spawnabletypes_Khaos.xml" type="spawnabletypes" />
 	</ce>
+	<ce folder="CustomTypes/BeetleAnimals">
+		<file name="types_animals.xml" type="types" />
+	</ce>
 </economycore>

@@ -1489,6 +1489,7 @@ Verification: passed. Line endings: LF, as in the map file.
 |---|---|---|
 | 1 | new event AmbientDuck (BRDK_Duck_nml 2-5, max 60), before AmbientHen | Boss 2026-11-29: no duck event, make one by all water and islands. Live since 2026-11-30 (CBB01BE4) |
 | 2 | new events AnimalBuffalo, AnimalBrahman, AnimalRatel, AnimalWildDog, AmbientLizard | Boss 2026-11-29 new animals; live 2026-11-30 (063773E5) |
+| 3 | 5 events: AnimalBeetleTiger, AnimalBeetleRhino, AnimalOneBlackPanter, AnimalOneCamel, AnimalBeetleCheetah | Boss 2026-11-29 new animal mods; live 2026-11-30 (171FE736) |
 
 ## globals.xml
 
@@ -1514,8 +1515,10 @@ Patched copy of `../originals/sahrani-plus/cfgenvironment.xml` (sha256 `851b838c
 | 5 | AmbientDuck territory (BRDK_Duck_nml, globalCountMax 60) | Boss 2026-11-29 duck event; live 2026-11-30 |
 | 6 | load lizard/buffalo/brahman/ratel/wilddog territory files | Boss 2026-11-29: add monitor lizard, buffalo, Brahman, honey badger, wild dogs; live 2026-11-30 |
 | 7 | Buffalo/Brahman/Ratel/WildDog herd territories + AmbientLizard (max 20) | Boss 2026-11-29 new animals; live 2026-11-30 |
+| 8 | load 5 Beetle/Cheetah territory files | Boss 2026-11-29 new animal mods; live 2026-11-30 |
+| 9 | BeetleTiger/BeetleRhino/OneBlackPanter/OneCamel/BeetleCheetah territories (own AI behaviours per mod README) | Boss 2026-11-29 new animal mods; live 2026-11-30 |
 
-Master sha256 `de941323b735`. Verification: passed.
+Master sha256 `846b7d638e92`. Verification: passed.
 
 ## duck_territories.xml
 
@@ -1564,6 +1567,30 @@ Patched copy of `../originals/sahrani-plus/env/dog_territories.xml` (sha256 `bef
 | 1 | label comment | wilddog own territory file (Boss 2026-11-30); zones start as a copy of the coyote zones |
 
 Master sha256 `76cfae5699ef`. Verification: passed.
+
+## types_animals.xml
+
+Unchanged copy of `../originals/beetle-animals/types_animals.xml` (sha256 `89c76c3d3015`). BeetleAnimalPack + Cheetah types (5), registered 2026-11-30
+
+## beetle_tiger_territories.xml
+
+Unchanged copy of `../originals/generated-beetle-zones/beetle_tiger_territories.xml` (sha256 `006ba58c4404`). zones copied from the neighbour animal on the live server 2026-11-30
+
+## beetle_rhino_territories.xml
+
+Unchanged copy of `../originals/generated-beetle-zones/beetle_rhino_territories.xml` (sha256 `e5bae0f6ee0f`). zones copied from the neighbour animal on the live server 2026-11-30
+
+## one_blackpanter_territories.xml
+
+Unchanged copy of `../originals/generated-beetle-zones/one_blackpanter_territories.xml` (sha256 `8925f5aa669b`). zones copied from the neighbour animal on the live server 2026-11-30
+
+## one_camel_territories.xml
+
+Unchanged copy of `../originals/generated-beetle-zones/one_camel_territories.xml` (sha256 `1bb6999b683a`). zones copied from the neighbour animal on the live server 2026-11-30
+
+## beetle_cheetah_territories.xml
+
+Unchanged copy of `../originals/generated-beetle-zones/beetle_cheetah_territories.xml` (sha256 `eeafdd4a7ae6`). zones copied from the neighbour animal on the live server 2026-11-30
 
 ## lion_territories.xml
 
@@ -1683,8 +1710,9 @@ Patched copy of `../originals/sahrani-plus/cfgeconomycore.xml` (sha256 `8b088584
 | 5 | OH mods types switched on | Boss turned the OH mods (BSG Pack 7) on, live edit 2026-11-27 15:16 |
 | 6 | registered 14 CustomTypes folders (MedPlus, CZ/Candy cars, Sibnic heli, SIB boats, Delta Force gear, DeltaGear, SetComplete, Real_Clothing, backpacks, SportRing, Tweaks, VanillaAttachments) | Boss, 2026-11-29 02:22/02:28: register all unlisted CustomTypes except Mass and YRTSK (not on yet); duplicates resolved in the folders on the server |
 | 7 | replaced `<file name="types_PatrolDrone.xml" type="types" />` |  |
+| 8 | register CustomTypes/BeetleAnimals | Boss 2026-11-29: adding Cheetah + Beetle animal pack (Rhino, Camel, Tiger, Panther); live 2026-11-30 (1B17DDBB) |
 
-Master sha256 `ff031d399149`. Verification: passed.
+Master sha256 `1b17ddbb570a`. Verification: passed.
 
 ## cfgeventspawns.xml
 

@@ -68,3 +68,7 @@ Not on the line: Pack 5, Pack 11 (@3725623071), MunghardsItempack (@1734713776, 
 
 ## Types on disk, deliberately not registered
 BRDK Chupakabra/Dinos/HellHunter/LtlCreature; Zombies_BRDK Mobs-1, ZMB_PACK_02; Hunter Ambulance_types, Speed_Loaders_types; Cars_CZ M1114Humvee, MRAPCougar; KHAOS item files (Items, Money, Storage, AK, M4, Pistol, SodaCans, TeddyBears); Mass; Munghards; MyDeltaForceGear; YRTSK_Mods.
+
+## Added 2026-11-30
+- BeetleAnimalPack @3736703904 (Beetle_tiger, Beetle_Rhino, One_BlackPanter, One_Camel; key Ysama.bikey)
+- Cheetah @3823913708 (Beetle_Cheetah)

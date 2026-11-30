@@ -628,6 +628,12 @@
           "replace": "\t<event name=\"AnimalBuffalo\">\n\t\t<nominal>4</nominal>\n\t\t<min>2</min>\n\t\t<max>4</max>\n\t\t<lifetime>180</lifetime>\n\t\t<restock>15</restock>\n\t\t<saferadius>200</saferadius>\n\t\t<distanceradius>0</distanceradius>\n\t\t<cleanupradius>0</cleanupradius>\n\t\t<flags deletable=\"0\" init_random=\"0\" remove_damaged=\"0\"/>\n\t\t<position>fixed</position>\n\t\t<limit>mixed</limit>\n\t\t<active>1</active>\n\t\t<children>\n\t\t\t<child lootmax=\"0\" lootmin=\"0\" max=\"3\" min=\"1\" type=\"BRDK_Buffalo_nml\"/>\n\t\t</children>\n\t</event>\n\t<event name=\"AnimalBrahman\">\n\t\t<nominal>4</nominal>\n\t\t<min>2</min>\n\t\t<max>4</max>\n\t\t<lifetime>180</lifetime>\n\t\t<restock>15</restock>\n\t\t<saferadius>200</saferadius>\n\t\t<distanceradius>0</distanceradius>\n\t\t<cleanupradius>0</cleanupradius>\n\t\t<flags deletable=\"0\" init_random=\"0\" remove_damaged=\"0\"/>\n\t\t<position>fixed</position>\n\t\t<limit>mixed</limit>\n\t\t<active>1</active>\n\t\t<children>\n\t\t\t<child lootmax=\"0\" lootmin=\"0\" max=\"2\" min=\"0\" type=\"BRDK_BrahmanCow_1\"/>\n\t\t\t<child lootmax=\"0\" lootmin=\"0\" max=\"2\" min=\"0\" type=\"BRDK_BrahmanCow_2\"/>\n\t\t\t<child lootmax=\"0\" lootmin=\"0\" max=\"2\" min=\"1\" type=\"BRDK_BrahmanCow_3\"/>\n\t\t</children>\n\t</event>\n\t<event name=\"AnimalRatel\">\n\t\t<nominal>8</nominal>\n\t\t<min>4</min>\n\t\t<max>8</max>\n\t\t<lifetime>33</lifetime>\n\t\t<restock>15</restock>\n\t\t<saferadius>40</saferadius>\n\t\t<distanceradius>0</distanceradius>\n\t\t<cleanupradius>0</cleanupradius>\n\t\t<flags deletable=\"0\" init_random=\"0\" remove_damaged=\"0\"/>\n\t\t<position>fixed</position>\n\t\t<limit>mixed</limit>\n\t\t<active>1</active>\n\t\t<children>\n\t\t\t<child lootmax=\"0\" lootmin=\"0\" max=\"1\" min=\"0\" type=\"BRDK_Ratel_nml\"/>\n\t\t\t<child lootmax=\"0\" lootmin=\"0\" max=\"1\" min=\"0\" type=\"BRDK_Ratel_black_nml\"/>\n\t\t</children>\n\t</event>\n\t<event name=\"AnimalWildDog\">\n\t\t<nominal>5</nominal>\n\t\t<min>3</min>\n\t\t<max>5</max>\n\t\t<lifetime>33</lifetime>\n\t\t<restock>15</restock>\n\t\t<saferadius>40</saferadius>\n\t\t<distanceradius>0</distanceradius>\n\t\t<cleanupradius>0</cleanupradius>\n\t\t<flags deletable=\"0\" init_random=\"0\" remove_damaged=\"0\"/>\n\t\t<position>fixed</position>\n\t\t<limit>mixed</limit>\n\t\t<active>1</active>\n\t\t<children>\n\t\t\t<child lootmax=\"0\" lootmin=\"0\" max=\"2\" min=\"1\" type=\"Animal_zWildDog_Black\"/>\n\t\t\t<child lootmax=\"0\" lootmin=\"0\" max=\"2\" min=\"1\" type=\"Animal_zWildDog_Brown\"/>\n\t\t</children>\n\t</event>\n    <event name=\"AmbientLizard\">\n        <nominal>4</nominal>\n        <min>0</min>\n        <max>20</max>\n        <lifetime>33</lifetime>\n        <restock>15</restock>\n        <saferadius>0</saferadius>\n        <distanceradius>60</distanceradius>\n        <cleanupradius>100</cleanupradius>\n        <flags deletable=\"0\" init_random=\"0\" remove_damaged=\"0\"/>\n        <position>fixed</position>\n        <limit>mixed</limit>\n        <active>1</active>\n        <children>\n            <child lootmax=\"0\" lootmin=\"0\" max=\"2\" min=\"1\" type=\"Animal_VaranusGriseus\"/>\n        </children>\n    </event>\n    <event name=\"AmbientDuck\">",
           "summary": "new events AnimalBuffalo, AnimalBrahman, AnimalRatel, AnimalWildDog, AmbientLizard",
           "why": "Boss 2026-11-29 new animals; live 2026-11-30 (063773E5)"
+        },
+        {
+          "find": "    <event name=\"AmbientDuck\">",
+          "replace": "\t<event name=\"AnimalBeetleTiger\">\n\t\t<nominal>3</nominal>\n\t\t<min>1</min>\n\t\t<max>3</max>\n\t\t<lifetime>180</lifetime>\n\t\t<restock>0</restock>\n\t\t<saferadius>200</saferadius>\n\t\t<distanceradius>0</distanceradius>\n\t\t<cleanupradius>0</cleanupradius>\n\t\t<flags deletable=\"0\" init_random=\"0\" remove_damaged=\"0\"/>\n\t\t<position>fixed</position>\n\t\t<limit>mixed</limit>\n\t\t<active>1</active>\n\t\t<children>\n\t\t\t<child lootmax=\"0\" lootmin=\"0\" max=\"2\" min=\"1\" type=\"Beetle_tiger\"/>\n\t\t</children>\n\t</event>\n\t<event name=\"AnimalBeetleRhino\">\n\t\t<nominal>3</nominal>\n\t\t<min>1</min>\n\t\t<max>3</max>\n\t\t<lifetime>180</lifetime>\n\t\t<restock>0</restock>\n\t\t<saferadius>200</saferadius>\n\t\t<distanceradius>0</distanceradius>\n\t\t<cleanupradius>0</cleanupradius>\n\t\t<flags deletable=\"0\" init_random=\"0\" remove_damaged=\"0\"/>\n\t\t<position>fixed</position>\n\t\t<limit>mixed</limit>\n\t\t<active>1</active>\n\t\t<children>\n\t\t\t<child lootmax=\"0\" lootmin=\"0\" max=\"2\" min=\"1\" type=\"Beetle_Rhino\"/>\n\t\t</children>\n\t</event>\n\t<event name=\"AnimalOneBlackPanter\">\n\t\t<nominal>4</nominal>\n\t\t<min>2</min>\n\t\t<max>4</max>\n\t\t<lifetime>180</lifetime>\n\t\t<restock>0</restock>\n\t\t<saferadius>200</saferadius>\n\t\t<distanceradius>0</distanceradius>\n\t\t<cleanupradius>0</cleanupradius>\n\t\t<flags deletable=\"0\" init_random=\"0\" remove_damaged=\"0\"/>\n\t\t<position>fixed</position>\n\t\t<limit>mixed</limit>\n\t\t<active>1</active>\n\t\t<children>\n\t\t\t<child lootmax=\"0\" lootmin=\"0\" max=\"1\" min=\"1\" type=\"One_BlackPanter\"/>\n\t\t</children>\n\t</event>\n\t<event name=\"AnimalOneCamel\">\n\t\t<nominal>4</nominal>\n\t\t<min>2</min>\n\t\t<max>4</max>\n\t\t<lifetime>180</lifetime>\n\t\t<restock>0</restock>\n\t\t<saferadius>200</saferadius>\n\t\t<distanceradius>0</distanceradius>\n\t\t<cleanupradius>0</cleanupradius>\n\t\t<flags deletable=\"0\" init_random=\"0\" remove_damaged=\"0\"/>\n\t\t<position>fixed</position>\n\t\t<limit>mixed</limit>\n\t\t<active>1</active>\n\t\t<children>\n\t\t\t<child lootmax=\"0\" lootmin=\"0\" max=\"4\" min=\"2\" type=\"One_Camel\"/>\n\t\t</children>\n\t</event>\n\t<event name=\"AnimalBeetleCheetah\">\n\t\t<nominal>4</nominal>\n\t\t<min>2</min>\n\t\t<max>4</max>\n\t\t<lifetime>180</lifetime>\n\t\t<restock>0</restock>\n\t\t<saferadius>200</saferadius>\n\t\t<distanceradius>0</distanceradius>\n\t\t<cleanupradius>0</cleanupradius>\n\t\t<flags deletable=\"0\" init_random=\"0\" remove_damaged=\"0\"/>\n\t\t<position>fixed</position>\n\t\t<limit>mixed</limit>\n\t\t<active>1</active>\n\t\t<children>\n\t\t\t<child lootmax=\"0\" lootmin=\"0\" max=\"2\" min=\"1\" type=\"Beetle_Cheetah\"/>\n\t\t</children>\n\t</event>\n    <event name=\"AmbientDuck\">",
+          "summary": "5 events: AnimalBeetleTiger, AnimalBeetleRhino, AnimalOneBlackPanter, AnimalOneCamel, AnimalBeetleCheetah",
+          "why": "Boss 2026-11-29 new animal mods; live 2026-11-30 (171FE736)"
         }
       ]
     },
@@ -694,6 +700,18 @@
           "replace": "\t\t<!-- added 2026-11-30: buffalo (cattle zones), honey badger + wild dogs (coyote zones) -->\n\t\t<territory type=\"Herd\" name=\"Buffalo\" behavior=\"DZdomesticGroupBeh\">\n\t\t\t<file usable=\"buffalo_territories\" />\n\t\t</territory>\n\t\t<territory type=\"Herd\" name=\"Brahman\" behavior=\"DZdomesticGroupBeh\">\n\t\t\t<file usable=\"brahman_territories\" />\n\t\t</territory>\n\t\t<territory type=\"Herd\" name=\"Ratel\" behavior=\"DZWolfGroupBeh\">\n\t\t\t<file usable=\"ratel_territories\" />\n\t\t</territory>\n\t\t<territory type=\"Herd\" name=\"WildDog\" behavior=\"DZWolfGroupBeh\">\n\t\t\t<file usable=\"wilddog_territories\" />\n\t\t</territory>\n\t\t<!-- MONITOR LIZARD (2026-11-30) -->\n\t\t<territory type=\"Ambient\" name=\"AmbientLizard\" behavior=\"DZAmbientLifeGroupBeh\">\n\t\t\t<file usable=\"lizard_territories\" />\n\t\t\t<agent type=\"Male\" chance=\"1\">\n\t\t\t\t<spawn configName=\"Animal_VaranusGriseus\" chance=\"1\" />\n\t\t\t</agent>\n\t\t\t<agent type=\"Female\" chance=\"1\">\n\t\t\t\t<spawn configName=\"Animal_VaranusGriseus\" chance=\"1\" />\n\t\t\t</agent>\n\t\t\t<item name=\"globalCountMax\" val=\"20\" />\n\t\t\t<item name=\"zoneCountMin\" val=\"1\" />\n\t\t\t<item name=\"zoneCountMax\" val=\"2\" />\n\t\t\t<item name=\"playerSpawnRadiusNear\" val=\"30\" />\n\t\t\t<item name=\"playerSpawnRadiusFar\" val=\"100\" />\n\t\t</territory>\n\n\t\t<!-- DUCK (BRDK, 2026-11-30) -->\n",
           "summary": "Buffalo/Brahman/Ratel/WildDog herd territories + AmbientLizard (max 20)",
           "why": "Boss 2026-11-29 new animals; live 2026-11-30"
+        },
+        {
+          "find": "\t\t<file path=\"env/wilddog_territories.xml\" />\n",
+          "replace": "\t\t<file path=\"env/wilddog_territories.xml\" />\n<file path=\"env/beetle_tiger_territories.xml\" />\n\t\t<file path=\"env/beetle_rhino_territories.xml\" />\n\t\t<file path=\"env/one_blackpanter_territories.xml\" />\n\t\t<file path=\"env/one_camel_territories.xml\" />\n\t\t<file path=\"env/beetle_cheetah_territories.xml\" />\n",
+          "summary": "load 5 Beetle/Cheetah territory files",
+          "why": "Boss 2026-11-29 new animal mods; live 2026-11-30"
+        },
+        {
+          "find": "\t\t<!-- added 2026-11-30: buffalo (cattle zones), honey badger + wild dogs (coyote zones) -->\n",
+          "replace": "\t\t<!-- Beetle/One animal pack + Cheetah (2026-11-30) -->\n\t\t<territory type=\"Herd\" name=\"BeetleTiger\" behavior=\"DZTigerGroupBeh\">\n\t\t\t<file usable=\"beetle_tiger_territories\" />\n\t\t</territory>\n\t\t<territory type=\"Herd\" name=\"BeetleRhino\" behavior=\"DZBeetleRhinoGroupBeh\">\n\t\t\t<file usable=\"beetle_rhino_territories\" />\n\t\t</territory>\n\t\t<territory type=\"Herd\" name=\"OneBlackPanter\" behavior=\"DZTigerGroupBeh\">\n\t\t\t<file usable=\"one_blackpanter_territories\" />\n\t\t</territory>\n\t\t<territory type=\"Herd\" name=\"OneCamel\" behavior=\"DZDeerGroupBeh\">\n\t\t\t<file usable=\"one_camel_territories\" />\n\t\t</territory>\n\t\t<territory type=\"Herd\" name=\"BeetleCheetah\" behavior=\"DZWolfGroupBeh\">\n\t\t\t<file usable=\"beetle_cheetah_territories\" />\n\t\t</territory>\n\t\t<!-- added 2026-11-30: buffalo (cattle zones), honey badger + wild dogs (coyote zones) -->\n",
+          "summary": "BeetleTiger/BeetleRhino/OneBlackPanter/OneCamel/BeetleCheetah territories (own AI behaviours per mod README)",
+          "why": "Boss 2026-11-29 new animal mods; live 2026-11-30"
         }
       ]
     },
@@ -760,6 +778,42 @@
           "why": "wilddog own territory file (Boss 2026-11-30); zones start as a copy of the coyote zones"
         }
       ]
+    },
+    {
+      "type": "copy",
+      "from": "../originals/beetle-animals/types_animals.xml",
+      "output": "mpmissions/dayzOffline.SahraniPlus/CustomTypes/BeetleAnimals/types_animals.xml",
+      "why": "BeetleAnimalPack + Cheetah types (5), registered 2026-11-30"
+    },
+    {
+      "type": "copy",
+      "from": "../originals/generated-beetle-zones/beetle_tiger_territories.xml",
+      "output": "mpmissions/dayzOffline.SahraniPlus/env/beetle_tiger_territories.xml",
+      "why": "zones copied from the neighbour animal on the live server 2026-11-30"
+    },
+    {
+      "type": "copy",
+      "from": "../originals/generated-beetle-zones/beetle_rhino_territories.xml",
+      "output": "mpmissions/dayzOffline.SahraniPlus/env/beetle_rhino_territories.xml",
+      "why": "zones copied from the neighbour animal on the live server 2026-11-30"
+    },
+    {
+      "type": "copy",
+      "from": "../originals/generated-beetle-zones/one_blackpanter_territories.xml",
+      "output": "mpmissions/dayzOffline.SahraniPlus/env/one_blackpanter_territories.xml",
+      "why": "zones copied from the neighbour animal on the live server 2026-11-30"
+    },
+    {
+      "type": "copy",
+      "from": "../originals/generated-beetle-zones/one_camel_territories.xml",
+      "output": "mpmissions/dayzOffline.SahraniPlus/env/one_camel_territories.xml",
+      "why": "zones copied from the neighbour animal on the live server 2026-11-30"
+    },
+    {
+      "type": "copy",
+      "from": "../originals/generated-beetle-zones/beetle_cheetah_territories.xml",
+      "output": "mpmissions/dayzOffline.SahraniPlus/env/beetle_cheetah_territories.xml",
+      "why": "zones copied from the neighbour animal on the live server 2026-11-30"
     },
     {
       "type": "copy",
@@ -959,6 +1013,12 @@
         {
           "find": "\t\t<file name=\"types_PatrolDrone.xml\" type=\"types\" />\n\t\t</ce>\n",
           "replace": "\t\t<file name=\"types_PatrolDrone.xml\" type=\"types\" />\n\t\t</ce>\n\t<ce folder=\"CustomTypes/BetterFirstAid_Pouches\">\n\t\t\t<file name=\"Better_First_Aid_Types.xml\" type=\"types\" />\n\t\t</ce>\n"
+        },
+        {
+          "find": "</economycore>",
+          "replace": "\t<ce folder=\"CustomTypes/BeetleAnimals\">\n\t\t<file name=\"types_animals.xml\" type=\"types\" />\n\t</ce>\n</economycore>",
+          "summary": "register CustomTypes/BeetleAnimals",
+          "why": "Boss 2026-11-29: adding Cheetah + Beetle animal pack (Rhino, Camel, Tiger, Panther); live 2026-11-30 (1B17DDBB)"
         }
       ]
     },
