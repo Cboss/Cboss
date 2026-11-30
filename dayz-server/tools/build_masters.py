@@ -199,6 +199,19 @@ def build(recipe_path: Path) -> tuple[dict[Path, bytes], list[str], list[str]]:
             res = merge_entries.merge(step, here, map_label, van_label)
             data, r, p = res.output, res.report, res.problems
             undecided += [f"{step['output']}: {k}" for k in res.undecided]
+            if step.get("post_edits"):
+                # Whole-file find/replace after the merge (may add lines, e.g. a new event).
+                bom, text, nl = merge_entries.decode(data)
+                r = r + ["", "| # | Post-merge change | Why |", "|---|---|---|"]
+                for n, ed in enumerate(step["post_edits"], 1):
+                    f = ed["find"].replace("\n", nl)
+                    if text.count(f) != 1:
+                        p = p + [f"post_edits #{n}: find must occur exactly once"]
+                        continue
+                    text = text.replace(f, ed["replace"].replace("\n", nl))
+                    r.append(f"| {n} | {ed.get('summary', '')} | {ed.get('why', '')} |")
+                r.append("")
+                data = (b"\xef\xbb\xbf" if bom else b"") + text.encode("utf-8")
         elif kind == "patch":
             data, r, p = patch(step, here)
         elif kind == "copy":

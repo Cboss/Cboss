@@ -32,6 +32,7 @@
 		<file path="env/antelope_territories.xml" />
 		<file path="env/hippo_territories.xml" />
 		<file path="env/rhinoceros_territories.xml" />
+		<file path="env/duck_territories.xml" />
 		
 		<!--
 		<file path="env/reindeer_territories.xml" />
@@ -111,6 +112,22 @@
 		</territory>
 		<territory type="Herd" name="Bear" behavior="BlissBearGroupBeh">
 			<file usable="bear_territories" />
+		</territory>
+
+		<!-- DUCK (BRDK, 2026-11-30) -->
+		<territory type="Ambient" name="AmbientDuck" behavior="DZAmbientLifeGroupBeh">
+			<file usable="duck_territories" />
+			<agent type="Male" chance="1">
+				<spawn configName="BRDK_Duck_nml" chance="1" />
+			</agent>
+			<agent type="Female" chance="2">
+				<spawn configName="BRDK_Duck_nml" chance="1" />
+			</agent>
+			<item name="globalCountMax" val="60" />
+			<item name="zoneCountMin" val="1" />
+			<item name="zoneCountMax" val="3" />
+			<item name="playerSpawnRadiusNear" val="25" />
+			<item name="playerSpawnRadiusFar" val="100" />
 		</territory>
 
 		<!-- HEN -->

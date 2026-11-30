@@ -1484,6 +1484,11 @@ Verification: passed. Line endings: LF, as in the map file.
 
 **Only in the map file, kept:** 45
 
+
+| # | Post-merge change | Why |
+|---|---|---|
+| 1 | new event AmbientDuck (BRDK_Duck_nml 2-5, max 60), before AmbientHen | Boss 2026-11-29: no duck event, make one by all water and islands. Live since 2026-11-30 (CBB01BE4) |
+
 ## globals.xml
 
 Patched copy of `../originals/sahrani-plus/db/globals.xml` (sha256 `83bb76aa9435`) → `mpmissions/dayzOffline.SahraniPlus/db/globals.xml`.
@@ -1504,8 +1509,14 @@ Patched copy of `../originals/sahrani-plus/cfgenvironment.xml` (sha256 `851b838c
 | 1 | load only territory files that exist in env/, plus one file per new animal | 13 of the listed files (dinos, Rhinoceros, Scolosaurus) don't exist; the server logged 'Failed to open file' for each; each new animal gets its own territory file and Crocodile_territories becomes hippo_territories (Boss, 2026-11-27) |
 | 2 | herd territories for the animal events | Each AnimalX event spawns in the territory named X. Dino territories renamed to the new animals and pointed at existing files; territories added for the vanilla animal events, which had none (Boss OK 2026-11-27); each new animal now points at its own <animal>_territories file (Boss, 2026-11-27) |
 | 3 | AmbientFox uses fox_territories | it pointed at Scolosaurus2_territories, which doesn't exist |
+| 4 | load duck_territories.xml | Boss 2026-11-29 duck event; live 2026-11-30 |
+| 5 | AmbientDuck territory (BRDK_Duck_nml, globalCountMax 60) | Boss 2026-11-29 duck event; live 2026-11-30 |
 
-Master sha256 `17bbc6534e28`. Verification: passed.
+Master sha256 `13a4e341557d`. Verification: passed.
+
+## duck_territories.xml
+
+Unchanged copy of `../originals/generated-duck-zones/duck_territories.xml` (sha256 `ef989156e630`). Duck zones: 164 shoreline/river/lake/island points, built on the live server 2026-11-30 (Boss: duck event by all water and islands)
 
 ## lion_territories.xml
 

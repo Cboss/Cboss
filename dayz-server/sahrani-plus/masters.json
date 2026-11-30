@@ -615,7 +615,15 @@
           "summary": "chimp zombie weight 2 -> 8 (about 2% -> 8% of spawns)",
           "why": "more monkeys, they fit the map (Boss, 2026-11-29 01:08)"
         }
-      }
+      },
+      "post_edits": [
+        {
+          "find": "    <event name=\"AmbientHen\">",
+          "replace": "    <event name=\"AmbientDuck\">\n        <nominal>6</nominal>\n        <min>0</min>\n        <max>60</max>\n        <lifetime>33</lifetime>\n        <restock>15</restock>\n        <saferadius>0</saferadius>\n        <distanceradius>60</distanceradius>\n        <cleanupradius>100</cleanupradius>\n        <flags deletable=\"0\" init_random=\"0\" remove_damaged=\"0\"/>\n        <position>fixed</position>\n        <limit>mixed</limit>\n        <active>1</active>\n        <children>\n            <child lootmax=\"0\" lootmin=\"0\" max=\"5\" min=\"2\" type=\"BRDK_Duck_nml\"/>\n        </children>\n    </event>\n    <event name=\"AmbientHen\">",
+          "summary": "new event AmbientDuck (BRDK_Duck_nml 2-5, max 60), before AmbientHen",
+          "why": "Boss 2026-11-29: no duck event, make one by all water and islands. Live since 2026-11-30 (CBB01BE4)"
+        }
+      ]
     },
     {
       "type": "patch",
@@ -656,8 +664,26 @@
           "replace": "\t\t\t<file usable=\"fox_territories\" />\n\t\t\t<!-- different agent types - class has to begin with AgentType:w -->\n\t\t\t<agent type=\"Male\" chance=\"1\">\n\t\t\t\t<spawn configName=\"Animal_VulpesVulpes\"",
           "summary": "AmbientFox uses fox_territories",
           "why": "it pointed at Scolosaurus2_territories, which doesn't exist"
+        },
+        {
+          "find": "\t\t<file path=\"env/rhinoceros_territories.xml\" />\n",
+          "replace": "\t\t<file path=\"env/rhinoceros_territories.xml\" />\n\t\t<file path=\"env/duck_territories.xml\" />\n",
+          "summary": "load duck_territories.xml",
+          "why": "Boss 2026-11-29 duck event; live 2026-11-30"
+        },
+        {
+          "find": "\t\t<!-- HEN -->\n",
+          "replace": "\t\t<!-- DUCK (BRDK, 2026-11-30) -->\n\t\t<territory type=\"Ambient\" name=\"AmbientDuck\" behavior=\"DZAmbientLifeGroupBeh\">\n\t\t\t<file usable=\"duck_territories\" />\n\t\t\t<agent type=\"Male\" chance=\"1\">\n\t\t\t\t<spawn configName=\"BRDK_Duck_nml\" chance=\"1\" />\n\t\t\t</agent>\n\t\t\t<agent type=\"Female\" chance=\"2\">\n\t\t\t\t<spawn configName=\"BRDK_Duck_nml\" chance=\"1\" />\n\t\t\t</agent>\n\t\t\t<item name=\"globalCountMax\" val=\"60\" />\n\t\t\t<item name=\"zoneCountMin\" val=\"1\" />\n\t\t\t<item name=\"zoneCountMax\" val=\"3\" />\n\t\t\t<item name=\"playerSpawnRadiusNear\" val=\"25\" />\n\t\t\t<item name=\"playerSpawnRadiusFar\" val=\"100\" />\n\t\t</territory>\n\n\t\t<!-- HEN -->\n",
+          "summary": "AmbientDuck territory (BRDK_Duck_nml, globalCountMax 60)",
+          "why": "Boss 2026-11-29 duck event; live 2026-11-30"
         }
       ]
+    },
+    {
+      "type": "copy",
+      "from": "../originals/generated-duck-zones/duck_territories.xml",
+      "output": "mpmissions/dayzOffline.SahraniPlus/env/duck_territories.xml",
+      "why": "Duck zones: 164 shoreline/river/lake/island points, built on the live server 2026-11-30 (Boss: duck event by all water and islands)"
     },
     {
       "type": "copy",
