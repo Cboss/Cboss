@@ -1,0 +1,889 @@
+{
+    "Settings": [
+        {
+            "Config_Version": 2.0,
+            "Minimum_Players": 0,
+            "Bots_Timeout_Radius": 150,
+            "Bots_Timeout_Time": 300,
+            "Cleanup_Radius_Startup": 50,
+            "Cleanup_Radius_Running": 100,
+            "Cleanup_Time_Running": 300,
+            "Missions_Max_Concurrent": 1,
+            "Mission_Start_Delay": 600,
+            "Mission_Starting_Failed_Retry_Delay": 120,
+            "Mission_Time_Between": 2700,
+            "Mission_Time_Limit": 2700,
+            "Mission_Time_Extension_Limit": 900,
+            "Mission_Inner_Radius": 500,
+            "Mission_AI_Spawn_Radius": 1200,
+            "Reward_Loot_Weapons_Minimum": 1,
+            "Reward_Loot_Weapons_Maximum": 2,
+            "Reward_Loot_Weapons_Multiplier": 0.75,
+            "Reward_Loot_Armour_Minimum": 1,
+            "Reward_Loot_Armour_Maximum": 2,
+            "Reward_Loot_Armour_Multiplier": 0.5,
+            "Reward_Loot_Misc_Minimum": 1,
+            "Reward_Loot_Misc_Maximum": 4,
+            "Reward_Loot_Misc_Multiplier": 0.5,
+            "Text_MissionTitle": "AI Mission",
+            "Notification_StartMessage": "Mission '%1' starting! Eliminate all threats to claim the loot!",
+            "Notification_WinMessage": "Mission '%1' completed! All threats were eliminated!",
+            "Notification_LoseMessage": "Mission '%1' failed! You ran out of time!",
+            "Notification_Time": 10,
+            "Notification_Icon": "Soldier",
+            "Marker3D_LB_Path": "LBmaster_Groups\\gui\\icons\\player.paa",
+            "Markers_Icon": "",
+            "Markers_Show2D": 1,
+            "Markers_Show3D": 0,
+            "Markers_ColourAlpha": 255,
+            "Markers_ColourRed": 255,
+            "Markers_ColourGreen": 0,
+            "Markers_ColourBlue": 0,
+            "Markers_CircleRadius": 350,
+            "Debug_Logging_Enabled": 1,
+            "Debug_Disable_Notifications": 0,
+            "Debug_Disable_Markers": 0,
+            "Debug_Force_Win": 0,
+            "Debug_QuickMode": 0,
+            "Debug_Ignore_Player_Radius": 0
+        }
+    ],
+    "Missions": [
+        {
+            "Name": "Paraiso Airfield",
+            "Position": [
+                9590.73,
+                140.26,
+                9959.59
+            ],
+            "Bots_Count_Minimum": 6,
+            "Bots_Count_Maximum": 9,
+            "Bots_Expansion_Loadout": "GorkaLoadout",
+            "Bots_Loadout_ID": 1,
+            "Bots_Range": 800,
+            "Bots_Accuracy": 0.75,
+            "Bots_Damage_Done_Multiplier": 1.0,
+            "Bots_Damage_Taken_Multiplier": 1.0,
+            "Bots_Drop_Loot": 1,
+            "Bots_Drop_Weapon": 1,
+            "Is_NBC_Mission": 0,
+            "Allow_Crate_Reward": 1,
+            "Allow_Vehicle_Reward": 1,
+            "Allow_Helicopter_Reward": 1,
+            "Static_Objects": []
+        },
+        {
+            "Name": "Downed Heli - North Coast Helipad",
+            "Position": [
+                11215.63,
+                5.87,
+                17002.21
+            ],
+            "Bots_Count_Minimum": 3,
+            "Bots_Count_Maximum": 5,
+            "Bots_Expansion_Loadout": "TTSKOLoadout",
+            "Bots_Loadout_ID": 1,
+            "Bots_Range": 400,
+            "Bots_Accuracy": 0.5,
+            "Bots_Damage_Done_Multiplier": 1.0,
+            "Bots_Damage_Taken_Multiplier": 1.0,
+            "Bots_Drop_Loot": 1,
+            "Bots_Drop_Weapon": 1,
+            "Is_NBC_Mission": 0,
+            "Allow_Crate_Reward": 1,
+            "Allow_Vehicle_Reward": 0,
+            "Allow_Helicopter_Reward": 1,
+            "Static_Objects": [
+                {
+                    "ClassName": "StaticObj_Wreck_Mi8_Crashed",
+                    "Scale": 1.0,
+                    "Position": [
+                        11215.63,
+                        7.37,
+                        16997.21
+                    ],
+                    "Rotation": [
+                        -69.12,
+                        0.0,
+                        -0.0
+                    ]
+                }
+            ]
+        },
+        {
+            "Name": "Rahmadi Airfield",
+            "Position": [
+                2623.8,
+                16.65,
+                2660.0
+            ],
+            "Bots_Count_Minimum": 5,
+            "Bots_Count_Maximum": 8,
+            "Bots_Expansion_Loadout": "GorkaLoadout",
+            "Bots_Loadout_ID": 1,
+            "Bots_Range": 700,
+            "Bots_Accuracy": 0.7,
+            "Bots_Damage_Done_Multiplier": 1.0,
+            "Bots_Damage_Taken_Multiplier": 1.0,
+            "Bots_Drop_Loot": 1,
+            "Bots_Drop_Weapon": 1,
+            "Is_NBC_Mission": 0,
+            "Allow_Crate_Reward": 1,
+            "Allow_Vehicle_Reward": 1,
+            "Allow_Helicopter_Reward": 1,
+            "Static_Objects": []
+        },
+        {
+            "Name": "Pita Airfield",
+            "Position": [
+                19186.44,
+                11.97,
+                13941.86
+            ],
+            "Bots_Count_Minimum": 5,
+            "Bots_Count_Maximum": 8,
+            "Bots_Expansion_Loadout": "WestLoadout",
+            "Bots_Loadout_ID": 1,
+            "Bots_Range": 700,
+            "Bots_Accuracy": 0.7,
+            "Bots_Damage_Done_Multiplier": 1.0,
+            "Bots_Damage_Taken_Multiplier": 1.0,
+            "Bots_Drop_Loot": 1,
+            "Bots_Drop_Weapon": 1,
+            "Is_NBC_Mission": 0,
+            "Allow_Crate_Reward": 1,
+            "Allow_Vehicle_Reward": 1,
+            "Allow_Helicopter_Reward": 1,
+            "Static_Objects": []
+        },
+        {
+            "Name": "Antigua Airstrip",
+            "Position": [
+                19360.0,
+                15.0,
+                19100.0
+            ],
+            "Bots_Count_Minimum": 4,
+            "Bots_Count_Maximum": 6,
+            "Bots_Expansion_Loadout": "WestLoadout",
+            "Bots_Loadout_ID": 1,
+            "Bots_Range": 600,
+            "Bots_Accuracy": 0.65,
+            "Bots_Damage_Done_Multiplier": 1.0,
+            "Bots_Damage_Taken_Multiplier": 1.0,
+            "Bots_Drop_Loot": 1,
+            "Bots_Drop_Weapon": 1,
+            "Is_NBC_Mission": 0,
+            "Allow_Crate_Reward": 1,
+            "Allow_Vehicle_Reward": 0,
+            "Allow_Helicopter_Reward": 1,
+            "Static_Objects": []
+        },
+        {
+            "Name": "Arcadia Radar Base",
+            "Position": [
+                8143.26,
+                177.46,
+                7899.34
+            ],
+            "Bots_Count_Minimum": 6,
+            "Bots_Count_Maximum": 9,
+            "Bots_Expansion_Loadout": "GorkaLoadout",
+            "Bots_Loadout_ID": 2,
+            "Bots_Range": 900,
+            "Bots_Accuracy": 0.8,
+            "Bots_Damage_Done_Multiplier": 1.0,
+            "Bots_Damage_Taken_Multiplier": 1.0,
+            "Bots_Drop_Loot": 1,
+            "Bots_Drop_Weapon": 1,
+            "Is_NBC_Mission": 0,
+            "Allow_Crate_Reward": 1,
+            "Allow_Vehicle_Reward": 1,
+            "Allow_Helicopter_Reward": 0,
+            "Static_Objects": []
+        },
+        {
+            "Name": "Northern Mountain Bunker",
+            "Position": [
+                14875.65,
+                399.17,
+                15068.0
+            ],
+            "Bots_Count_Minimum": 6,
+            "Bots_Count_Maximum": 9,
+            "Bots_Expansion_Loadout": "EastLoadout",
+            "Bots_Loadout_ID": 2,
+            "Bots_Range": 900,
+            "Bots_Accuracy": 0.8,
+            "Bots_Damage_Done_Multiplier": 1.0,
+            "Bots_Damage_Taken_Multiplier": 1.0,
+            "Bots_Drop_Loot": 1,
+            "Bots_Drop_Weapon": 1,
+            "Is_NBC_Mission": 0,
+            "Allow_Crate_Reward": 1,
+            "Allow_Vehicle_Reward": 0,
+            "Allow_Helicopter_Reward": 1,
+            "Static_Objects": []
+        },
+        {
+            "Name": "Eastern Prison Complex",
+            "Position": [
+                16856.87,
+                188.16,
+                12047.02
+            ],
+            "Bots_Count_Minimum": 5,
+            "Bots_Count_Maximum": 8,
+            "Bots_Expansion_Loadout": "BanditLoadout",
+            "Bots_Loadout_ID": 1,
+            "Bots_Range": 600,
+            "Bots_Accuracy": 0.65,
+            "Bots_Damage_Done_Multiplier": 1.0,
+            "Bots_Damage_Taken_Multiplier": 1.0,
+            "Bots_Drop_Loot": 1,
+            "Bots_Drop_Weapon": 1,
+            "Is_NBC_Mission": 0,
+            "Allow_Crate_Reward": 1,
+            "Allow_Vehicle_Reward": 0,
+            "Allow_Helicopter_Reward": 0,
+            "Static_Objects": []
+        },
+        {
+            "Name": "Bagango Barracks",
+            "Position": [
+                13942.72,
+                39.96,
+                12647.04
+            ],
+            "Bots_Count_Minimum": 5,
+            "Bots_Count_Maximum": 8,
+            "Bots_Expansion_Loadout": "EastLoadout",
+            "Bots_Loadout_ID": 1,
+            "Bots_Range": 700,
+            "Bots_Accuracy": 0.7,
+            "Bots_Damage_Done_Multiplier": 1.0,
+            "Bots_Damage_Taken_Multiplier": 1.0,
+            "Bots_Drop_Loot": 1,
+            "Bots_Drop_Weapon": 1,
+            "Is_NBC_Mission": 0,
+            "Allow_Crate_Reward": 1,
+            "Allow_Vehicle_Reward": 1,
+            "Allow_Helicopter_Reward": 0,
+            "Static_Objects": []
+        },
+        {
+            "Name": "North Coast Army Camp",
+            "Position": [
+                8199.06,
+                51.2,
+                17030.79
+            ],
+            "Bots_Count_Minimum": 4,
+            "Bots_Count_Maximum": 7,
+            "Bots_Expansion_Loadout": "TTSKOLoadout",
+            "Bots_Loadout_ID": 1,
+            "Bots_Range": 600,
+            "Bots_Accuracy": 0.65,
+            "Bots_Damage_Done_Multiplier": 1.0,
+            "Bots_Damage_Taken_Multiplier": 1.0,
+            "Bots_Drop_Loot": 1,
+            "Bots_Drop_Weapon": 1,
+            "Is_NBC_Mission": 0,
+            "Allow_Crate_Reward": 1,
+            "Allow_Vehicle_Reward": 1,
+            "Allow_Helicopter_Reward": 0,
+            "Static_Objects": []
+        },
+        {
+            "Name": "Corazol Police Station",
+            "Position": [
+                13067.16,
+                10.92,
+                8955.89
+            ],
+            "Bots_Count_Minimum": 3,
+            "Bots_Count_Maximum": 5,
+            "Bots_Expansion_Loadout": "PoliceLoadout",
+            "Bots_Loadout_ID": 0,
+            "Bots_Range": 400,
+            "Bots_Accuracy": 0.55,
+            "Bots_Damage_Done_Multiplier": 1.0,
+            "Bots_Damage_Taken_Multiplier": 1.0,
+            "Bots_Drop_Loot": 1,
+            "Bots_Drop_Weapon": 1,
+            "Is_NBC_Mission": 0,
+            "Allow_Crate_Reward": 1,
+            "Allow_Vehicle_Reward": 0,
+            "Allow_Helicopter_Reward": 0,
+            "Static_Objects": []
+        },
+        {
+            "Name": "Parato Police Station",
+            "Position": [
+                11272.01,
+                24.71,
+                6093.62
+            ],
+            "Bots_Count_Minimum": 3,
+            "Bots_Count_Maximum": 5,
+            "Bots_Expansion_Loadout": "PoliceLoadout",
+            "Bots_Loadout_ID": 0,
+            "Bots_Range": 400,
+            "Bots_Accuracy": 0.55,
+            "Bots_Damage_Done_Multiplier": 1.0,
+            "Bots_Damage_Taken_Multiplier": 1.0,
+            "Bots_Drop_Loot": 1,
+            "Bots_Drop_Weapon": 1,
+            "Is_NBC_Mission": 0,
+            "Allow_Crate_Reward": 1,
+            "Allow_Vehicle_Reward": 0,
+            "Allow_Helicopter_Reward": 0,
+            "Static_Objects": []
+        },
+        {
+            "Name": "Arcadia Police Station",
+            "Position": [
+                7557.2,
+                39.15,
+                6577.19
+            ],
+            "Bots_Count_Minimum": 3,
+            "Bots_Count_Maximum": 5,
+            "Bots_Expansion_Loadout": "PoliceLoadout",
+            "Bots_Loadout_ID": 0,
+            "Bots_Range": 400,
+            "Bots_Accuracy": 0.55,
+            "Bots_Damage_Done_Multiplier": 1.0,
+            "Bots_Damage_Taken_Multiplier": 1.0,
+            "Bots_Drop_Loot": 1,
+            "Bots_Drop_Weapon": 1,
+            "Is_NBC_Mission": 0,
+            "Allow_Crate_Reward": 1,
+            "Allow_Vehicle_Reward": 0,
+            "Allow_Helicopter_Reward": 0,
+            "Static_Objects": []
+        },
+        {
+            "Name": "Downed Heli - Northwest Ridge",
+            "Position": [
+                6900.0,
+                54.18,
+                16300.0
+            ],
+            "Bots_Count_Minimum": 3,
+            "Bots_Count_Maximum": 6,
+            "Bots_Expansion_Loadout": "BanditLoadout",
+            "Bots_Loadout_ID": 1,
+            "Bots_Range": 500,
+            "Bots_Accuracy": 0.6,
+            "Bots_Damage_Done_Multiplier": 1.0,
+            "Bots_Damage_Taken_Multiplier": 1.0,
+            "Bots_Drop_Loot": 1,
+            "Bots_Drop_Weapon": 1,
+            "Is_NBC_Mission": 0,
+            "Allow_Crate_Reward": 1,
+            "Allow_Vehicle_Reward": 0,
+            "Allow_Helicopter_Reward": 1,
+            "Static_Objects": [
+                {
+                    "ClassName": "StaticObj_Wreck_Mi8_Crashed",
+                    "Scale": 1.0,
+                    "Position": [
+                        6900.0,
+                        55.68,
+                        16295.0
+                    ],
+                    "Rotation": [
+                        35.0,
+                        0.0,
+                        -0.0
+                    ]
+                }
+            ]
+        },
+        {
+            "Name": "North Coast Quarantine Hospital",
+            "Position": [
+                12068.14,
+                26.56,
+                17644.78
+            ],
+            "Bots_Count_Minimum": 4,
+            "Bots_Count_Maximum": 6,
+            "Bots_Expansion_Loadout": "NBCLoadout",
+            "Bots_Loadout_ID": 0,
+            "Bots_Range": 400,
+            "Bots_Accuracy": 0.55,
+            "Bots_Damage_Done_Multiplier": 1.0,
+            "Bots_Damage_Taken_Multiplier": 1.0,
+            "Bots_Drop_Loot": 1,
+            "Bots_Drop_Weapon": 1,
+            "Is_NBC_Mission": 1,
+            "Allow_Crate_Reward": 1,
+            "Allow_Vehicle_Reward": 0,
+            "Allow_Helicopter_Reward": 0,
+            "Static_Objects": []
+        }
+    ],
+    "Loadouts": [
+        {
+            "AI_Loot_Misc_Max": 2,
+            "AI_Loot_Special_Max": 1,
+            "Shirts": [
+                "OH_Mili_Top_Khaki",
+                "OH_Mili_Top_Sota",
+                "OH_Mili_Top_Black",
+                "OH_Tactical_Shirt_camo_01",
+                "OH_Tactical_Shirt_camo_02",
+                "OH_Tactical_Shirt_camo_03",
+                "OH_Tactical_Shirt_camo_04",
+                "OH_mil_jacket_tan",
+                "OH_mil_jacket_black"
+            ],
+            "Pants": [
+                "OH_Mili_Pants_Khaki",
+                "OH_Mili_Pants_Sota",
+                "OH_Mili_Pants_Black",
+                "OH_tacticalPants_Black",
+                "OH_tacticalPants_Flecktarn",
+                "OH_tacticalPants_Green",
+                "OH_tacticalPants_Multicam",
+                "OH_tacticalPants_Tan",
+                "OH_tacticalPants_Wood",
+                "OH_mil_pants_tan"
+            ],
+            "Shoes": [
+                "OH_boots_army_forest_camo",
+                "CombatBoots_Black",
+                "CombatBoots_Brown",
+                "CombatBoots_Beige",
+                "TTSKOBoots"
+            ],
+            "BackPacks": [
+                "OH_Backpack_6sh118_black",
+                "OH_Backpack_6sh118_olive",
+                "OH_Backpack_6sh118_wood_camo",
+                "OH_CamelBackpack_black",
+                "OH_CamelBackpack_olive",
+                "OH_CamelBackpack_tan_multicam",
+                "OH_MLT_Military_Backpack_Camo_cifra"
+            ],
+            "Gloves": [
+                "OH_GhostGloves",
+                "OH_GhostGloves_Black",
+                "WorkingGloves_Black",
+                "OMNOGloves_Brown"
+            ],
+            "Belts": [
+                "OH_Tactical_Belt_black",
+                "OH_Tactical_Belt_green",
+                "OH_military_belt_black"
+            ],
+            "NBC_Loadout": [
+                "OH_Blacknbc_gloves",
+                "OH_Blacknbc_jacket",
+                "OH_Blacknbc_pants",
+                "OH_Blacknbc_boots",
+                "OH_Blacknbc_hood",
+                "GasMask"
+            ],
+            "AI_Loot_Misc": [
+                "SardinesCan",
+                "SodaCan_Cola",
+                "SodaCan_Kvass",
+                "Rice",
+                "Rope",
+                "Screwdriver"
+            ],
+            "AI_Loot_Special": [
+                "NailBox",
+                "Hatchet",
+                "RGD5Grenade"
+            ],
+            "Weapons": [
+                {
+                    "Loadout_ID": 0,
+                    "Weapon_ClassName": "CZ61",
+                    "Magazine_ClassName": "Mag_CZ61_20Rnd",
+                    "Attach": []
+                },
+                {
+                    "Loadout_ID": 1,
+                    "Weapon_ClassName": "M4A1",
+                    "Magazine_ClassName": "Mag_CMAG_40Rnd",
+                    "Attach": [
+                        "M4_RISHndgrd",
+                        "M4_MPBttstck",
+                        "ACOGOptic"
+                    ]
+                },
+                {
+                    "Loadout_ID": 2,
+                    "Weapon_ClassName": "SVD",
+                    "Magazine_ClassName": "Mag_SVD_10Rnd",
+                    "Attach": [
+                        "PSO1Optic"
+                    ]
+                }
+            ],
+            "Armour": [
+                {
+                    "Loadout_ID": 0,
+                    "Armour_ClassName": "OH_FBIvest_Black",
+                    "Attach": [],
+                    "Contents": []
+                },
+                {
+                    "Loadout_ID": 0,
+                    "Armour_ClassName": "OH_tactical_vest_black",
+                    "Attach": [],
+                    "Contents": []
+                },
+                {
+                    "Loadout_ID": 0,
+                    "Armour_ClassName": "OH_tactical_vest_green",
+                    "Attach": [],
+                    "Contents": []
+                },
+                {
+                    "Loadout_ID": 1,
+                    "Armour_ClassName": "OH_Mtv_black",
+                    "Attach": [],
+                    "Contents": []
+                },
+                {
+                    "Loadout_ID": 1,
+                    "Armour_ClassName": "OH_Mtv_green",
+                    "Attach": [],
+                    "Contents": []
+                },
+                {
+                    "Loadout_ID": 1,
+                    "Armour_ClassName": "OH_Mtv_tan",
+                    "Attach": [],
+                    "Contents": []
+                },
+                {
+                    "Loadout_ID": 1,
+                    "Armour_ClassName": "OH_6b23_Olive",
+                    "Attach": [],
+                    "Contents": []
+                },
+                {
+                    "Loadout_ID": 1,
+                    "Armour_ClassName": "OH_6b23_Flora",
+                    "Attach": [],
+                    "Contents": []
+                },
+                {
+                    "Loadout_ID": 2,
+                    "Armour_ClassName": "OH_6b45_Green",
+                    "Attach": [],
+                    "Contents": []
+                },
+                {
+                    "Loadout_ID": 2,
+                    "Armour_ClassName": "OH_6b45_Multicam",
+                    "Attach": [],
+                    "Contents": []
+                },
+                {
+                    "Loadout_ID": 2,
+                    "Armour_ClassName": "OH_iotv_Forest",
+                    "Attach": [],
+                    "Contents": []
+                },
+                {
+                    "Loadout_ID": 2,
+                    "Armour_ClassName": "OH_Heavy_vest_olive",
+                    "Attach": [],
+                    "Contents": []
+                }
+            ],
+            "Headgear": [
+                {
+                    "Loadout_ID": 0,
+                    "Helmet_ClassName": "OH_combat_helmet",
+                    "Give_NVG": 0
+                },
+                {
+                    "Loadout_ID": 1,
+                    "Helmet_ClassName": "OH_mich2001_floraru",
+                    "Give_NVG": 1
+                },
+                {
+                    "Loadout_ID": 1,
+                    "Helmet_ClassName": "OH_mich2001_multicam1",
+                    "Give_NVG": 1
+                },
+                {
+                    "Loadout_ID": 1,
+                    "Helmet_ClassName": "OH_helmet_6b_47_green",
+                    "Give_NVG": 1
+                },
+                {
+                    "Loadout_ID": 2,
+                    "Helmet_ClassName": "OH_Altyn_helmet_green",
+                    "Give_NVG": 1
+                },
+                {
+                    "Loadout_ID": 2,
+                    "Helmet_ClassName": "OH_zsh1_m2_green",
+                    "Give_NVG": 1
+                }
+            ]
+        }
+    ],
+    "RewardObjects": [
+        {
+            "Reward_Type": 1,
+            "ClassName": "SeaChest",
+            "Replace_ClassName": "",
+            "Loot_Initial": [],
+            "Loot_Win": []
+        },
+        {
+            "Reward_Type": 1,
+            "ClassName": "Barrel_Blue",
+            "Replace_ClassName": "",
+            "Loot_Initial": [],
+            "Loot_Win": []
+        },
+        {
+            "Reward_Type": 2,
+            "ClassName": "Truck_01_Covered",
+            "Replace_ClassName": "",
+            "Loot_Initial": [
+                "Truck_01_Wheel",
+                "Truck_01_Wheel",
+                "Truck_01_WheelDouble",
+                "Truck_01_WheelDouble",
+                "Truck_01_WheelDouble",
+                "Truck_01_WheelDouble",
+                "Truck_01_Door_1_1",
+                "Truck_01_Door_2_1",
+                "Truck_01_Hood",
+                "HeadlightH7",
+                "HeadlightH7"
+            ],
+            "Loot_Win": [
+                "TruckBattery",
+                "SparkPlug"
+            ]
+        },
+        {
+            "Reward_Type": 2,
+            "ClassName": "Offroad_02",
+            "Replace_ClassName": "",
+            "Loot_Initial": [
+                "Offroad_02_Wheel",
+                "Offroad_02_Wheel",
+                "Offroad_02_Wheel",
+                "Offroad_02_Wheel",
+                "Offroad_02_Door_1_1",
+                "Offroad_02_Door_1_2",
+                "Offroad_02_Door_2_1",
+                "Offroad_02_Door_2_2",
+                "Offroad_02_Hood",
+                "Offroad_02_Trunk",
+                "HeadlightH7",
+                "HeadlightH7"
+            ],
+            "Loot_Win": [
+                "Offroad_02_Wheel",
+                "CarBattery",
+                "GlowPlug"
+            ]
+        },
+        {
+            "Reward_Type": 2,
+            "ClassName": "OffroadHatchback",
+            "Replace_ClassName": "",
+            "Loot_Initial": [
+                "CarRadiator",
+                "HatchbackWheel",
+                "HatchbackWheel",
+                "HatchbackWheel",
+                "HatchbackWheel",
+                "HatchbackDoors_Driver",
+                "HatchbackDoors_CoDriver",
+                "HatchbackHood",
+                "HatchbackTrunk",
+                "HeadlightH7",
+                "HeadlightH7"
+            ],
+            "Loot_Win": [
+                "CarBattery",
+                "SparkPlug"
+            ]
+        }
+    ],
+    "Loot": [
+        {
+            "Weapons": [
+                {
+                    "ClassName": "FAL",
+                    "Magazine_ClassName": "Mag_FAL_20Rnd",
+                    "Attach": [
+                        "Fal_OeBttsck",
+                        "ACOGOptic"
+                    ],
+                    "Loot": [
+                        "Mag_FAL_20Rnd",
+                        "Mag_FAL_20Rnd"
+                    ]
+                },
+                {
+                    "ClassName": "SVD",
+                    "Magazine_ClassName": "Mag_SVD_10Rnd",
+                    "Attach": [
+                        "PSO1Optic"
+                    ],
+                    "Loot": [
+                        "Mag_SVD_10Rnd",
+                        "Mag_SVD_10Rnd"
+                    ]
+                }
+            ],
+            "Armour": [
+                {
+                    "ClassName": "OH_Mtv_black",
+                    "Attach": [],
+                    "Contents": []
+                },
+                {
+                    "ClassName": "OH_Mtv_green",
+                    "Attach": [],
+                    "Contents": []
+                },
+                {
+                    "ClassName": "OH_Mtv_ucp",
+                    "Attach": [],
+                    "Contents": []
+                },
+                {
+                    "ClassName": "OH_6b23_TTSCO",
+                    "Attach": [],
+                    "Contents": []
+                },
+                {
+                    "ClassName": "OH_6b45_Black",
+                    "Attach": [],
+                    "Contents": []
+                },
+                {
+                    "ClassName": "OH_6b45_Desert",
+                    "Attach": [],
+                    "Contents": []
+                },
+                {
+                    "ClassName": "OH_iotv_Black",
+                    "Attach": [],
+                    "Contents": []
+                },
+                {
+                    "ClassName": "OH_iotv_Desert",
+                    "Attach": [],
+                    "Contents": []
+                },
+                {
+                    "ClassName": "OH_Heavy_vest_camo",
+                    "Attach": [],
+                    "Contents": []
+                },
+                {
+                    "ClassName": "OH_tactical_vest_cargo_olive",
+                    "Attach": [],
+                    "Contents": []
+                },
+                {
+                    "ClassName": "OH_Altyn_helmet_green",
+                    "Attach": [],
+                    "Contents": []
+                },
+                {
+                    "ClassName": "OH_zsh1_m2_black",
+                    "Attach": [],
+                    "Contents": []
+                },
+                {
+                    "ClassName": "OH_mich2001_black",
+                    "Attach": [],
+                    "Contents": []
+                },
+                {
+                    "ClassName": "OH_mich2001_pixel",
+                    "Attach": [],
+                    "Contents": []
+                },
+                {
+                    "ClassName": "OH_helmet_6b_47_black",
+                    "Attach": [],
+                    "Contents": []
+                },
+                {
+                    "ClassName": "OH_helmet_6b_47_tan",
+                    "Attach": [],
+                    "Contents": []
+                },
+                {
+                    "ClassName": "OH_sphera_helmet_olive",
+                    "Attach": [],
+                    "Contents": []
+                },
+                {
+                    "ClassName": "OH_Backpack_6sh118_sand",
+                    "Attach": [],
+                    "Contents": []
+                },
+                {
+                    "ClassName": "OH_CamelBackpack_woods_multicam",
+                    "Attach": [],
+                    "Contents": []
+                },
+                {
+                    "ClassName": "OH_balaclava_pixel",
+                    "Attach": [],
+                    "Contents": []
+                }
+            ],
+            "Misc": [
+                {
+                    "ClassName": "BandageDressing",
+                    "Attach": [],
+                    "Contents": []
+                },
+                {
+                    "ClassName": "PainkillerTablets",
+                    "Attach": [],
+                    "Contents": []
+                },
+                {
+                    "ClassName": "Morphine",
+                    "Attach": [],
+                    "Contents": []
+                },
+                {
+                    "ClassName": "SledgeHammer",
+                    "Attach": [],
+                    "Contents": []
+                },
+                {
+                    "ClassName": "NailBox",
+                    "Attach": [],
+                    "Contents": []
+                },
+                {
+                    "ClassName": "Hatchet",
+                    "Attach": [],
+                    "Contents": []
+                },
+                {
+                    "ClassName": "MetalPlate",
+                    "Attach": [],
+                    "Contents": []
+                }
+            ]
+        }
+    ]
+}
