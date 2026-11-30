@@ -38,9 +38,7 @@
 		<file path="env/brahman_territories.xml" />
 		<file path="env/ratel_territories.xml" />
 		<file path="env/wilddog_territories.xml" />
-<file path="env/beetle_tiger_territories.xml" />
 		<file path="env/beetle_rhino_territories.xml" />
-		<file path="env/one_blackpanter_territories.xml" />
 		<file path="env/one_camel_territories.xml" />
 		<file path="env/beetle_cheetah_territories.xml" />
 		
@@ -125,14 +123,8 @@
 		</territory>
 
 		<!-- Beetle/One animal pack + Cheetah (2026-11-30) -->
-		<territory type="Herd" name="BeetleTiger" behavior="DZTigerGroupBeh">
-			<file usable="beetle_tiger_territories" />
-		</territory>
 		<territory type="Herd" name="BeetleRhino" behavior="DZBeetleRhinoGroupBeh">
 			<file usable="beetle_rhino_territories" />
-		</territory>
-		<territory type="Herd" name="OneBlackPanter" behavior="DZTigerGroupBeh">
-			<file usable="one_blackpanter_territories" />
 		</territory>
 		<territory type="Herd" name="OneCamel" behavior="DZDeerGroupBeh">
 			<file usable="one_camel_territories" />

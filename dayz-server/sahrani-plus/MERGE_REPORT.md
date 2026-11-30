@@ -1489,7 +1489,9 @@ Verification: passed. Line endings: LF, as in the map file.
 |---|---|---|
 | 1 | new event AmbientDuck (BRDK_Duck_nml 2-5, max 60), before AmbientHen | Boss 2026-11-29: no duck event, make one by all water and islands. Live since 2026-11-30 (CBB01BE4) |
 | 2 | new events AnimalBuffalo, AnimalBrahman, AnimalRatel, AnimalWildDog, AmbientLizard | Boss 2026-11-29 new animals; live 2026-11-30 (063773E5) |
-| 3 | 5 events: AnimalBeetleTiger, AnimalBeetleRhino, AnimalOneBlackPanter, AnimalOneCamel, AnimalBeetleCheetah | Boss 2026-11-29 new animal mods; live 2026-11-30 (171FE736) |
+| 3 | 3 events: AnimalBeetleRhino, AnimalOneCamel, AnimalBeetleCheetah | Boss 2026-11-29 new animal mods; live 2026-11-30 (171FE736) |
+| 4 | AnimalJaguar: add One_BlackPanter child (max 1, min 0) | Boss 2026-11-30 card: DZTigerGroupBeh never spawned them, add to BRDK tiger/jaguar events. Live 12F429CE |
+| 5 | AnimalBengalTiger: add Beetle_tiger child (max 1, min 0) | Boss 2026-11-30 card: DZTigerGroupBeh never spawned them, add to BRDK tiger/jaguar events. Live 12F429CE |
 
 ## globals.xml
 
@@ -1516,9 +1518,9 @@ Patched copy of `../originals/sahrani-plus/cfgenvironment.xml` (sha256 `851b838c
 | 6 | load lizard/buffalo/brahman/ratel/wilddog territory files | Boss 2026-11-29: add monitor lizard, buffalo, Brahman, honey badger, wild dogs; live 2026-11-30 |
 | 7 | Buffalo/Brahman/Ratel/WildDog herd territories + AmbientLizard (max 20) | Boss 2026-11-29 new animals; live 2026-11-30 |
 | 8 | load 5 Beetle/Cheetah territory files | Boss 2026-11-29 new animal mods; live 2026-11-30 |
-| 9 | BeetleTiger/BeetleRhino/OneBlackPanter/OneCamel/BeetleCheetah territories (own AI behaviours per mod README) | Boss 2026-11-29 new animal mods; live 2026-11-30 |
+| 9 | BeetleRhino/OneCamel/BeetleCheetah territories (own AI behaviours per mod README) | Boss 2026-11-29 new animal mods; live 2026-11-30 |
 
-Master sha256 `846b7d638e92`. Verification: passed.
+Master sha256 `31c66e3b97d9`. Verification: passed.
 
 ## duck_territories.xml
 
