@@ -229,4 +229,11 @@ Do not forget to add attribute act="car", if root class represents moveable vehi
 	<ce folder="CustomTypes/BeetleAnimals">
 		<file name="types_animals.xml" type="types" />
 	</ce>
+	<ce folder="CustomTypes/YRTSK_Mods">
+		<file name="Drone_Support_types.xml" type="types" />
+		<file name="DRONES_DLC_types.xml" type="types" />
+		<file name="Fire_Grizzly_types.xml" type="types" />
+		<file name="types_DRONES.xml" type="types" />
+		<file name="WOLF_types.xml" type="types" />
+	</ce>
 </economycore>

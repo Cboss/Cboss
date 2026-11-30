@@ -1710,9 +1710,9 @@ Patched copy of `../originals/sahrani-plus/cfgeconomycore.xml` (sha256 `8b088584
 | 5 | OH mods types switched on | Boss turned the OH mods (BSG Pack 7) on, live edit 2026-11-27 15:16 |
 | 6 | registered 14 CustomTypes folders (MedPlus, CZ/Candy cars, Sibnic heli, SIB boats, Delta Force gear, DeltaGear, SetComplete, Real_Clothing, backpacks, SportRing, Tweaks, VanillaAttachments) | Boss, 2026-11-29 02:22/02:28: register all unlisted CustomTypes except Mass and YRTSK (not on yet); duplicates resolved in the folders on the server |
 | 7 | replaced `<file name="types_PatrolDrone.xml" type="types" />` |  |
-| 8 | register CustomTypes/BeetleAnimals | Boss 2026-11-29: adding Cheetah + Beetle animal pack (Rhino, Camel, Tiger, Panther); live 2026-11-30 (1B17DDBB) |
+| 8 | register CustomTypes/BeetleAnimals + register CustomTypes/YRTSK_Mods (5 files) | Boss 2026-11-29: adding Cheetah + Beetle animal pack (Rhino, Camel, Tiger, Panther); live 2026-11-30 (1B17DDBB); YRTSK registered per Boss 2026-11-29 22:48 (E610E9CD) |
 
-Master sha256 `1b17ddbb570a`. Verification: passed.
+Master sha256 `e610e9cd0315`. Verification: passed.
 
 ## cfgeventspawns.xml
 

@@ -1016,9 +1016,9 @@
         },
         {
           "find": "</economycore>",
-          "replace": "\t<ce folder=\"CustomTypes/BeetleAnimals\">\n\t\t<file name=\"types_animals.xml\" type=\"types\" />\n\t</ce>\n</economycore>",
-          "summary": "register CustomTypes/BeetleAnimals",
-          "why": "Boss 2026-11-29: adding Cheetah + Beetle animal pack (Rhino, Camel, Tiger, Panther); live 2026-11-30 (1B17DDBB)"
+          "replace": "\t<ce folder=\"CustomTypes/BeetleAnimals\">\n\t\t<file name=\"types_animals.xml\" type=\"types\" />\n\t</ce>\n\t<ce folder=\"CustomTypes/YRTSK_Mods\">\n\t\t<file name=\"Drone_Support_types.xml\" type=\"types\" />\n\t\t<file name=\"DRONES_DLC_types.xml\" type=\"types\" />\n\t\t<file name=\"Fire_Grizzly_types.xml\" type=\"types\" />\n\t\t<file name=\"types_DRONES.xml\" type=\"types\" />\n\t\t<file name=\"WOLF_types.xml\" type=\"types\" />\n\t</ce>\n</economycore>",
+          "summary": "register CustomTypes/BeetleAnimals + register CustomTypes/YRTSK_Mods (5 files)",
+          "why": "Boss 2026-11-29: adding Cheetah + Beetle animal pack (Rhino, Camel, Tiger, Panther); live 2026-11-30 (1B17DDBB); YRTSK registered per Boss 2026-11-29 22:48 (E610E9CD)"
         }
       ]
     },
