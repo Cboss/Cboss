@@ -34,3 +34,22 @@ WeaponAccessories 10->18 28ABB7B3->B9FA945D2622940A
 Rules: no .50/12.7, no *338 except Expansion_AWM 0.03 in MarksmanRifles; no loose Ammo_*, flares, Khaos, Mass, YRTSK, Munghards.
 Known pre-existing: many original entries name classes not on this server (e.g. HelmetsMilitary 56/76, AssaultRifles 32/65, loose Ammo_* in Ammo). Cleanup = later task.
 Full bundle (34 files) kept on server only: stz_bundle.zip sha256 F1F53D81997B7046A54AE53F19C00CDE4A62548C363642602D462E12CF043208.
+
+## Pool cleanup (Boss 2026-11-29 21:00 CST) — supersedes pool hashes above
+Backups `*.bak-20261129-poolclean`. Removed 516 entries (classes not in registered types or ignored, all loose Ammo_*, dead attachment names). Kept 95 vanilla classes missing from types but present in the game (ClassDump scope 2, DZ_* patch, \dz\ model, not "Type does not exist" in RPT).
+Count before->after, new sha16:
+Ammo 49->22 40157A35A6AB302D; AssaultRifles 100->72 C49720A09D242F3C; BackpacksMilitary 74->72 ABD0882456422374;
+BaseBuilding 18->13 16FA2AA4F65A379F; Belts 24->22 1BAE4BAEEDE44DDF; BoltRifles 33->26 741F9EADBDDC3EEE;
+Buttstocks 68->65 8BBFDD3E3E987778; Drinks 16->14 C8FACE1A7CE8D265; Electronics 17 (unchanged);
+Food 182->181 EF354CD18FBF6DC7; GearAttachments 132 (unchanged); GlovesCivilian 20->19 F52828580C4FC935;
+GlovesMilitary 13->12 4FD7243787757F5E; Grenades 15->14 171D563096A997AF; Handguards 28->27 449C0944C4ADE3D9;
+HatsCivilian 75->72 B298B25CC65AE857; HatsMilitary 37->36 4E18EFB01EF73B38; HelmetsMilitary 221->165 7733C854869949D7;
+HuntingRifles 12->8 EACDD1047BE1551B; Knives 7->6 625343106B957158; Magazines 179->140 2AD4E0A3AAF2E816;
+MasksCivilian 28->27 C6418953D85BE105; MasksMilitary 69->64 E5AECF8EEAD7F304; Modded 440->202 A6349FC989EADFC9;
+Muzzles 35->33 4A516E64774EC093; Optics 101->83 D227780D9232762A; PantsCivilian 101->99 36A8DC0E3FADCC2B;
+PantsMilitary 29 (unchanged); Pistols 27->21 FE3245254508428E; Shotguns 15->9 51A15AB4A740CCF3;
+SMGs 19->16 D0DD3031D9B23CFA; Survival 153->116 E0A3E9324A853510; Tools 29->25 826F9D925D7EB443;
+TopsCivilian 152->148 F52907C4A757C1ED; TopsMilitary 39 (unchanged); VestsCivilian 12->11 1BEE9EDD7F7CDE89;
+VestsMilitary 135->134 36AC6A070B870759; WeaponAccessories 18->15 E78BAB36A2DD3C42
+
+Open (report only, not edited): Ambulance zombies are Chernarus names (use ZmbM_SP_ParamedicNormal_*); Bunker zombies ZmbM_PatrolNormal_* not on server; Mystery_Boxes has 17 loose Ammo_* + Mp133Shotgun.
