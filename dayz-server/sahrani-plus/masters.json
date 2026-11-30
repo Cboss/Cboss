@@ -646,6 +646,186 @@
           "replace": "\t\t\t<child lootmax=\"0\" lootmin=\"0\" max=\"1\" min=\"1\" type=\"BRDK_BengalTiger_nml\"/>\n\t\t<child lootmax=\"0\" lootmin=\"0\" max=\"1\" min=\"0\" type=\"Beetle_tiger\"/>\n",
           "summary": "AnimalBengalTiger: add Beetle_tiger child (max 1, min 0)",
           "why": "Boss 2026-11-30 card: DZTigerGroupBeh never spawned them, add to BRDK tiger/jaguar events. Live 12F429CE"
+        },
+        {
+          "find": "<event name=\"AnimalRhinoceros\">\n\t\t<nominal>4</nominal>\n\t\t<min>2</min>\n\t\t<max>4</max>",
+          "replace": "<event name=\"AnimalRhinoceros\">\n\t\t<nominal>2</nominal>\n\t\t<min>1</min>\n\t\t<max>2</max>",
+          "summary": "AnimalRhinoceros nominal 4 -> 2",
+          "why": "Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD"
+        },
+        {
+          "find": "<event name=\"AnimalOstrich\">\n\t\t<nominal>4</nominal>\n\t\t<min>2</min>\n\t\t<max>4</max>",
+          "replace": "<event name=\"AnimalOstrich\">\n\t\t<nominal>3</nominal>\n\t\t<min>1</min>\n\t\t<max>3</max>",
+          "summary": "AnimalOstrich nominal 4 -> 3",
+          "why": "Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD"
+        },
+        {
+          "find": "<event name=\"AnimalCoyote\">\n\t\t<nominal>6</nominal>\n\t\t<min>3</min>\n\t\t<max>6</max>",
+          "replace": "<event name=\"AnimalCoyote\">\n\t\t<nominal>3</nominal>\n\t\t<min>1</min>\n\t\t<max>3</max>",
+          "summary": "AnimalCoyote nominal 6 -> 3",
+          "why": "Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD"
+        },
+        {
+          "find": "<event name=\"AnimalHyena\">\n\t\t<nominal>8</nominal>\n\t\t<min>4</min>\n\t\t<max>8</max>",
+          "replace": "<event name=\"AnimalHyena\">\n\t\t<nominal>4</nominal>\n\t\t<min>2</min>\n\t\t<max>4</max>",
+          "summary": "AnimalHyena nominal 8 -> 4",
+          "why": "Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD"
+        },
+        {
+          "find": "<event name=\"AnimalHippo\">\n\t\t<nominal>6</nominal>\n\t\t<min>3</min>\n\t\t<max>6</max>",
+          "replace": "<event name=\"AnimalHippo\">\n\t\t<nominal>3</nominal>\n\t\t<min>1</min>\n\t\t<max>3</max>",
+          "summary": "AnimalHippo nominal 6 -> 3",
+          "why": "Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD"
+        },
+        {
+          "find": "<event name=\"AnimalLeopard\">\n\t\t<nominal>8</nominal>\n\t\t<min>4</min>\n\t\t<max>8</max>",
+          "replace": "<event name=\"AnimalLeopard\">\n\t\t<nominal>4</nominal>\n\t\t<min>2</min>\n\t\t<max>4</max>",
+          "summary": "AnimalLeopard nominal 8 -> 4",
+          "why": "Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD"
+        },
+        {
+          "find": "<event name=\"AnimalBlackBear\">\n\t\t<nominal>8</nominal>\n\t\t<min>4</min>\n\t\t<max>8</max>",
+          "replace": "<event name=\"AnimalBlackBear\">\n\t\t<nominal>4</nominal>\n\t\t<min>2</min>\n\t\t<max>4</max>",
+          "summary": "AnimalBlackBear nominal 8 -> 4",
+          "why": "Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD"
+        },
+        {
+          "find": "<event name=\"AnimalCattle\">\n\t\t<nominal>4</nominal>\n\t\t<min>2</min>\n\t\t<max>4</max>",
+          "replace": "<event name=\"AnimalCattle\">\n\t\t<nominal>3</nominal>\n\t\t<min>1</min>\n\t\t<max>3</max>",
+          "summary": "AnimalCattle nominal 4 -> 3",
+          "why": "Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD"
+        },
+        {
+          "find": "<event name=\"AnimalDonkey\">\n\t\t<nominal>4</nominal>\n\t\t<min>2</min>\n\t\t<max>4</max>",
+          "replace": "<event name=\"AnimalDonkey\">\n\t\t<nominal>3</nominal>\n\t\t<min>1</min>\n\t\t<max>3</max>",
+          "summary": "AnimalDonkey nominal 4 -> 3",
+          "why": "Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD"
+        },
+        {
+          "find": "<event name=\"AnimalBighornRam\">\n\t\t<nominal>5</nominal>\n\t\t<min>3</min>\n\t\t<max>5</max>",
+          "replace": "<event name=\"AnimalBighornRam\">\n\t\t<nominal>4</nominal>\n\t\t<min>2</min>\n\t\t<max>4</max>",
+          "summary": "AnimalBighornRam nominal 5 -> 4",
+          "why": "Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD"
+        },
+        {
+          "find": "<event name=\"AnimalTapir\">\n\t\t<nominal>4</nominal>\n\t\t<min>2</min>\n\t\t<max>4</max>",
+          "replace": "<event name=\"AnimalTapir\">\n\t\t<nominal>3</nominal>\n\t\t<min>1</min>\n\t\t<max>3</max>",
+          "summary": "AnimalTapir nominal 4 -> 3",
+          "why": "Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD"
+        },
+        {
+          "find": "<event name=\"AnimalHorse\">\n\t\t<nominal>4</nominal>\n\t\t<min>2</min>\n\t\t<max>4</max>",
+          "replace": "<event name=\"AnimalHorse\">\n\t\t<nominal>3</nominal>\n\t\t<min>1</min>\n\t\t<max>3</max>",
+          "summary": "AnimalHorse nominal 4 -> 3",
+          "why": "Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD"
+        },
+        {
+          "find": "<event name=\"AnimalAntelope\">\n\t\t<nominal>6</nominal>\n\t\t<min>4</min>\n\t\t<max>6</max>",
+          "replace": "<event name=\"AnimalAntelope\">\n\t\t<nominal>5</nominal>\n\t\t<min>2</min>\n\t\t<max>5</max>",
+          "summary": "AnimalAntelope nominal 6 -> 5",
+          "why": "Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD"
+        },
+        {
+          "find": "<event name=\"AnimalJaguar\">\n\t\t<nominal>8</nominal>\n\t\t<min>4</min>\n\t\t<max>8</max>",
+          "replace": "<event name=\"AnimalJaguar\">\n\t\t<nominal>4</nominal>\n\t\t<min>2</min>\n\t\t<max>4</max>",
+          "summary": "AnimalJaguar nominal 8 -> 4",
+          "why": "Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD"
+        },
+        {
+          "find": "<event name=\"AnimalWildBoar\">\n\t\t<nominal>6</nominal>\n\t\t<min>4</min>\n\t\t<max>6</max>",
+          "replace": "<event name=\"AnimalWildBoar\">\n\t\t<nominal>5</nominal>\n\t\t<min>2</min>\n\t\t<max>5</max>",
+          "summary": "AnimalWildBoar nominal 6 -> 5",
+          "why": "Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD"
+        },
+        {
+          "find": "<event name=\"AnimalLion\">\n\t\t<nominal>8</nominal>\n\t\t<min>4</min>\n\t\t<max>8</max>",
+          "replace": "<event name=\"AnimalLion\">\n\t\t<nominal>4</nominal>\n\t\t<min>2</min>\n\t\t<max>4</max>",
+          "summary": "AnimalLion nominal 8 -> 4",
+          "why": "Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD"
+        },
+        {
+          "find": "<event name=\"AnimalBengalTiger\">\n\t\t<nominal>8</nominal>\n\t\t<min>4</min>\n\t\t<max>8</max>",
+          "replace": "<event name=\"AnimalBengalTiger\">\n\t\t<nominal>4</nominal>\n\t\t<min>2</min>\n\t\t<max>4</max>",
+          "summary": "AnimalBengalTiger nominal 8 -> 4",
+          "why": "Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD"
+        },
+        {
+          "find": "<event name=\"AnimalBuffalo\">\n\t\t<nominal>4</nominal>\n\t\t<min>2</min>\n\t\t<max>4</max>",
+          "replace": "<event name=\"AnimalBuffalo\">\n\t\t<nominal>3</nominal>\n\t\t<min>1</min>\n\t\t<max>3</max>",
+          "summary": "AnimalBuffalo nominal 4 -> 3",
+          "why": "Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD"
+        },
+        {
+          "find": "<event name=\"AnimalBrahman\">\n\t\t<nominal>4</nominal>\n\t\t<min>2</min>\n\t\t<max>4</max>",
+          "replace": "<event name=\"AnimalBrahman\">\n\t\t<nominal>3</nominal>\n\t\t<min>1</min>\n\t\t<max>3</max>",
+          "summary": "AnimalBrahman nominal 4 -> 3",
+          "why": "Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD"
+        },
+        {
+          "find": "<event name=\"AnimalRatel\">\n\t\t<nominal>8</nominal>\n\t\t<min>4</min>\n\t\t<max>8</max>",
+          "replace": "<event name=\"AnimalRatel\">\n\t\t<nominal>4</nominal>\n\t\t<min>2</min>\n\t\t<max>4</max>",
+          "summary": "AnimalRatel nominal 8 -> 4",
+          "why": "Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD"
+        },
+        {
+          "find": "<event name=\"AnimalWildDog\">\n\t\t<nominal>5</nominal>\n\t\t<min>3</min>\n\t\t<max>5</max>",
+          "replace": "<event name=\"AnimalWildDog\">\n\t\t<nominal>3</nominal>\n\t\t<min>1</min>\n\t\t<max>3</max>",
+          "summary": "AnimalWildDog nominal 5 -> 3",
+          "why": "Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD"
+        },
+        {
+          "find": "<event name=\"AnimalBeetleRhino\">\n\t\t<nominal>3</nominal>\n\t\t<min>1</min>\n\t\t<max>3</max>",
+          "replace": "<event name=\"AnimalBeetleRhino\">\n\t\t<nominal>2</nominal>\n\t\t<min>1</min>\n\t\t<max>2</max>",
+          "summary": "AnimalBeetleRhino nominal 3 -> 2",
+          "why": "Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD"
+        },
+        {
+          "find": "<event name=\"AnimalOneCamel\">\n\t\t<nominal>4</nominal>\n\t\t<min>2</min>\n\t\t<max>4</max>",
+          "replace": "<event name=\"AnimalOneCamel\">\n\t\t<nominal>3</nominal>\n\t\t<min>1</min>\n\t\t<max>3</max>",
+          "summary": "AnimalOneCamel nominal 4 -> 3",
+          "why": "Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD"
+        },
+        {
+          "find": "<event name=\"AnimalBeetleCheetah\">\n\t\t<nominal>4</nominal>\n\t\t<min>2</min>\n\t\t<max>4</max>",
+          "replace": "<event name=\"AnimalBeetleCheetah\">\n\t\t<nominal>2</nominal>\n\t\t<min>1</min>\n\t\t<max>2</max>",
+          "summary": "AnimalBeetleCheetah nominal 4 -> 2",
+          "why": "Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD"
+        },
+        {
+          "find": "<event name=\"AnimalDeer\">\n        <nominal>9</nominal>\n        <min>2</min>\n        <max>4</max>",
+          "replace": "<event name=\"AnimalDeer\">\n        <nominal>7</nominal>\n        <min>3</min>\n        <max>7</max>",
+          "summary": "AnimalDeer nominal 9 -> 7",
+          "why": "Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD"
+        },
+        {
+          "find": "<event name=\"AnimalGoat\">\n        <nominal>6</nominal>\n        <min>1</min>\n        <max>3</max>",
+          "replace": "<event name=\"AnimalGoat\">\n        <nominal>5</nominal>\n        <min>2</min>\n        <max>5</max>",
+          "summary": "AnimalGoat nominal 6 -> 5",
+          "why": "Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD"
+        },
+        {
+          "find": "<event name=\"AnimalPig\">\n        <nominal>4</nominal>\n        <min>1</min>\n        <max>2</max>",
+          "replace": "<event name=\"AnimalPig\">\n        <nominal>3</nominal>\n        <min>1</min>\n        <max>3</max>",
+          "summary": "AnimalPig nominal 4 -> 3",
+          "why": "Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD"
+        },
+        {
+          "find": "<event name=\"AnimalRoeDeer\">\n        <nominal>10</nominal>\n        <min>2</min>\n        <max>3</max>",
+          "replace": "<event name=\"AnimalRoeDeer\">\n        <nominal>8</nominal>\n        <min>4</min>\n        <max>8</max>",
+          "summary": "AnimalRoeDeer nominal 10 -> 8",
+          "why": "Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD"
+        },
+        {
+          "find": "<event name=\"AnimalSheep\">\n        <nominal>4</nominal>\n        <min>3</min>\n        <max>4</max>",
+          "replace": "<event name=\"AnimalSheep\">\n        <nominal>3</nominal>\n        <min>1</min>\n        <max>3</max>",
+          "summary": "AnimalSheep nominal 4 -> 3",
+          "why": "Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD"
+        },
+        {
+          "find": "<event name=\"AnimalWolf\">\n        <nominal>14</nominal>\n        <min>4</min>\n        <max>6</max>",
+          "replace": "<event name=\"AnimalWolf\">\n        <nominal>7</nominal>\n        <min>3</min>\n        <max>7</max>",
+          "summary": "AnimalWolf nominal 14 -> 7",
+          "why": "Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD"
         }
       ]
     },

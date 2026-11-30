@@ -19,9 +19,9 @@
         </children>
 	</event>
 	<event name="AnimalRhinoceros">
-		<nominal>4</nominal>
-		<min>2</min>
-		<max>4</max>
+		<nominal>2</nominal>
+		<min>1</min>
+		<max>2</max>
 		<lifetime>33</lifetime>
 		<restock>25</restock>
 		<saferadius>0</saferadius>
@@ -37,9 +37,9 @@
 	</event>
 	<!-- build_masters.py: replaced event:AnimalDIL: dinosaur swapped for a real animal (Boss, 2026-11-27: replace dino names with animal names). Event settings kept as the map had them; territory comes later -->
 	<event name="AnimalOstrich">
-		<nominal>4</nominal>
-		<min>2</min>
-		<max>4</max>
+		<nominal>3</nominal>
+		<min>1</min>
+		<max>3</max>
 		<lifetime>33</lifetime>
 		<restock>25</restock>
 		<saferadius>0</saferadius>
@@ -55,9 +55,9 @@
 	</event>
 	<!-- build_masters.py: replaced event:AnimalSmallDinos: dinosaur swapped for a real animal (Boss, 2026-11-27: replace dino names with animal names). Event settings kept as the map had them; territory comes later -->
 	<event name="AnimalCoyote">
-		<nominal>6</nominal>
-		<min>3</min>
-		<max>6</max>
+		<nominal>3</nominal>
+		<min>1</min>
+		<max>3</max>
 		<lifetime>33</lifetime>
 		<restock>15</restock>
 		<saferadius>40</saferadius>
@@ -73,9 +73,9 @@
 	</event>
 	<!-- build_masters.py: replaced event:AnimalRaptor: dinosaur swapped for a real animal (Boss, 2026-11-27: replace dino names with animal names). Event settings kept as the map had them; territory comes later -->
 	<event name="AnimalHyena">
-		<nominal>8</nominal>
-		<min>4</min>
-		<max>8</max>
+		<nominal>4</nominal>
+		<min>2</min>
+		<max>4</max>
 		<lifetime>33</lifetime>
 		<restock>15</restock>
 		<saferadius>40</saferadius>
@@ -91,9 +91,9 @@
 	</event>
 	<!-- build_masters.py: replaced event:AnimalCrocodile: crocodile spot becomes hippos (Boss, 2026-11-27) -->
 	<event name="AnimalHippo">
-		<nominal>6</nominal>
-		<min>3</min>
-		<max>6</max>
+		<nominal>3</nominal>
+		<min>1</min>
+		<max>3</max>
 		<lifetime>33</lifetime>
 		<restock>15</restock>
 		<saferadius>40</saferadius>
@@ -110,9 +110,9 @@
 	</event>
 	<!-- build_masters.py: replaced event:AnimalAlioromus: dinosaur swapped for a real animal (Boss, 2026-11-27: replace dino names with animal names). Event settings kept as the map had them; territory comes later -->
 	<event name="AnimalLeopard">
-		<nominal>8</nominal>
-		<min>4</min>
-		<max>8</max>
+		<nominal>4</nominal>
+		<min>2</min>
+		<max>4</max>
 		<lifetime>33</lifetime>
 		<restock>15</restock>
 		<saferadius>40</saferadius>
@@ -128,9 +128,9 @@
 	</event>
 	<!-- build_masters.py: replaced event:AnimalCeratosaurus: dinosaur swapped for a real animal (Boss, 2026-11-27: replace dino names with animal names). Event settings kept as the map had them; territory comes later -->
 	<event name="AnimalBlackBear">
-		<nominal>8</nominal>
-		<min>4</min>
-		<max>8</max>
+		<nominal>4</nominal>
+		<min>2</min>
+		<max>4</max>
 		<lifetime>180</lifetime>
 		<restock>0</restock>
 		<saferadius>200</saferadius>
@@ -146,9 +146,9 @@
 	</event>
 	<!-- build_masters.py: replaced event:AnimalScolosaurus: old cattle spot: vanilla cows back, longhorns with them, dinos out (Boss, 2026-11-27) -->
 	<event name="AnimalCattle">
-		<nominal>4</nominal>
-		<min>2</min>
-		<max>4</max>
+		<nominal>3</nominal>
+		<min>1</min>
+		<max>3</max>
 		<lifetime>180</lifetime>
 		<restock>0</restock>
 		<saferadius>200</saferadius>
@@ -170,9 +170,9 @@
 	</event>
 	<!-- build_masters.py: replaced event:AnimalScolosaurus2: dinosaur swapped for a real animal (Boss, 2026-11-27: replace dino names with animal names). Event settings kept as the map had them; territory comes later. Longhorn moved into AnimalCow (Boss) -->
 	<event name="AnimalDonkey">
-		<nominal>4</nominal>
-		<min>2</min>
-		<max>4</max>
+		<nominal>3</nominal>
+		<min>1</min>
+		<max>3</max>
 		<lifetime>180</lifetime>
 		<restock>0</restock>
 		<saferadius>200</saferadius>
@@ -188,9 +188,9 @@
 	</event>
 	<!-- build_masters.py: replaced event:AnimalStygivenator: dinosaur swapped for a real animal (Boss, 2026-11-27: replace dino names with animal names). Event settings kept as the map had them; territory comes later -->
 	<event name="AnimalBighornRam">
-		<nominal>5</nominal>
-		<min>3</min>
-		<max>5</max>
+		<nominal>4</nominal>
+		<min>2</min>
+		<max>4</max>
 		<lifetime>180</lifetime>
 		<restock>0</restock>
 		<saferadius>200</saferadius>
@@ -206,9 +206,9 @@
 	</event>
 	<!-- build_masters.py: replaced event:AnimalCharanosaurus: dinosaur swapped for a real animal (Boss, 2026-11-27: replace dino names with animal names). Event settings kept as the map had them; territory comes later -->
 	<event name="AnimalTapir">
-		<nominal>4</nominal>
-		<min>2</min>
-		<max>4</max>
+		<nominal>3</nominal>
+		<min>1</min>
+		<max>3</max>
 		<lifetime>180</lifetime>
 		<restock>0</restock>
 		<saferadius>200</saferadius>
@@ -225,9 +225,9 @@
 	</event>
 	<!-- build_masters.py: replaced event:AnimalTricero1: dinosaur swapped for a real animal (Boss, 2026-11-27: replace dino names with animal names). Event settings kept as the map had them; territory comes later -->
 	<event name="AnimalHorse">
-		<nominal>4</nominal>
-		<min>2</min>
-		<max>4</max>
+		<nominal>3</nominal>
+		<min>1</min>
+		<max>3</max>
 		<lifetime>180</lifetime>
 		<restock>0</restock>
 		<saferadius>200</saferadius>
@@ -244,9 +244,9 @@
 	</event>
 	<!-- build_masters.py: replaced event:AnimalTricero2: dinosaur swapped for a real animal (Boss, 2026-11-27: replace dino names with animal names). Event settings kept as the map had them; territory comes later -->
 	<event name="AnimalAntelope">
-		<nominal>6</nominal>
-		<min>4</min>
-		<max>6</max>
+		<nominal>5</nominal>
+		<min>2</min>
+		<max>5</max>
 		<lifetime>180</lifetime>
 		<restock>0</restock>
 		<saferadius>200</saferadius>
@@ -264,9 +264,9 @@
 	</event>
 	<!-- build_masters.py: replaced event:AnimalIDREX: dinosaur swapped for a real animal (Boss, 2026-11-27: replace dino names with animal names). Event settings kept as the map had them; territory comes later -->
 	<event name="AnimalJaguar">
-		<nominal>8</nominal>
-		<min>4</min>
-		<max>8</max>
+		<nominal>4</nominal>
+		<min>2</min>
+		<max>4</max>
 		<lifetime>180</lifetime>
 		<restock>0</restock>
 		<saferadius>200</saferadius>
@@ -282,9 +282,9 @@
 		</children>
 	</event>
 	<event name="AnimalWildBoar">
-		<nominal>6</nominal>
-		<min>4</min>
-		<max>6</max>
+		<nominal>5</nominal>
+		<min>2</min>
+		<max>5</max>
 		<lifetime>180</lifetime>
 		<restock>0</restock>
 		<saferadius>200</saferadius>
@@ -300,9 +300,9 @@
 	</event>
 	<!-- build_masters.py: replaced event:AnimalTREX: dinosaur swapped for a real animal (Boss, 2026-11-27: replace dino names with animal names). Event settings kept as the map had them; territory comes later -->
 	<event name="AnimalLion">
-		<nominal>8</nominal>
-		<min>4</min>
-		<max>8</max>
+		<nominal>4</nominal>
+		<min>2</min>
+		<max>4</max>
 		<lifetime>180</lifetime>
 		<restock>0</restock>
 		<saferadius>200</saferadius>
@@ -320,9 +320,9 @@
 	</event>
 	<!-- build_masters.py: replaced event:AnimalIndominusRex: dinosaur swapped for a real animal (Boss, 2026-11-27: replace dino names with animal names). Event settings kept as the map had them; territory comes later -->
 	<event name="AnimalBengalTiger">
-		<nominal>8</nominal>
-		<min>4</min>
-		<max>8</max>
+		<nominal>4</nominal>
+		<min>2</min>
+		<max>4</max>
 		<lifetime>180</lifetime>
 		<restock>0</restock>
 		<saferadius>200</saferadius>
@@ -1762,9 +1762,9 @@
         </children>
     </event>
 	<event name="AnimalBuffalo">
-		<nominal>4</nominal>
-		<min>2</min>
-		<max>4</max>
+		<nominal>3</nominal>
+		<min>1</min>
+		<max>3</max>
 		<lifetime>180</lifetime>
 		<restock>15</restock>
 		<saferadius>200</saferadius>
@@ -1779,9 +1779,9 @@
 		</children>
 	</event>
 	<event name="AnimalBrahman">
-		<nominal>4</nominal>
-		<min>2</min>
-		<max>4</max>
+		<nominal>3</nominal>
+		<min>1</min>
+		<max>3</max>
 		<lifetime>180</lifetime>
 		<restock>15</restock>
 		<saferadius>200</saferadius>
@@ -1798,9 +1798,9 @@
 		</children>
 	</event>
 	<event name="AnimalRatel">
-		<nominal>8</nominal>
-		<min>4</min>
-		<max>8</max>
+		<nominal>4</nominal>
+		<min>2</min>
+		<max>4</max>
 		<lifetime>33</lifetime>
 		<restock>15</restock>
 		<saferadius>40</saferadius>
@@ -1816,9 +1816,9 @@
 		</children>
 	</event>
 	<event name="AnimalWildDog">
-		<nominal>5</nominal>
-		<min>3</min>
-		<max>5</max>
+		<nominal>3</nominal>
+		<min>1</min>
+		<max>3</max>
 		<lifetime>33</lifetime>
 		<restock>15</restock>
 		<saferadius>40</saferadius>
@@ -1851,9 +1851,9 @@
         </children>
     </event>
 	<event name="AnimalBeetleRhino">
-		<nominal>3</nominal>
+		<nominal>2</nominal>
 		<min>1</min>
-		<max>3</max>
+		<max>2</max>
 		<lifetime>180</lifetime>
 		<restock>0</restock>
 		<saferadius>200</saferadius>
@@ -1868,9 +1868,9 @@
 		</children>
 	</event>
 	<event name="AnimalOneCamel">
-		<nominal>4</nominal>
-		<min>2</min>
-		<max>4</max>
+		<nominal>3</nominal>
+		<min>1</min>
+		<max>3</max>
 		<lifetime>180</lifetime>
 		<restock>0</restock>
 		<saferadius>200</saferadius>
@@ -1885,9 +1885,9 @@
 		</children>
 	</event>
 	<event name="AnimalBeetleCheetah">
-		<nominal>4</nominal>
-		<min>2</min>
-		<max>4</max>
+		<nominal>2</nominal>
+		<min>1</min>
+		<max>2</max>
 		<lifetime>180</lifetime>
 		<restock>0</restock>
 		<saferadius>200</saferadius>
@@ -1956,9 +1956,9 @@
         </children>
     </event>
     <event name="AnimalDeer">
-        <nominal>9</nominal>
-        <min>2</min>
-        <max>4</max>
+        <nominal>7</nominal>
+        <min>3</min>
+        <max>7</max>
         <lifetime>180</lifetime>
         <restock>0</restock>
         <saferadius>200</saferadius>
@@ -1974,9 +1974,9 @@
         </children>
     </event>
     <event name="AnimalGoat">
-        <nominal>6</nominal>
-        <min>1</min>
-        <max>3</max>
+        <nominal>5</nominal>
+        <min>2</min>
+        <max>5</max>
         <lifetime>180</lifetime>
         <restock>0</restock>
         <saferadius>200</saferadius>
@@ -1994,9 +1994,9 @@
         </children>
     </event>
     <event name="AnimalPig">
-        <nominal>4</nominal>
+        <nominal>3</nominal>
         <min>1</min>
-        <max>2</max>
+        <max>3</max>
         <lifetime>180</lifetime>
         <restock>0</restock>
         <saferadius>200</saferadius>
@@ -2011,9 +2011,9 @@
         </children>
     </event>
     <event name="AnimalRoeDeer">
-        <nominal>10</nominal>
-        <min>2</min>
-        <max>3</max>
+        <nominal>8</nominal>
+        <min>4</min>
+        <max>8</max>
         <lifetime>180</lifetime>
         <restock>0</restock>
         <saferadius>200</saferadius>
@@ -2029,9 +2029,9 @@
         </children>
     </event>
     <event name="AnimalSheep">
-        <nominal>4</nominal>
-        <min>3</min>
-        <max>4</max>
+        <nominal>3</nominal>
+        <min>1</min>
+        <max>3</max>
         <lifetime>180</lifetime>
         <restock>0</restock>
         <saferadius>200</saferadius>
@@ -2047,9 +2047,9 @@
         </children>
     </event>
     <event name="AnimalWolf">
-        <nominal>14</nominal>
-        <min>4</min>
-        <max>6</max>
+        <nominal>7</nominal>
+        <min>3</min>
+        <max>7</max>
         <lifetime>180</lifetime>
         <restock>0</restock>
         <saferadius>200</saferadius>

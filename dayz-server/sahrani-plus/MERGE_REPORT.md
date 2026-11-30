@@ -1492,6 +1492,36 @@ Verification: passed. Line endings: LF, as in the map file.
 | 3 | 3 events: AnimalBeetleRhino, AnimalOneCamel, AnimalBeetleCheetah | Boss 2026-11-29 new animal mods; live 2026-11-30 (171FE736) |
 | 4 | AnimalJaguar: add One_BlackPanter child (max 1, min 0) | Boss 2026-11-30 card: DZTigerGroupBeh never spawned them, add to BRDK tiger/jaguar events. Live 12F429CE |
 | 5 | AnimalBengalTiger: add Beetle_tiger child (max 1, min 0) | Boss 2026-11-30 card: DZTigerGroupBeh never spawned them, add to BRDK tiger/jaguar events. Live 12F429CE |
+| 6 | AnimalRhinoceros nominal 4 -> 2 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
+| 7 | AnimalOstrich nominal 4 -> 3 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
+| 8 | AnimalCoyote nominal 6 -> 3 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
+| 9 | AnimalHyena nominal 8 -> 4 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
+| 10 | AnimalHippo nominal 6 -> 3 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
+| 11 | AnimalLeopard nominal 8 -> 4 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
+| 12 | AnimalBlackBear nominal 8 -> 4 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
+| 13 | AnimalCattle nominal 4 -> 3 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
+| 14 | AnimalDonkey nominal 4 -> 3 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
+| 15 | AnimalBighornRam nominal 5 -> 4 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
+| 16 | AnimalTapir nominal 4 -> 3 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
+| 17 | AnimalHorse nominal 4 -> 3 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
+| 18 | AnimalAntelope nominal 6 -> 5 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
+| 19 | AnimalJaguar nominal 8 -> 4 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
+| 20 | AnimalWildBoar nominal 6 -> 5 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
+| 21 | AnimalLion nominal 8 -> 4 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
+| 22 | AnimalBengalTiger nominal 8 -> 4 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
+| 23 | AnimalBuffalo nominal 4 -> 3 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
+| 24 | AnimalBrahman nominal 4 -> 3 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
+| 25 | AnimalRatel nominal 8 -> 4 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
+| 26 | AnimalWildDog nominal 5 -> 3 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
+| 27 | AnimalBeetleRhino nominal 3 -> 2 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
+| 28 | AnimalOneCamel nominal 4 -> 3 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
+| 29 | AnimalBeetleCheetah nominal 4 -> 2 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
+| 30 | AnimalDeer nominal 9 -> 7 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
+| 31 | AnimalGoat nominal 6 -> 5 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
+| 32 | AnimalPig nominal 4 -> 3 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
+| 33 | AnimalRoeDeer nominal 10 -> 8 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
+| 34 | AnimalSheep nominal 4 -> 3 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
+| 35 | AnimalWolf nominal 14 -> 7 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
 
 ## globals.xml
 
