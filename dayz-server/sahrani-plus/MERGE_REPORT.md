@@ -1488,6 +1488,7 @@ Verification: passed. Line endings: LF, as in the map file.
 | # | Post-merge change | Why |
 |---|---|---|
 | 1 | new event AmbientDuck (BRDK_Duck_nml 2-5, max 60), before AmbientHen | Boss 2026-11-29: no duck event, make one by all water and islands. Live since 2026-11-30 (CBB01BE4) |
+| 2 | new events AnimalBuffalo, AnimalBrahman, AnimalRatel, AnimalWildDog, AmbientLizard | Boss 2026-11-29 new animals; live 2026-11-30 (063773E5) |
 
 ## globals.xml
 
@@ -1511,12 +1512,58 @@ Patched copy of `../originals/sahrani-plus/cfgenvironment.xml` (sha256 `851b838c
 | 3 | AmbientFox uses fox_territories | it pointed at Scolosaurus2_territories, which doesn't exist |
 | 4 | load duck_territories.xml | Boss 2026-11-29 duck event; live 2026-11-30 |
 | 5 | AmbientDuck territory (BRDK_Duck_nml, globalCountMax 60) | Boss 2026-11-29 duck event; live 2026-11-30 |
+| 6 | load lizard/buffalo/brahman/ratel/wilddog territory files | Boss 2026-11-29: add monitor lizard, buffalo, Brahman, honey badger, wild dogs; live 2026-11-30 |
+| 7 | Buffalo/Brahman/Ratel/WildDog herd territories + AmbientLizard (max 20) | Boss 2026-11-29 new animals; live 2026-11-30 |
 
-Master sha256 `13a4e341557d`. Verification: passed.
+Master sha256 `de941323b735`. Verification: passed.
 
 ## duck_territories.xml
 
 Unchanged copy of `../originals/generated-duck-zones/duck_territories.xml` (sha256 `ef989156e630`). Duck zones: 164 shoreline/river/lake/island points, built on the live server 2026-11-30 (Boss: duck event by all water and islands)
+
+## lizard_territories.xml
+
+Unchanged copy of `../originals/generated-lizard-zones/lizard_territories.xml` (sha256 `030923c84c38`). Monitor lizard zones: 128 coast/water/jungle points, built on the live server 2026-11-30 (Boss)
+
+## buffalo_territories.xml
+
+Patched copy of `../originals/sahrani-plus/env/cattle_territories.xml` (sha256 `62c1e5775e35`) → `mpmissions/dayzOffline.SahraniPlus/env/buffalo_territories.xml`.
+
+| # | Change | Why |
+|---|---|---|
+| 1 | label comment | buffalo own territory file (Boss 2026-11-30); zones start as a copy of the cattle zones |
+
+Master sha256 `e2539f3b78b1`. Verification: passed.
+
+## brahman_territories.xml
+
+Patched copy of `../originals/sahrani-plus/env/cattle_territories.xml` (sha256 `62c1e5775e35`) → `mpmissions/dayzOffline.SahraniPlus/env/brahman_territories.xml`.
+
+| # | Change | Why |
+|---|---|---|
+| 1 | label comment | brahman own territory file (Boss 2026-11-30); zones start as a copy of the cattle zones |
+
+Master sha256 `0ac5e20f7ba3`. Verification: passed.
+
+## ratel_territories.xml
+
+Patched copy of `../originals/sahrani-plus/env/dog_territories.xml` (sha256 `bef2f3c60568`) → `mpmissions/dayzOffline.SahraniPlus/env/ratel_territories.xml`.
+
+| # | Change | Why |
+|---|---|---|
+| 1 | label comment | ratel own territory file (Boss 2026-11-30); zones start as a copy of the coyote zones |
+
+Master sha256 `c71a9e9acc1f`. Verification: passed.
+
+## wilddog_territories.xml
+
+Patched copy of `../originals/sahrani-plus/env/dog_territories.xml` (sha256 `bef2f3c60568`) → `mpmissions/dayzOffline.SahraniPlus/env/wilddog_territories.xml`.
+
+| # | Change | Why |
+|---|---|---|
+| 1 | label comment | wilddog own territory file (Boss 2026-11-30); zones start as a copy of the coyote zones |
+
+Master sha256 `76cfae5699ef`. Verification: passed.
 
 ## lion_territories.xml
 

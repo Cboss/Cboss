@@ -33,6 +33,11 @@
 		<file path="env/hippo_territories.xml" />
 		<file path="env/rhinoceros_territories.xml" />
 		<file path="env/duck_territories.xml" />
+		<file path="env/lizard_territories.xml" />
+		<file path="env/buffalo_territories.xml" />
+		<file path="env/brahman_territories.xml" />
+		<file path="env/ratel_territories.xml" />
+		<file path="env/wilddog_territories.xml" />
 		
 		<!--
 		<file path="env/reindeer_territories.xml" />
@@ -112,6 +117,35 @@
 		</territory>
 		<territory type="Herd" name="Bear" behavior="BlissBearGroupBeh">
 			<file usable="bear_territories" />
+		</territory>
+
+		<!-- added 2026-11-30: buffalo (cattle zones), honey badger + wild dogs (coyote zones) -->
+		<territory type="Herd" name="Buffalo" behavior="DZdomesticGroupBeh">
+			<file usable="buffalo_territories" />
+		</territory>
+		<territory type="Herd" name="Brahman" behavior="DZdomesticGroupBeh">
+			<file usable="brahman_territories" />
+		</territory>
+		<territory type="Herd" name="Ratel" behavior="DZWolfGroupBeh">
+			<file usable="ratel_territories" />
+		</territory>
+		<territory type="Herd" name="WildDog" behavior="DZWolfGroupBeh">
+			<file usable="wilddog_territories" />
+		</territory>
+		<!-- MONITOR LIZARD (2026-11-30) -->
+		<territory type="Ambient" name="AmbientLizard" behavior="DZAmbientLifeGroupBeh">
+			<file usable="lizard_territories" />
+			<agent type="Male" chance="1">
+				<spawn configName="Animal_VaranusGriseus" chance="1" />
+			</agent>
+			<agent type="Female" chance="1">
+				<spawn configName="Animal_VaranusGriseus" chance="1" />
+			</agent>
+			<item name="globalCountMax" val="20" />
+			<item name="zoneCountMin" val="1" />
+			<item name="zoneCountMax" val="2" />
+			<item name="playerSpawnRadiusNear" val="30" />
+			<item name="playerSpawnRadiusFar" val="100" />
 		</territory>
 
 		<!-- DUCK (BRDK, 2026-11-30) -->

@@ -622,6 +622,12 @@
           "replace": "    <event name=\"AmbientDuck\">\n        <nominal>6</nominal>\n        <min>0</min>\n        <max>60</max>\n        <lifetime>33</lifetime>\n        <restock>15</restock>\n        <saferadius>0</saferadius>\n        <distanceradius>60</distanceradius>\n        <cleanupradius>100</cleanupradius>\n        <flags deletable=\"0\" init_random=\"0\" remove_damaged=\"0\"/>\n        <position>fixed</position>\n        <limit>mixed</limit>\n        <active>1</active>\n        <children>\n            <child lootmax=\"0\" lootmin=\"0\" max=\"5\" min=\"2\" type=\"BRDK_Duck_nml\"/>\n        </children>\n    </event>\n    <event name=\"AmbientHen\">",
           "summary": "new event AmbientDuck (BRDK_Duck_nml 2-5, max 60), before AmbientHen",
           "why": "Boss 2026-11-29: no duck event, make one by all water and islands. Live since 2026-11-30 (CBB01BE4)"
+        },
+        {
+          "find": "    <event name=\"AmbientDuck\">",
+          "replace": "\t<event name=\"AnimalBuffalo\">\n\t\t<nominal>4</nominal>\n\t\t<min>2</min>\n\t\t<max>4</max>\n\t\t<lifetime>180</lifetime>\n\t\t<restock>15</restock>\n\t\t<saferadius>200</saferadius>\n\t\t<distanceradius>0</distanceradius>\n\t\t<cleanupradius>0</cleanupradius>\n\t\t<flags deletable=\"0\" init_random=\"0\" remove_damaged=\"0\"/>\n\t\t<position>fixed</position>\n\t\t<limit>mixed</limit>\n\t\t<active>1</active>\n\t\t<children>\n\t\t\t<child lootmax=\"0\" lootmin=\"0\" max=\"3\" min=\"1\" type=\"BRDK_Buffalo_nml\"/>\n\t\t</children>\n\t</event>\n\t<event name=\"AnimalBrahman\">\n\t\t<nominal>4</nominal>\n\t\t<min>2</min>\n\t\t<max>4</max>\n\t\t<lifetime>180</lifetime>\n\t\t<restock>15</restock>\n\t\t<saferadius>200</saferadius>\n\t\t<distanceradius>0</distanceradius>\n\t\t<cleanupradius>0</cleanupradius>\n\t\t<flags deletable=\"0\" init_random=\"0\" remove_damaged=\"0\"/>\n\t\t<position>fixed</position>\n\t\t<limit>mixed</limit>\n\t\t<active>1</active>\n\t\t<children>\n\t\t\t<child lootmax=\"0\" lootmin=\"0\" max=\"2\" min=\"0\" type=\"BRDK_BrahmanCow_1\"/>\n\t\t\t<child lootmax=\"0\" lootmin=\"0\" max=\"2\" min=\"0\" type=\"BRDK_BrahmanCow_2\"/>\n\t\t\t<child lootmax=\"0\" lootmin=\"0\" max=\"2\" min=\"1\" type=\"BRDK_BrahmanCow_3\"/>\n\t\t</children>\n\t</event>\n\t<event name=\"AnimalRatel\">\n\t\t<nominal>8</nominal>\n\t\t<min>4</min>\n\t\t<max>8</max>\n\t\t<lifetime>33</lifetime>\n\t\t<restock>15</restock>\n\t\t<saferadius>40</saferadius>\n\t\t<distanceradius>0</distanceradius>\n\t\t<cleanupradius>0</cleanupradius>\n\t\t<flags deletable=\"0\" init_random=\"0\" remove_damaged=\"0\"/>\n\t\t<position>fixed</position>\n\t\t<limit>mixed</limit>\n\t\t<active>1</active>\n\t\t<children>\n\t\t\t<child lootmax=\"0\" lootmin=\"0\" max=\"1\" min=\"0\" type=\"BRDK_Ratel_nml\"/>\n\t\t\t<child lootmax=\"0\" lootmin=\"0\" max=\"1\" min=\"0\" type=\"BRDK_Ratel_black_nml\"/>\n\t\t</children>\n\t</event>\n\t<event name=\"AnimalWildDog\">\n\t\t<nominal>5</nominal>\n\t\t<min>3</min>\n\t\t<max>5</max>\n\t\t<lifetime>33</lifetime>\n\t\t<restock>15</restock>\n\t\t<saferadius>40</saferadius>\n\t\t<distanceradius>0</distanceradius>\n\t\t<cleanupradius>0</cleanupradius>\n\t\t<flags deletable=\"0\" init_random=\"0\" remove_damaged=\"0\"/>\n\t\t<position>fixed</position>\n\t\t<limit>mixed</limit>\n\t\t<active>1</active>\n\t\t<children>\n\t\t\t<child lootmax=\"0\" lootmin=\"0\" max=\"2\" min=\"1\" type=\"Animal_zWildDog_Black\"/>\n\t\t\t<child lootmax=\"0\" lootmin=\"0\" max=\"2\" min=\"1\" type=\"Animal_zWildDog_Brown\"/>\n\t\t</children>\n\t</event>\n    <event name=\"AmbientLizard\">\n        <nominal>4</nominal>\n        <min>0</min>\n        <max>20</max>\n        <lifetime>33</lifetime>\n        <restock>15</restock>\n        <saferadius>0</saferadius>\n        <distanceradius>60</distanceradius>\n        <cleanupradius>100</cleanupradius>\n        <flags deletable=\"0\" init_random=\"0\" remove_damaged=\"0\"/>\n        <position>fixed</position>\n        <limit>mixed</limit>\n        <active>1</active>\n        <children>\n            <child lootmax=\"0\" lootmin=\"0\" max=\"2\" min=\"1\" type=\"Animal_VaranusGriseus\"/>\n        </children>\n    </event>\n    <event name=\"AmbientDuck\">",
+          "summary": "new events AnimalBuffalo, AnimalBrahman, AnimalRatel, AnimalWildDog, AmbientLizard",
+          "why": "Boss 2026-11-29 new animals; live 2026-11-30 (063773E5)"
         }
       ]
     },
@@ -676,6 +682,18 @@
           "replace": "\t\t<!-- DUCK (BRDK, 2026-11-30) -->\n\t\t<territory type=\"Ambient\" name=\"AmbientDuck\" behavior=\"DZAmbientLifeGroupBeh\">\n\t\t\t<file usable=\"duck_territories\" />\n\t\t\t<agent type=\"Male\" chance=\"1\">\n\t\t\t\t<spawn configName=\"BRDK_Duck_nml\" chance=\"1\" />\n\t\t\t</agent>\n\t\t\t<agent type=\"Female\" chance=\"2\">\n\t\t\t\t<spawn configName=\"BRDK_Duck_nml\" chance=\"1\" />\n\t\t\t</agent>\n\t\t\t<item name=\"globalCountMax\" val=\"60\" />\n\t\t\t<item name=\"zoneCountMin\" val=\"1\" />\n\t\t\t<item name=\"zoneCountMax\" val=\"3\" />\n\t\t\t<item name=\"playerSpawnRadiusNear\" val=\"25\" />\n\t\t\t<item name=\"playerSpawnRadiusFar\" val=\"100\" />\n\t\t</territory>\n\n\t\t<!-- HEN -->\n",
           "summary": "AmbientDuck territory (BRDK_Duck_nml, globalCountMax 60)",
           "why": "Boss 2026-11-29 duck event; live 2026-11-30"
+        },
+        {
+          "find": "\t\t<file path=\"env/duck_territories.xml\" />\n",
+          "replace": "\t\t<file path=\"env/duck_territories.xml\" />\n\t\t<file path=\"env/lizard_territories.xml\" />\n\t\t<file path=\"env/buffalo_territories.xml\" />\n\t\t<file path=\"env/brahman_territories.xml\" />\n\t\t<file path=\"env/ratel_territories.xml\" />\n\t\t<file path=\"env/wilddog_territories.xml\" />\n",
+          "summary": "load lizard/buffalo/brahman/ratel/wilddog territory files",
+          "why": "Boss 2026-11-29: add monitor lizard, buffalo, Brahman, honey badger, wild dogs; live 2026-11-30"
+        },
+        {
+          "find": "\t\t<!-- DUCK (BRDK, 2026-11-30) -->\n",
+          "replace": "\t\t<!-- added 2026-11-30: buffalo (cattle zones), honey badger + wild dogs (coyote zones) -->\n\t\t<territory type=\"Herd\" name=\"Buffalo\" behavior=\"DZdomesticGroupBeh\">\n\t\t\t<file usable=\"buffalo_territories\" />\n\t\t</territory>\n\t\t<territory type=\"Herd\" name=\"Brahman\" behavior=\"DZdomesticGroupBeh\">\n\t\t\t<file usable=\"brahman_territories\" />\n\t\t</territory>\n\t\t<territory type=\"Herd\" name=\"Ratel\" behavior=\"DZWolfGroupBeh\">\n\t\t\t<file usable=\"ratel_territories\" />\n\t\t</territory>\n\t\t<territory type=\"Herd\" name=\"WildDog\" behavior=\"DZWolfGroupBeh\">\n\t\t\t<file usable=\"wilddog_territories\" />\n\t\t</territory>\n\t\t<!-- MONITOR LIZARD (2026-11-30) -->\n\t\t<territory type=\"Ambient\" name=\"AmbientLizard\" behavior=\"DZAmbientLifeGroupBeh\">\n\t\t\t<file usable=\"lizard_territories\" />\n\t\t\t<agent type=\"Male\" chance=\"1\">\n\t\t\t\t<spawn configName=\"Animal_VaranusGriseus\" chance=\"1\" />\n\t\t\t</agent>\n\t\t\t<agent type=\"Female\" chance=\"1\">\n\t\t\t\t<spawn configName=\"Animal_VaranusGriseus\" chance=\"1\" />\n\t\t\t</agent>\n\t\t\t<item name=\"globalCountMax\" val=\"20\" />\n\t\t\t<item name=\"zoneCountMin\" val=\"1\" />\n\t\t\t<item name=\"zoneCountMax\" val=\"2\" />\n\t\t\t<item name=\"playerSpawnRadiusNear\" val=\"30\" />\n\t\t\t<item name=\"playerSpawnRadiusFar\" val=\"100\" />\n\t\t</territory>\n\n\t\t<!-- DUCK (BRDK, 2026-11-30) -->\n",
+          "summary": "Buffalo/Brahman/Ratel/WildDog herd territories + AmbientLizard (max 20)",
+          "why": "Boss 2026-11-29 new animals; live 2026-11-30"
         }
       ]
     },
@@ -684,6 +702,64 @@
       "from": "../originals/generated-duck-zones/duck_territories.xml",
       "output": "mpmissions/dayzOffline.SahraniPlus/env/duck_territories.xml",
       "why": "Duck zones: 164 shoreline/river/lake/island points, built on the live server 2026-11-30 (Boss: duck event by all water and islands)"
+    },
+    {
+      "type": "copy",
+      "from": "../originals/generated-lizard-zones/lizard_territories.xml",
+      "output": "mpmissions/dayzOffline.SahraniPlus/env/lizard_territories.xml",
+      "why": "Monitor lizard zones: 128 coast/water/jungle points, built on the live server 2026-11-30 (Boss)"
+    },
+    {
+      "type": "patch",
+      "from": "../originals/sahrani-plus/env/cattle_territories.xml",
+      "output": "mpmissions/dayzOffline.SahraniPlus/env/buffalo_territories.xml",
+      "edits": [
+        {
+          "find": "<territory-type>\n",
+          "replace": "<territory-type>\n    <!-- buffalo: copy of cattle farmland zones, 2026-11-30 -->\n",
+          "summary": "label comment",
+          "why": "buffalo own territory file (Boss 2026-11-30); zones start as a copy of the cattle zones"
+        }
+      ]
+    },
+    {
+      "type": "patch",
+      "from": "../originals/sahrani-plus/env/cattle_territories.xml",
+      "output": "mpmissions/dayzOffline.SahraniPlus/env/brahman_territories.xml",
+      "edits": [
+        {
+          "find": "<territory-type>\n",
+          "replace": "<territory-type>\n    <!-- brahman cattle: copy of cattle farmland zones, 2026-11-30 -->\n",
+          "summary": "label comment",
+          "why": "brahman own territory file (Boss 2026-11-30); zones start as a copy of the cattle zones"
+        }
+      ]
+    },
+    {
+      "type": "patch",
+      "from": "../originals/sahrani-plus/env/dog_territories.xml",
+      "output": "mpmissions/dayzOffline.SahraniPlus/env/ratel_territories.xml",
+      "edits": [
+        {
+          "find": "<territory-type>\n",
+          "replace": "<territory-type>\n    <!-- honey badger: copy of coyote zones, 2026-11-30 -->\n",
+          "summary": "label comment",
+          "why": "ratel own territory file (Boss 2026-11-30); zones start as a copy of the coyote zones"
+        }
+      ]
+    },
+    {
+      "type": "patch",
+      "from": "../originals/sahrani-plus/env/dog_territories.xml",
+      "output": "mpmissions/dayzOffline.SahraniPlus/env/wilddog_territories.xml",
+      "edits": [
+        {
+          "find": "<territory-type>\n",
+          "replace": "<territory-type>\n    <!-- wild dogs: copy of coyote zones, 2026-11-30 -->\n",
+          "summary": "label comment",
+          "why": "wilddog own territory file (Boss 2026-11-30); zones start as a copy of the coyote zones"
+        }
+      ]
     },
     {
       "type": "copy",

@@ -53,3 +53,9 @@ TopsCivilian 152->148 F52907C4A757C1ED; TopsMilitary 39 (unchanged); VestsCivili
 VestsMilitary 135->134 36AC6A070B870759; WeaponAccessories 18->15 E78BAB36A2DD3C42
 
 Open (report only, not edited): Ambulance zombies are Chernarus names (use ZmbM_SP_ParamedicNormal_*); Bunker zombies ZmbM_PatrolNormal_* not on server; Mystery_Boxes has 17 loose Ammo_* + Mp133Shotgun.
+
+## HM fixes 2026-11-30 (Boss-approved; backups .bak-20261130-hmfix; files hold webhooks, not stored in repo)
+- HM_Settings_Ambulance.json E36B939F115DE5B9 -> 423E5413F9C2358C: zombies 6 -> 15 (kept originals, + ZmbM/ZmbF_SP_ParamedicNormal_*, ZmbM_DoctorFat, ZmbF_DoctorSkinny).
+- HM_Settings_Bunker_Event.json F19D603621B2B8F3 -> 6DE28B38A3AF9BA0: all 4 lists + SP north_soldier(+Heavy), ussoldier_desert/woodland(+Heavy), ZmbM_usSoldier_normal_Woodland.
+- HM_Settings_Mystery_Boxes.json E7C11F46F87A6BA6 -> C376A234704DF2FF: 17 loose Ammo_* -> matching AmmoBox_*; Mp133Shotgun -> Izh43Shotgun (FNP45_MRDSOptic dropped).
+- HM logs nothing for non-existent Chernarus zombie names (silent no-spawn).
