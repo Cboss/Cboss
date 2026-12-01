@@ -233,4 +233,7 @@ Do not forget to add attribute act="car", if root class represents moveable vehi
 		<!-- <file name="types_DRONES.xml" type="types" /> YRTSK drones removed (Boss, 2026-11-30) -->
 		<file name="WOLF_types.xml" type="types" />
 	</ce>
+	<ce folder="CustomTypes/PowerGrid">
+		<file name="LFPGtypes.xml" type="types" />
+	</ce>
 </economycore>
