@@ -1914,6 +1914,6 @@ Patched copy of `../originals/sahrani-plus/CustomTypes/OH_Mods/OH_Clothing_types
 | # | Change | Why |
 |---|---|---|
 | 1 | commented out 7 types: OH_double_Armband_Blue, OH_double_Armband_Green, OH_double_Armband_Orange, OH_double_Armband_Pink, OH_double_Armband_Red, OH_double_Armband_White, OH_double_Armband_Yellow | CE logs 'does not exist' for these on the 11/28 boots: the classes are not in the current OH build. Commented out to quiet the log (Boss, 2026-11-28 14:36) |
-| 2 | add 173 new OH classes from the author's list | Boss 2026-11-30 20:54: add the new Pack 7 OH items; settings copied from the closest existing OH item, patches/armbands common, top armour nominal 1; admin/invisible/joke/unfinished items left out. Live 73058109; 21:03 Boss: 36 that copied nominal 0 raised to nominal 2 / min 1 |
+| 2 | add 173 new OH classes from the author's list | Boss 2026-11-30 20:54: add the new Pack 7 OH items; settings copied from the closest existing OH item, patches/armbands common, top armour nominal 1; admin/invisible/joke/unfinished items left out. Live 73058109; 21:03 Boss: 36 that copied nominal 0 raised to nominal 2 / min 1; 22:56 Boss: 25 author-list names not in the OH build removed |
 
-Master sha256 `2d884f46b451`. Verification: passed.
+Master sha256 `26818faa1739`. Verification: passed.
