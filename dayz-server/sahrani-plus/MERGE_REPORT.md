@@ -1794,8 +1794,9 @@ Patched copy of `../originals/sahrani-plus/CustomTypes/Nemsis/NM_TYPES.xml` (sha
 | 3 | comment out duplicate nm_Box_Spinalcord | second copy of nm_Box_Spinalcord, identical to the one at line 4178; DayZ logs it as already defined |
 | 4 | comment out duplicate nm_GliderStage1 | second copy of nm_GliderStage1, identical to the one at line 4542; DayZ logs it as already defined |
 | 5 | nm_Sketch_ammo: usage Police / Military with capitals | cfglimitsdefinition defines Police and Military; the lowercase names don't match |
+| 6 | add exo suit, makeshift railgun and ammo crafting boxes | Boss 2026-11-30 20:54/20:57: exo parts + railgun found part rare (Military Tier3-4), suit/railgun crafted only; ammo crafting boxes minimal in world (1 each, gunpowder 3), none above .338, .338 convoy only. Live FAE8937D |
 
-Master sha256 `0ad3a74bfcc1`. Verification: passed.
+Master sha256 `fae8937d6b42`. Verification: passed.
 
 ## fishing_apokot_types.xml
 
@@ -1913,5 +1914,6 @@ Patched copy of `../originals/sahrani-plus/CustomTypes/OH_Mods/OH_Clothing_types
 | # | Change | Why |
 |---|---|---|
 | 1 | commented out 7 types: OH_double_Armband_Blue, OH_double_Armband_Green, OH_double_Armband_Orange, OH_double_Armband_Pink, OH_double_Armband_Red, OH_double_Armband_White, OH_double_Armband_Yellow | CE logs 'does not exist' for these on the 11/28 boots: the classes are not in the current OH build. Commented out to quiet the log (Boss, 2026-11-28 14:36) |
+| 2 | add 173 new OH classes from the author's list | Boss 2026-11-30 20:54: add the new Pack 7 OH items; settings copied from the closest existing OH item, patches/armbands common, top armour nominal 1; admin/invisible/joke/unfinished items left out. Live 73058109 |
 
-Master sha256 `d6f8c3c96c59`. Verification: passed.
+Master sha256 `73058109b6d2`. Verification: passed.
