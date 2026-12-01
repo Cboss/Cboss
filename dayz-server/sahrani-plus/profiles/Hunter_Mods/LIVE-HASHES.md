@@ -10,6 +10,7 @@ Changed zonesTypes + secureZones only; timers as Boss's upload (2700/2700, maxPe
   - T1: Ortego, Dolores, Cayo, Paraiso, Somato, Hunapu, Obregan, Modesta police stations
   - T2: South Border Base, Dolores Guard Post, Camp Baros, Cayo Army Barracks, Mercalillo Army Camp, Bagango Army Outpost, Corazol Checkpoint
   - T3: Paraiso Intl Airport (9545,142.7,9887), Cala Marisca (2503,16.0,2834), Rio Pallido/Antigua (18209,10.8,18020), Pita Airfield Barracks, Angeles Fortified Post
+- 2026-12-01 (Boss-approved, backup `.bak-20261201-ap`): C344C6A2... -> 582C480983238BB5D37C681F7D17A3D0C0E1165D25DD6C61EFC70E1657A44BEF. Appended Pack 11 AP zombies to zombieList: T1 +AP_zmb_omon (11); T2 +AP_zmb_kamikaze, AP_zmb_kamikaze_nobomb (9); T3 +all three (14).
 
 ## LootPools/Pools (33 files, +1118 entries appended; originals untouched)
 Count before->after, old sha8 -> new sha16:
