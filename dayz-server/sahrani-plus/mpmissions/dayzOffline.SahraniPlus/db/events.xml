@@ -554,7 +554,6 @@
 			<child lootmax="5" lootmin="0" max="0" min="1" type="Donuts_Zmb_Clerk"/>
 			<child lootmax="5" lootmin="0" max="0" min="1" type="Donuts_Clerk"/>
 			<child lootmax="5" lootmin="0" max="0" min="1" type="Donuts_ZmbF_MilkMaidOld"/>
-			<child lootmax="5" lootmin="0" max="0" min="1" type="Donuts_ZmbF_MilkMaidOldI"/>
 			<child lootmax="5" lootmin="0" max="0" min="1" type="Donuts_ZmbF_MilkMaidOldII"/>
 			<child lootmax="5" lootmin="0" max="0" min="1" type="Donuts_ZmbF_MilkMaidOldIII"/>
 			<child lootmax="5" lootmin="0" max="0" min="1" type="Donuts_ZmbM_journalist"/>
@@ -763,8 +762,6 @@
 			<child lootmax="5" lootmin="0" max="0" min="3" type="Donuts_ZmbM_Doctor_No_Legs"/>
 			<child lootmax="5" lootmin="0" max="0" min="3" type="Donuts_Zmb_DoctorF"/>
 			<child lootmax="5" lootmin="0" max="0" min="3" type="Donuts_Zmb_DoctorFI"/>
-			<child lootmax="5" lootmin="0" max="0" min="3" type="Donuts_Zmb_ParamedicIII"/>
-			<child lootmax="5" lootmin="0" max="0" min="3" type="Donuts_Zmb_ParamedicIV"/>
 			<child lootmax="5" lootmin="0" max="0" min="3" type="Donuts_paramedicIII"/>
 			<child lootmax="5" lootmin="0" max="0" min="3" type="Donuts_paramedicIV"/>
 			<child lootmax="5" lootmin="0" max="0" min="3" type="Donuts_paramedicV"/>
@@ -1040,7 +1037,6 @@
 			<child lootmax="5" lootmin="0" max="0" min="3" type="ZmbM_HunterOld_Spring"/>
 			<child lootmax="5" lootmin="0" max="0" min="3" type="ZmbM_HunterOld_Summer"/>
 			<child lootmax="5" lootmin="0" max="0" min="3" type="ZmbM_HunterOld_Winter"/>
-			<child lootmax="5" lootmin="0" max="0" min="2" type="Donuts_Zmb_HunterI"/>
 			<child lootmax="5" lootmin="0" max="0" min="2" type="Donuts_Zmb_HunterIII"/>
 			<child lootmax="5" lootmin="0" max="0" min="2" type="Donuts_Zmb_HunterIV"/>
 			<child lootmax="5" lootmin="0" max="0" min="2" type="Donuts_Zmb_HunterV"/>
