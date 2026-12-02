@@ -257,6 +257,6 @@ Do not forget to add attribute act="car", if root class represents moveable vehi
 	<ce folder="CustomTypes/Donut">
 		<file name="types.xml" type="types" />
 		<file name="cfgspawnabletypes.xml" type="spawnabletypes" />
-		<!-- cfgRandomPresets.xml not registered: its preset names duplicate the main cfgrandompresets.xml; the Donuts_ items were merged there instead (2026-12-01) -->
+		<file name="cfgRandomPresets.xml" type="randompresets" />
 	</ce>
 </economycore>
