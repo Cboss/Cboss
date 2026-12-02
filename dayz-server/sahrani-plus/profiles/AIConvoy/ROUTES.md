@@ -8,7 +8,7 @@ Validated against Boss's recorded route: 3,593 m vs 3,577 m, mean deviation 5.3 
 Non-waypoint fields copied from Boss's Recorded_2026-12-01_00-33-56: Enabled 1, SpeedKmh 30.0,
 VehicleSlots [M1025, Truck01, M1025, BTR43_Woodland], CrewSlots [Mercenaries 10, Driver, Mercenaries 10, Driver].
 Old Recorded + Route6/Route7 + KnownConfigFiles.txt backed up in profiles\AIConvoy\_backup-20261201-routes\.
-Route JSONs live only (not mirrored, ~340 KB); hashes below.
+Route JSONs live only (not mirrored, ~340 KB); hashes below. Generator: dayz-server/tools/aiconvoy-routes (gen_routes.ps1 -Work <folder>; reproduces all 10 byte-for-byte; town pairs near the bottom, Router.GapTol 14 m).
 
 | File | Route | Waypoints | Bytes | SHA-256/8 |
 |---|---|---|---|---|
