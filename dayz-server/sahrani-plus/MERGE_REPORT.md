@@ -1797,14 +1797,7 @@ Master sha256 `fa74724971c7`. Verification: passed.
 
 ## zombie_territories.xml
 
-Patched copy of `../originals/sahrani-plus/env/zombie_territories.xml` (sha256 `26629b75302f`) → `mpmissions/dayzOffline.SahraniPlus/env/zombie_territories.xml`.
-
-| # | Change | Why |
-|---|---|---|
-| 1 | dmin +1, dmax +2 on 546 <zone> | Boss, 2026-11-27: up the zombie counts a little, by 1 or 2. Each zone's dynamic count goes up 1 (min) and 2 (max) |
-| 2 | dmin +2, dmax +3 on 143 <zone> named /^InfectedArmy/ | more dangerous around military bases and airfields (Boss, 2026-11-28 22:10); live 22:11 |
-
-Master sha256 `7e2614283f78`. Verification: passed.
+Unchanged copy of `../originals/generated-town-zombie-zones/zombie_territories.xml` (sha256 `59a8390589e0`). Town zombie spread (Boss, 2026-12-02): built from the earlier patch (originals/sahrani-plus/env/zombie_territories.xml, dmin+1/dmax+2 all zones, Army +2/+3) and then every InfectedCity/InfectedVillage zone with r>=100 split into 3-5 sub-zones along the town's roads by tools/zombie-spread/zspread.ps1 (run on the server); live since 2026-12-02 ~17:10 CT
 
 ## NM_TYPES.xml
 

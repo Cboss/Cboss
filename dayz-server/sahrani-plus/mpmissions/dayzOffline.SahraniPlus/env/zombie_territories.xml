@@ -213,29 +213,73 @@
         <zone name="InfectedPoliceSouth" smin="0" smax="0" dmin="1" dmax="4" x="13340" z="7233.33" r="50"/>
     </territory>
     <territory color="2612630129">
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="7" dmax="14" x="10768" z="4972.12" r="125"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="5" x="10768" z="4972.12" r="70"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="5" x="10747.47" z="4871.46" r="70"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="5" x="10691.2" z="5040.24" r="70"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="5" x="10510.7" z="4807.67" r="65"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="9" dmax="17" x="11308.9" z="5282.42" r="150"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="9" dmax="18" x="9325.05" z="5209.09" r="150"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="15" dmax="24" x="9353.13" z="5861.62" r="140"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="4" dmax="8" x="7630" z="6433.33" r="180"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="3" dmax="7" x="11320" z="5920" r="150"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="4" dmax="7" x="11536.7" z="6180" r="150"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="4" x="11836.7" z="6290" r="150"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="7" dmax="11" x="6862.22" z="8111.11" r="150"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="5" dmax="11" x="7412.22" z="8730" r="100"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="5" dmax="11" x="8917.62" z="7804.76" r="135"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="11308.9" z="5282.42" r="75"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="11407.09" z="5371.6" r="75"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="11177.29" z="5272.88" r="75"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="11236.36" z="5180.4" r="75"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="9325.05" z="5209.09" r="75"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="9194.99" z="5238.38" r="75"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="9444.62" z="5174.05" r="75"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="9238.5" z="5121.87" r="75"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="5" dmax="8" x="9353.13" z="5861.62" r="80"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="5" dmax="8" x="9320.62" z="5983.31" r="80"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="5" dmax="8" x="9232.31" z="5880.67" r="80"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="7630" z="6433.33" r="90"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="7588.57" z="6585.31" r="90"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="7610.27" z="6280.83" r="90"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="7772.21" z="6387.68" r="90"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="11320" z="5920" r="75"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="11431.21" z="5994.5" r="75"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="11254.66" z="6034.88" r="75"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="11425.3" z="5841.17" r="75"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="11536.7" z="6180" r="75"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="11594.46" z="6301.67" r="75"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="11415" z="6127.74" r="75"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="11662.02" z="6208.7" r="75"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="11836.7" z="6290" r="75"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="11730.86" z="6211.52" r="75"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="11921.9" z="6364.5" r="75"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="11744.19" z="6328.24" r="75"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="3" x="6862.22" z="8111.11" r="75"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="3" x="6927.95" z="8228.85" r="75"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="3" x="6796.77" z="8002.68" r="75"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="3" x="6946.7" z="8039.48" r="75"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="7412.22" z="8730" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="7501.17" z="8721.61" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="7361.35" z="8671.58" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="8917.62" z="7804.76" r="80"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="9019.23" z="7812.14" r="80"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="8852.94" z="7728.62" r="80"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="5" dmax="10" x="9245.16" z="8415.71" r="50"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="3" dmax="6" x="8243.33" z="8973.34" r="150"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="9" dmax="16" x="8093.33" z="9328" r="100"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="5" x="9743.33" z="11020" r="100"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="8243.33" z="8973.34" r="75"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="8367.81" z="9012.29" r="75"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="8132.92" z="8904.54" r="75"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="8196.31" z="9089.78" r="75"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="3" dmax="5" x="8093.33" z="9328" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="3" dmax="5" x="8111.04" z="9410.68" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="3" dmax="5" x="8013.06" z="9302.22" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="9743.33" z="11020" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="9820" z="10988.77" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="9661.71" z="11022.63" r="60"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="5" dmax="6" x="10554" z="9707.03" r="80"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="5" dmax="7" x="10650.8" z="9322.36" r="80"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="5" dmax="10" x="12278.4" z="7378.33" r="70"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="3" dmax="8" x="13237.5" z="6920.64" r="120"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="3" dmax="6" x="11913.1" z="7363.64" r="100"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="4" dmax="8" x="10741.3" z="7384.68" r="100"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="6" dmax="12" x="10274.3" z="7388.57" r="100"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="3" x="13237.5" z="6920.64" r="70"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="3" x="13339" z="6885.64" r="70"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="3" x="13135.07" z="6889.79" r="70"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="11913.1" z="7363.64" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="11873.24" z="7287.82" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="11994.05" z="7338.5" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="3" x="10741.3" z="7384.68" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="3" x="10666.53" z="7337.63" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="3" x="10801.3" z="7384.68" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="10274.3" z="7388.57" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="10269.58" z="7309.38" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="10334.3" z="7388.57" r="60"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="10200" z="6404" r="60"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="10152" z="8394.67" r="60"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="5" x="9755.79" z="8724" r="50"/>
@@ -250,42 +294,92 @@
         <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="5" x="7051.11" z="8277.78" r="50"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="3" dmax="7" x="7648.89" z="9024.44" r="50"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="5" x="7468.89" z="8924.44" r="50"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="5" dmax="11" x="7811.11" z="9180" r="100"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="7811.11" z="9180" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="7879.5" z="9215.87" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="7756.95" z="9143.37" r="60"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="3" dmax="6" x="8476" z="9424" r="50"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="5" x="7882.86" z="9774.29" r="50"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="5" dmax="9" x="12726.5" z="8747.5" r="100"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="7" dmax="10" x="13489.5" z="9190.5" r="150"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="6" dmax="12" x="14453.6" z="8562.18" r="120"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="3" x="12726.5" z="8747.5" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="3" x="12667.58" z="8809.62" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="3" x="12790.02" z="8793.48" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="3" x="13489.5" z="9190.5" r="75"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="3" x="13555.6" z="9073.49" r="75"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="3" x="13587.82" z="9277.66" r="75"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="3" x="13365.82" z="9164.31" r="75"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="14453.6" z="8562.18" r="70"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="14351.22" z="8547.56" r="70"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="14524.02" z="8627.65" r="70"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="15591.5" z="8954.95" r="50"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="5" dmax="11" x="16503.3" z="9284.65" r="100"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="4" dmax="8" x="16638.2" z="9461.22" r="100"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="5" x="15337.8" z="9893.33" r="100"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="5" dmax="8" x="14377.6" z="9477.91" r="110"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="7" dmax="9" x="14418.1" z="10787.8" r="200"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="7" dmax="14" x="13215.3" z="11334.4" r="200"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="9" dmax="14" x="14230.2" z="12549.4" r="240"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="6" x="12531.4" z="13422.9" r="120"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="12270" z="13350" r="100"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="5" x="15390" z="13800" r="100"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="5" dmax="10" x="17242.8" z="13580" r="120"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="5" dmax="10" x="10876.7" z="12653.3" r="100"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="3" dmax="7" x="9803.33" z="14321.7" r="100"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="16503.3" z="9284.65" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="16474.48" z="9368.96" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="16567.54" z="9224.82" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="3" x="16638.2" z="9461.22" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="3" x="16601.36" z="9379.46" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="3" x="16710.52" z="9505.48" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="15337.8" z="9893.33" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="15416.61" z="9865.96" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="15264.82" z="9880.36" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="3" x="14377.6" z="9477.91" r="65"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="3" x="14363.9" z="9380.22" r="65"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="3" x="14286.78" z="9453.35" r="65"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="3" x="14418.1" z="10787.8" r="100"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="3" x="14324.33" z="10637.63" r="100"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="3" x="14592.82" z="10764.14" r="100"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="3" x="14309.61" z="10925.11" r="100"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="13215.3" z="11334.4" r="100"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="13382.51" z="11393.21" r="100"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="13222.19" z="11158.49" r="100"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="13051.9" z="11271.65" r="100"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="3" x="14230.2" z="12549.4" r="105"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="3" x="14283.75" z="12758.63" r="105"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="3" x="14088.06" z="12387.66" r="105"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="3" x="14043.25" z="12652.17" r="105"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="3" x="14304.97" z="12351.89" r="105"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="12531.4" z="13422.9" r="70"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="12441.23" z="13364.36" r="70"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="12451.31" z="13484.11" r="70"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="12270" z="13350" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="12352.29" z="13324.56" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="12330" z="13350" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="15390" z="13800" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="15375.52" z="13712.27" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="15471.43" z="13810.19" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="3" x="17242.8" z="13580" r="70"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="3" x="17343.39" z="13579.88" r="70"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="3" x="17191.82" z="13581.41" r="70"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="3" x="10876.7" z="12653.3" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="3" x="10847.57" z="12736.13" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="3" x="10938.08" z="12592.28" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="9803.33" z="14321.7" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="9772.32" z="14396.2" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="9845.1" z="14259.06" r="60"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="5" x="11922" z="14430" r="65"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="11725" z="14478" r="65"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="11925" z="15380" r="90"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="6" dmax="14" x="7765.13" z="15825.2" r="90"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="4" dmax="8" x="10629" z="16191.9" r="75"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="5" x="8086.2" z="15776.9" r="50"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="11" dmax="18" x="2891.67" z="2883.33" r="160"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="3" dmax="4" x="2891.67" z="2883.33" r="80"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="3" dmax="4" x="2944.16" z="3015.38" r="80"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="3" dmax="4" x="2770.37" z="2812.08" r="80"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="3" dmax="4" x="2930.64" z="2749.58" r="80"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="3374.29" z="2920.71" r="60"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="4" x="3495" z="2520" r="60"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="7" dmax="12" x="10270" z="9224.36" r="50"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="5" dmax="7" x="10899.5" z="9464.91" r="80"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="4" x="11393.9" z="9838.89" r="50"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="3" dmax="5" x="11766.7" z="10202.2" r="50"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="7" dmax="10" x="13215" z="8850.83" r="150"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="4" dmax="8" x="13547.5" z="8847.5" r="150"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="6" x="14154.5" z="9510" r="110"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="3" x="13215" z="8850.83" r="75"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="3" x="13148.47" z="8968" r="75"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="3" x="13123.47" z="8755.5" r="75"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="3" x="13285.97" z="8961.3" r="75"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="13547.5" z="8847.5" r="75"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="13571.12" z="8978.01" r="75"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="13595.12" z="8724.25" r="75"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="13670.23" z="8851.75" r="75"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="14154.5" z="9510" r="65"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="14245.88" z="9497.37" r="65"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="14067.97" z="9499.08" r="65"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="5" x="13956" z="9850" r="65"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="13594" z="9746" r="50"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="4" x="14240" z="9322" r="50"/>
@@ -303,10 +397,17 @@
         <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="5" x="17444.4" z="13551.1" r="60"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="5" x="16642.2" z="13728.9" r="60"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="5" x="16971.1" z="14115.6" r="60"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="7" dmax="12" x="17273.3" z="14217.8" r="175"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="7" dmax="12" x="18964.4" z="13880" r="145"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="3" x="17273.3" z="14217.8" r="90"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="3" x="17161.17" z="14323.39" r="90"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="3" x="17391.81" z="14120.19" r="90"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="3" x="17385.08" z="14314.89" r="90"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="18964.4" z="13880" r="85"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="18881.44" z="13980.5" r="85"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="18908.77" z="13763.06" r="85"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="5" x="13965" z="15750" r="50"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="7" dmax="14" x="12608.5" z="15065" r="120"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="5" x="12608.5" z="15065" r="70"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="5" x="12593.45" z="15170.31" r="70"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="5" x="12504.06" z="15079.92" r="70"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="4" dmax="10" x="12460" z="14900" r="80"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="12870" z="14890" r="60"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="12410" z="14778" r="50"/>
@@ -318,9 +419,15 @@
         <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="4" x="11340" z="14572" r="50"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="10510" z="16297.1" r="65"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="6" x="10802" z="14088" r="50"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="3" dmax="6" x="9746.67" z="14525" r="100"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="9746.67" z="14525" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="9681.86" z="14471.34" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="9741.08" z="14447.28" r="60"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="5" x="7590.77" z="15660" r="50"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="8" x="2966.67" z="2336.67" r="300"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="2966.67" z="2336.67" r="135"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="2731.54" z="2461.87" r="135"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="3029.99" z="2594.99" r="135"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="2927.69" z="2479.2" r="135"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="2835.15" z="2418.3" r="135"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="7" dmax="10" x="10127.3" z="9349.09" r="75"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="3" dmax="6" x="10318.2" z="9401.82" r="75"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="5" dmax="7" x="10716.4" z="9643.64" r="80"/>
@@ -345,7 +452,9 @@
         <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="7498.18" z="16569.1" r="50"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="8975" z="16912.5" r="50"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="9362.22" z="15888.9" r="50"/>
-        <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="6" x="14422" z="16154" r="100"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="14422" z="16154" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="14428.8" z="16243.42" r="60"/>
+        <zone name="InfectedVillage" smin="0" smax="0" dmin="1" dmax="2" x="14402.79" z="16067.39" r="60"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="3" dmax="7" x="13552.7" z="10454.5" r="80"/>
         <zone name="InfectedVillage" smin="0" smax="0" dmin="2" dmax="4" x="14910.9" z="13823.6" r="50"/>
     </territory>
@@ -546,26 +655,77 @@
     </territory>
     <territory color="1136576269">
         <zone name="InfectedCity" smin="0" smax="0" dmin="5" dmax="10" x="10374.7" z="9533.27" r="80"/>
-        <zone name="InfectedCity" smin="0" smax="0" dmin="5" dmax="8" x="13455" z="9005" r="220"/>
-        <zone name="InfectedCity" smin="0" smax="0" dmin="4" dmax="10" x="12932" z="8795" r="220"/>
-        <zone name="InfectedCity" smin="0" smax="0" dmin="6" dmax="14" x="12413.3" z="7170" r="270"/>
-        <zone name="InfectedCity" smin="0" smax="0" dmin="6" dmax="11" x="11456.7" z="6006.67" r="270"/>
-        <zone name="InfectedCity" smin="0" smax="0" dmin="4" dmax="9" x="9350" z="5930" r="200"/>
-        <zone name="InfectedCity" smin="0" smax="0" dmin="4" dmax="9" x="7610" z="6440" r="200"/>
-        <zone name="InfectedCity" smin="0" smax="0" dmin="4" dmax="6" x="9200" z="8286.67" r="200"/>
-        <zone name="InfectedCity" smin="0" smax="0" dmin="4" dmax="6" x="8275" z="8938.17" r="200"/>
-        <zone name="InfectedCity" smin="0" smax="0" dmin="3" dmax="10" x="8076.67" z="9320" r="120"/>
-        <zone name="InfectedCity" smin="0" smax="0" dmin="7" dmax="15" x="14244" z="12556" r="220"/>
-        <zone name="InfectedCity" smin="0" smax="0" dmin="4" dmax="8" x="14424.7" z="10786.7" r="180"/>
-        <zone name="InfectedCity" smin="0" smax="0" dmin="5" dmax="12" x="17230" z="14235" r="180"/>
-        <zone name="InfectedCity" smin="0" smax="0" dmin="4" dmax="9" x="18950" z="13920" r="100"/>
-        <zone name="InfectedCity" smin="0" smax="0" dmin="5" dmax="11" x="12566.7" z="15020" r="170"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="13455" z="9005" r="100"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="13260.69" z="9040.72" r="100"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="13621.17" z="9111.37" r="100"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="13335" z="8848.48" r="100"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="13589.04" z="8874.88" r="100"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="12932" z="8795" r="100"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="13123.47" z="8755.5" r="100"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="12737.08" z="8781.01" r="100"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="13048.47" z="8930.5" r="100"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="12966.41" z="8632.44" r="100"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="3" x="12413.3" z="7170" r="120"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="3" x="12185.03" z="7089.64" r="120"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="3" x="12371.33" z="6931.93" r="120"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="3" x="12270.58" z="7364.33" r="120"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="3" x="12572.3" z="7013.82" r="120"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="11456.7" z="6006.67" r="120"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="11607.14" z="6194.56" r="120"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="11637.96" z="5849.02" r="120"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="11250.03" z="5884.52" r="120"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="11249.78" z="6125.37" r="120"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="9350" z="5930" r="100"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="9521.57" z="5877.47" r="100"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="9288.56" z="5761.92" r="100"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="9421.3" z="6085.96" r="100"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="7610" z="6440" r="100"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="7620.79" z="6261.84" r="100"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="7772.21" z="6387.68" r="100"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="7545.55" z="6592.85" r="100"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="9200" z="8286.67" r="100"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="9358.72" z="8370.2" r="100"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="9024.7" z="8321.14" r="100"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="9250.15" z="8121.74" r="100"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="8275" z="8938.17" r="100"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="8109.04" z="8895.5" r="100"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="8196.31" z="9089.78" r="100"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="8367.81" z="9012.29" r="100"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="3" x="8076.67" z="9320" r="70"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="3" x="8122.79" z="9414.96" r="70"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="3" x="7983.19" z="9300.7" r="70"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="3" x="14244" z="12556" r="100"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="3" x="14227.88" z="12752.16" r="100"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="3" x="14110.38" z="12414.26" r="100"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="3" x="14430.03" z="12508.01" r="100"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="3" x="14311.23" z="12383.14" r="100"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="14424.7" z="10786.7" r="90"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="14319.87" z="10908.92" r="90"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="14580.19" z="10767.52" r="90"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="14332.22" z="10661.15" r="90"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="3" x="17230" z="14235" r="90"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="3" x="17373.23" z="14309.37" r="90"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="3" x="17341.41" z="14119.27" r="90"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="3" x="17095" z="14320.37" r="90"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="3" x="18950" z="13920" r="60"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="3" x="18867.79" z="13954.75" r="60"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="3" x="18894.69" z="13852.99" r="60"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="3" x="12566.7" z="15020" r="85"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="3" x="12593.45" z="15170.31" r="85"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="3" x="12709.52" z="14992.08" r="85"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="3" x="12423.84" z="15018.34" r="85"/>
         <zone name="InfectedCity" smin="0" smax="0" dmin="5" dmax="10" x="10532.7" z="9372.73" r="80"/>
         <zone name="InfectedCity" smin="0" smax="0" dmin="5" dmax="10" x="10749.1" z="9452.73" r="80"/>
         <zone name="InfectedCity" smin="0" smax="0" dmin="3" dmax="6" x="10550.9" z="9701.82" r="80"/>
         <zone name="InfectedCity" smin="0" smax="0" dmin="3" dmax="6" x="10578.2" z="9532.33" r="80"/>
-        <zone name="InfectedCity" smin="0" smax="0" dmin="5" dmax="9" x="13448" z="8868" r="150"/>
-        <zone name="InfectedCity" smin="0" smax="0" dmin="3" dmax="6" x="12758" z="8792" r="150"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="13448" z="8868" r="75"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="13429.41" z="9000.24" r="75"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="13517.22" z="8755.5" r="75"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="13576.55" z="8874.88" r="75"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="12758" z="8792" r="75"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="12638.08" z="8850.03" r="75"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="12692.42" z="8676.88" r="75"/>
+        <zone name="InfectedCity" smin="0" smax="0" dmin="1" dmax="2" x="12878.12" z="8825.36" r="75"/>
     </territory>
     <territory color="1794965508">
         <zone name="InfectedPoliceNorth" smin="0" smax="0" dmin="3" dmax="7" x="14151.4" z="12538.1" r="50"/>
