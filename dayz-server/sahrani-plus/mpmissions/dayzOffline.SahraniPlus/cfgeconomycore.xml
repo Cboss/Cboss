@@ -236,4 +236,27 @@ Do not forget to add attribute act="car", if root class represents moveable vehi
 	<ce folder="CustomTypes/PowerGrid">
 		<file name="LFPGtypes.xml" type="types" />
 	</ce>
+	<ce folder="CustomTypes/GraffitiZ">
+		<file name="types_graffiti.xml" type="types" />
+	</ce>
+	<ce folder="CustomTypes/GrenadePack">
+		<file name="types_grenade_pack.xml" type="types" />
+	</ce>
+	<ce folder="CustomTypes/Mass">
+		<file name="Mass_Bags.xml" type="types" />
+		<file name="Mass_Clothing.xml" type="types" />
+		<file name="Mass_Food.xml" type="types" />
+		<file name="Mass_Military_Items.xml" type="types" />
+		<file name="Mass_Military_Vests.xml" type="types" />
+		<file name="Mass_Misc.xml" type="types" />
+		<file name="Mass_Muzzle.xml" type="types" />
+		<file name="Mass_Short_Types.xml" type="types" />
+		<file name="Mass_Weapon_Attachments.xml" type="types" />
+		<file name="Mass_Weapons.xml" type="types" />
+	</ce>
+	<ce folder="CustomTypes/Donut">
+		<file name="types.xml" type="types" />
+		<file name="cfgspawnabletypes.xml" type="spawnabletypes" />
+		<!-- cfgRandomPresets.xml not registered: its preset names duplicate the main cfgrandompresets.xml; the Donuts_ items were merged there instead (2026-12-01) -->
+	</ce>
 </economycore>

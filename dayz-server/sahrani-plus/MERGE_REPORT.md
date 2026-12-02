@@ -1746,11 +1746,11 @@ Patched copy of `../originals/sahrani-plus/cfgeconomycore.xml` (sha256 `8b088584
 | 5 | OH mods types switched on | Boss turned the OH mods (BSG Pack 7) on, live edit 2026-11-27 15:16 |
 | 6 | registered 14 CustomTypes folders (MedPlus, CZ/Candy cars, Sibnic heli, SIB boats, Delta Force gear, DeltaGear, SetComplete, Real_Clothing, backpacks, SportRing, Tweaks, VanillaAttachments) | Boss, 2026-11-29 02:22/02:28: register all unlisted CustomTypes except Mass and YRTSK (not on yet); duplicates resolved in the folders on the server |
 | 7 | replaced `<file name="types_PatrolDrone.xml" type="types" />` |  |
-| 8 | register CustomTypes/BeetleAnimals + register CustomTypes/YRTSK_Mods (5 files) + register CustomTypes/PowerGrid (Boss 2026-11-30 23:03) | Boss 2026-11-29: adding Cheetah + Beetle animal pack (Rhino, Camel, Tiger, Panther); live 2026-11-30 (1B17DDBB); YRTSK registered per Boss 2026-11-29 22:48 (E610E9CD) |
+| 8 | register CustomTypes/BeetleAnimals + register CustomTypes/YRTSK_Mods (5 files) + register CustomTypes/PowerGrid (Boss 2026-11-30 23:03) + GraffitiZ, GrenadePack, Mass (Boss edits, live by 2026-12-01) + register CustomTypes/Donut types+spawnabletypes (Boss 2026-12-01 23:07) | Boss 2026-11-29: adding Cheetah + Beetle animal pack (Rhino, Camel, Tiger, Panther); live 2026-11-30 (1B17DDBB); YRTSK registered per Boss 2026-11-29 22:48 (E610E9CD) |
 | 9 | BRDK creature pack types off | Boss 2026-11-30: creatures 'not realistic', removed everywhere; BRDK_ZMB_type.xml is all ZMB_PACK_01 creature zombies |
 | 10 | BRDK ZMB_PACK_01 creature zombie types off | Boss 2026-11-30: creatures 'not realistic', removed everywhere; BRDK_ZMB_type.xml is all ZMB_PACK_01 creature zombies |
 
-Master sha256 `33ab920d083b`. Verification: passed.
+Master sha256 `0442429040a6`. Verification: passed.
 
 ## cfgeventspawns.xml
 
