@@ -1839,6 +1839,20 @@
           "why": "Boss 2026-11-30 20:54: add the new Pack 7 OH items; settings copied from the closest existing OH item, patches/armbands common, top armour nominal 1; admin/invisible/joke/unfinished items left out. Live 73058109; 21:03 Boss: 36 that copied nominal 0 raised to nominal 2 / min 1; 22:56 Boss: 25 author-list names not in the OH build removed"
         }
       ]
+    },
+    {
+      "type": "patch",
+      "from": "../originals/sahrani-plus/CustomTypes/Hunter_Mods/Advanced_Teleports_types.xml",
+      "output": "mpmissions/dayzOffline.SahraniPlus/CustomTypes/Hunter_Mods/Advanced_Teleports_types.xml",
+      "edits": [
+        {
+          "find": "    <type name=\"HM_Ticket\">\n        <nominal>15</nominal>\n        <lifetime>14400</lifetime>\n        <restock>0</restock>\n        <min>12</min>",
+          "replace": "    <type name=\"HM_Ticket\">\n        <nominal>0</nominal>\n        <lifetime>14400</lifetime>\n        <restock>0</restock>\n        <min>0</min>",
+          "summary": "HM_Ticket nominal 15->0, min 12->0",
+          "why": "Boss 2026-12-01 23:29: no teleport tickets as loot (still usable as teleport cost)"
+        }
+      ],
+      "why": "Hunter Advanced Teleports types; ticket loot off"
     }
   ]
 }

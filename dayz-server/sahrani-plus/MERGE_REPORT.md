@@ -1940,3 +1940,13 @@ Patched copy of `../originals/sahrani-plus/CustomTypes/OH_Mods/OH_Clothing_types
 | 2 | add 173 new OH classes from the author's list | Boss 2026-11-30 20:54: add the new Pack 7 OH items; settings copied from the closest existing OH item, patches/armbands common, top armour nominal 1; admin/invisible/joke/unfinished items left out. Live 73058109; 21:03 Boss: 36 that copied nominal 0 raised to nominal 2 / min 1; 22:56 Boss: 25 author-list names not in the OH build removed |
 
 Master sha256 `26818faa1739`. Verification: passed.
+
+## Advanced_Teleports_types.xml
+
+Patched copy of `../originals/sahrani-plus/CustomTypes/Hunter_Mods/Advanced_Teleports_types.xml` (sha256 `62173ec6f499`) → `mpmissions/dayzOffline.SahraniPlus/CustomTypes/Hunter_Mods/Advanced_Teleports_types.xml`.
+
+| # | Change | Why |
+|---|---|---|
+| 1 | HM_Ticket nominal 15->0, min 12->0 | Boss 2026-12-01 23:29: no teleport tickets as loot (still usable as teleport cost) |
+
+Master sha256 `32c22a666245`. Verification: passed.
