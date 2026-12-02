@@ -67,3 +67,6 @@ Food.json 181->112 (69 CookZ_* removed) EF354CD1->1051437BD8AC1ED6667B7E85EF233F
 
 ## 2026-11-30 creatures removed (Boss: not realistic)
 Survival.json 116->90 (26 BRDK creature-pack parts removed) E0A3E932->136B16D251FC30E323A944A2EB1CA8A6B146F3E33D7DC5F67B15C6AF8A96738D.
+
+## 2026-12-02 Ambulance spot moved (Boss; backup .bak-20261202-amb; file holds webhook, not stored in repo)
+HM_Settings_Ambulance.json 423E5413F9C2358C -> A518A03C7DDA3C75091F2C11AA9F47FBE686789D93479843F2F8A52ADA7AA9D7: one spot moved 6222/51.41/17336 -> 5941.4/26.31/16725.0 (on asphalt), ori -> 174.5 0 0; chance 0.33 and 20 zones unchanged.
