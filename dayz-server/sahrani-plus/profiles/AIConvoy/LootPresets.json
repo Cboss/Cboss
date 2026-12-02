@@ -234,6 +234,51 @@
       "spawnIn": "cargo"
     },
     {
+      "presetName": "AIConvoy_W_RugerPrecision",
+      "itemname": "Mass_RugerPrecision",
+      "items": [],
+      "chance": 0.02,
+      "individualChance": 0,
+      "minSpawnTries": 1,
+      "maxSpawnTries": 1,
+      "allowDuplicates": 0,
+      "quantmin": -1,
+      "quantmax": -1,
+      "lootHealthMin": -1,
+      "lootHealthMax": -1,
+      "spawnIn": "cargo"
+    },
+    {
+      "presetName": "AIConvoy_M_RugerPrecisionMag",
+      "itemname": "Mass_Mag_RugerPrecision_10Rnd",
+      "items": [],
+      "chance": 0.02,
+      "individualChance": 0,
+      "minSpawnTries": 1,
+      "maxSpawnTries": 1,
+      "allowDuplicates": 0,
+      "quantmin": -1,
+      "quantmax": -1,
+      "lootHealthMin": -1,
+      "lootHealthMax": -1,
+      "spawnIn": "cargo"
+    },
+    {
+      "presetName": "AIConvoy_M_338Box",
+      "itemname": "AmmoBox_338Mass",
+      "items": [],
+      "chance": 0.02,
+      "individualChance": 0,
+      "minSpawnTries": 1,
+      "maxSpawnTries": 1,
+      "allowDuplicates": 0,
+      "quantmin": -1,
+      "quantmax": -1,
+      "lootHealthMin": -1,
+      "lootHealthMax": -1,
+      "spawnIn": "cargo"
+    },
+    {
       "presetName": "AIConvoy_Weapon",
       "itemname": "",
       "items": [
@@ -242,7 +287,8 @@
         "AIConvoy_W_FAL",
         "AIConvoy_W_ASVAL",
         "AIConvoy_W_SVD",
-        "AIConvoy_W_Mosin"
+        "AIConvoy_W_Mosin",
+        "AIConvoy_W_RugerPrecision"
       ],
       "chance": 0.5,
       "individualChance": 0,
@@ -1266,7 +1312,9 @@
         "AIConvoy_C_Cart_792x57",
         "AIConvoy_C_Proj_792x57",
         "AIConvoy_C_Cart_338",
-        "AIConvoy_C_Proj_338"
+        "AIConvoy_C_Proj_338",
+        "AIConvoy_M_RugerPrecisionMag",
+        "AIConvoy_M_338Box"
       ],
       "chance": 0.75,
       "individualChance": 0,
