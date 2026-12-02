@@ -1522,6 +1522,25 @@ Verification: passed. Line endings: LF, as in the map file.
 | 33 | AnimalRoeDeer nominal 10 -> 8 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
 | 34 | AnimalSheep nominal 4 -> 3 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
 | 35 | AnimalWolf nominal 14 -> 7 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
+| 36 | InfectedArmyNorth: +3 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
+| 37 | InfectedArmySouth: +3 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
+| 38 | InfectedArmyHardNorth: +4 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
+| 39 | InfectedArmyHardSouth: +4 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
+| 40 | InfectedCity: +35 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
+| 41 | InfectedCityTier1: +19 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
+| 42 | InfectedFirefighterNorth: +3 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
+| 43 | InfectedFirefighterSouth: +3 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
+| 44 | InfectedIndustrial: +7 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
+| 45 | InfectedMedic: +11 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
+| 46 | InfectedNBC: +2 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
+| 47 | InfectedNBCYellow: +2 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
+| 48 | InfectedPoliceNorth: +17 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
+| 49 | InfectedPoliceSouth: +17 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
+| 50 | InfectedReligious: +4 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
+| 51 | InfectedSolitude: +12 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
+| 52 | InfectedVillage: +19 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
+| 53 | InfectedVillageTier1: +19 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
+| 54 | StaticHeliCrash: Mi8/UH1Y wreck lootmax/lootmin 15/10 -> 8/4 | live change found 2026-12-01 (mirrored so repo = live) |
 
 ## globals.xml
 
