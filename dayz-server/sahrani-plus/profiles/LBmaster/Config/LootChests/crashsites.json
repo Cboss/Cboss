@@ -1,0 +1,285 @@
+{
+    "version": 0,
+    "crashsiteConfigs": [
+        {
+            "enabled": 1,
+            "classname": "Wreck_Mi8_Crashed",
+            "minChests": 2,
+            "maxChests": 4,
+            "chestSpawns": [
+                {
+                    "spawnChance": 1.0,
+                    "maxChests": 5,
+                    "name": "NEW",
+                    "chestDisplayName": "",
+                    "chestDescription": "",
+                    "comment": "",
+                    "chests": [
+                        "LB_LC_Military1_Green",
+                        "LB_LC_Military2_Green",
+                        "LB_LC_Military3_Green",
+                        "LB_LC_Military4_Green",
+                        "LB_LC_Military5_Green"
+                    ],
+                    "displayRequiredKeys": 1,
+                    "keys": [],
+                    "openable": 1,
+                    "openTimeDelay": 0,
+                    "lootHealthMin": 0.6000000238418579,
+                    "lootHealthMax": 1.0,
+                    "placeOnGround": 1,
+                    "lootPool": "Helicrash_Normal"
+                },
+                {
+                    "spawnChance": 0.10000000149011612,
+                    "maxChests": 1,
+                    "name": "NEW",
+                    "chestDisplayName": "",
+                    "chestDescription": "",
+                    "comment": "",
+                    "chests": [
+                        "LB_LC_Military1_Green",
+                        "LB_LC_Military2_Green",
+                        "LB_LC_Military3_Green",
+                        "LB_LC_Military4_Green",
+                        "LB_LC_Military5_Green"
+                    ],
+                    "displayRequiredKeys": 1,
+                    "keys": [],
+                    "openable": 1,
+                    "openTimeDelay": 0,
+                    "lootHealthMin": 0.800000011920929,
+                    "lootHealthMax": 1.0,
+                    "placeOnGround": 1,
+                    "lootPool": "Helicrash_Rare"
+                }
+            ],
+            "positions": [
+                {
+                    "pos": [
+                        2.69873046875,
+                        -1.890625,
+                        -3.6806640625
+                    ],
+                    "dir": [
+                        -84.93512725830078,
+                        0.42957475781440737,
+                        0.3449075520038605
+                    ]
+                },
+                {
+                    "pos": [
+                        1.275390625,
+                        -1.839324951171875,
+                        -8.6064453125
+                    ],
+                    "dir": [
+                        -49.89942932128906,
+                        0.05538870021700859,
+                        0.6461288928985596
+                    ]
+                },
+                {
+                    "pos": [
+                        -2.1748046875,
+                        -1.810943603515625,
+                        -9.181640625
+                    ],
+                    "dir": [
+                        59.762821197509769,
+                        -0.5222124457359314,
+                        -0.1376100480556488
+                    ]
+                },
+                {
+                    "pos": [
+                        -3.18359375,
+                        -1.837615966796875,
+                        -4.36328125
+                    ],
+                    "dir": [
+                        94.01624298095703,
+                        -0.4253247380256653,
+                        -0.4895442724227905
+                    ]
+                },
+                {
+                    "pos": [
+                        -2.462890625,
+                        -1.9091796875,
+                        4.3359375
+                    ],
+                    "dir": [
+                        103.18604278564453,
+                        -0.2846938967704773,
+                        -0.4589039981365204
+                    ]
+                },
+                {
+                    "pos": [
+                        0.59716796875,
+                        -1.69793701171875,
+                        0.6025390625
+                    ],
+                    "dir": [
+                        -126.05366516113281,
+                        0.0,
+                        -0.0
+                    ]
+                },
+                {
+                    "pos": [
+                        -0.0400390625,
+                        -1.697998046875,
+                        -3.7998046875
+                    ],
+                    "dir": [
+                        -85.14239501953125,
+                        -10.999977111816407,
+                        -0.0
+                    ]
+                }
+            ]
+        },
+        {
+            "enabled": 1,
+            "classname": "Wreck_UH1Y",
+            "minChests": 2,
+            "maxChests": 4,
+            "chestSpawns": [
+                {
+                    "spawnChance": 1.0,
+                    "maxChests": 5,
+                    "name": "NEW",
+                    "chestDisplayName": "",
+                    "chestDescription": "",
+                    "comment": "",
+                    "chests": [
+                        "LB_LC_Military1_Green",
+                        "LB_LC_Military2_Green",
+                        "LB_LC_Military3_Green",
+                        "LB_LC_Military4_Green",
+                        "LB_LC_Military5_Green"
+                    ],
+                    "displayRequiredKeys": 1,
+                    "keys": [],
+                    "openable": 1,
+                    "openTimeDelay": 0,
+                    "lootHealthMin": 0.6000000238418579,
+                    "lootHealthMax": 1.0,
+                    "placeOnGround": 1,
+                    "lootPool": "Helicrash_Normal"
+                },
+                {
+                    "spawnChance": 0.10000000149011612,
+                    "maxChests": 1,
+                    "name": "NEW",
+                    "chestDisplayName": "",
+                    "chestDescription": "",
+                    "comment": "",
+                    "chests": [
+                        "LB_LC_Military1_Green",
+                        "LB_LC_Military2_Green",
+                        "LB_LC_Military3_Green",
+                        "LB_LC_Military4_Green",
+                        "LB_LC_Military5_Green"
+                    ],
+                    "displayRequiredKeys": 1,
+                    "keys": [],
+                    "openable": 1,
+                    "openTimeDelay": 0,
+                    "lootHealthMin": 0.800000011920929,
+                    "lootHealthMax": 1.0,
+                    "placeOnGround": 1,
+                    "lootPool": "Helicrash_Rare"
+                }
+            ],
+            "positions": [
+                {
+                    "pos": [
+                        -4.12939453125,
+                        -1.8892822265625,
+                        -2.900390625
+                    ],
+                    "dir": [
+                        92.0909194946289,
+                        -0.5969197154045105,
+                        -0.4041350781917572
+                    ]
+                },
+                {
+                    "pos": [
+                        -3.24462890625,
+                        -1.920166015625,
+                        0.7724609375
+                    ],
+                    "dir": [
+                        138.6728973388672,
+                        -0.07315129041671753,
+                        -0.5460251569747925
+                    ]
+                },
+                {
+                    "pos": [
+                        0.7255859375,
+                        -1.968658447265625,
+                        4.2900390625
+                    ],
+                    "dir": [
+                        -110.89521026611328,
+                        0.43850773572921755,
+                        0.07790151983499527
+                    ]
+                },
+                {
+                    "pos": [
+                        -3.099609375,
+                        -1.943206787109375,
+                        4.876953125
+                    ],
+                    "dir": [
+                        52.05879211425781,
+                        -0.5493924021720886,
+                        0.040772393345832828
+                    ]
+                },
+                {
+                    "pos": [
+                        -0.1494140625,
+                        -1.894378662109375,
+                        -7.7880859375
+                    ],
+                    "dir": [
+                        -7.1580634117126469,
+                        -0.23638290166854859,
+                        0.5686735510826111
+                    ]
+                },
+                {
+                    "pos": [
+                        2.24755859375,
+                        -1.9395751953125,
+                        -3.826171875
+                    ],
+                    "dir": [
+                        -94.22285461425781,
+                        0.47960877418518069,
+                        0.27105632424354555
+                    ]
+                },
+                {
+                    "pos": [
+                        1.9736328125,
+                        -1.9593505859375,
+                        0.29296875
+                    ],
+                    "dir": [
+                        -98.44810485839844,
+                        0.49827533960342409,
+                        0.2349836826324463
+                    ]
+                }
+            ]
+        }
+    ]
+}

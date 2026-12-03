@@ -25,3 +25,5 @@ Every version received, newest last. Files are stored exactly as received; git h
 | 2026-11-27 | `Safe_Zone_types.xml` | `a25b55d5ea39` | 465 | LF | Hunter_Mods types from Boss, 2026-11-27 (first upload) |
 | 2026-11-27 | `Secure_Zone_types.xml` | `89384780db8b` | 14 | LF | Hunter_Mods types from Boss, 2026-11-27 (first upload) |
 | 2026-11-27 | `Speed_Loaders_types.xml` | `c6676d73c25f` | 93 | LF | Hunter_Mods types from Boss, 2026-11-27 (first upload) |
+| 2026-12-03 | `Mystery_Box_types.xml` | `d29af1116988` | 13 | LF | live fix 2026-12-03 (Boss: do all): real HM classes (HM_Mystery_Box; HM_LC_Crate_Cube/Long/High/Small/Wooden + _Locked) replace non-existent names |
+| 2026-12-03 | `Loot_Containers_types.xml` | `8f77b1a517a8` | 156 | LF | live fix 2026-12-03 (Boss: do all): real HM classes (HM_Mystery_Box; HM_LC_Crate_Cube/Long/High/Small/Wooden + _Locked) replace non-existent names |
