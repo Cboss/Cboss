@@ -14,4 +14,9 @@ houses.json is the stock Chernarus file (171/486 building types exist on Sahrani
 
 ## 2026-12-03 keys (Boss: "go with that"; backups .bak-20261203-lbkeys)
 keynames.json 36DBE760… (Key1_Red "Military Armory Key", Key1_Blue "Police Evidence Key", Key1_White "Medical Supply Key", Key2_Yellow "Heli Crash Key", Key2_White "Rare Heli Crash Key"; single use, deleteOnRuined 1), config.json 4B389B79… (keys on Military Rare/Police/Medical), crashsites.json 7E84AD4B… (heli normal Key2_Yellow, rare Key2_White). Key types: mpmissions CustomTypes/LBmaster/LB_LC_Keys_types.xml C88E6310… (Red 3/1, Blue 4/2, White 4/2, Key2_Yellow 4/2, Key2_White 2/1).
-Also live, not yet mirrored here: profiles/AIConvoy/LootPresets.json 72F5EE12 (+4 key presets), AirdropSettings.json F4938D0E (keys 0.02 in Military containers), Donut cfgRandomPresets.xml 37BD21EA (keys in donutValuables).
+Mirrored 2026-12-03: profiles/AIConvoy/LootPresets.json 72F5EE12… (+4 key presets) and mpmissions CustomTypes/Donut/cfgRandomPresets.xml 37BD21EA… (keys in donutValuables; registered type=randompresets in cfgeconomycore). AirdropSettings.json F4938D0E (keys 0.02 in Military containers) stays live-only.
+
+## 2026-12-03 locked-chest split + raid explosives (Boss: "Go, and do the keys also", "explosive stuff in high tier")
+config.json 177899164BC02A2C… : Police open (max 10) + locked Police Evidence Locker (max 5, Key1_Blue); Medical open (max 12) + locked Medical Supply Cabinet (max 5, Key1_White). All locked chests 4-7 items, lootHealthMin 0.85, better presets.
+ItemPresets.json 5ABAE8944E985DFA… : new locked presets; LC_Military_Rare + Helicrash_Rare get raid explosives (BSBB_C4Stick 20%, C4Homemade 20%, C4Heavy 10%, Plastic_Explosive 20%, ImprovisedExplosive 20%, RemoteDetonatorTrigger 30%, ExpansionSatchel 10%, ClaymoreMine 20%, LandMineTrap 20%; ~1 explosive per 4-5 chests).
+keynames.json 866E1085CDA872D5…, crashsites.json B76F1667E4D0743D….

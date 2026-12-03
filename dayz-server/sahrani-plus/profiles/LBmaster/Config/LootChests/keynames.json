@@ -10,7 +10,7 @@
         {
             "classname": "LB_LC_Key1_Blue",
             "displayname": "Police Evidence Key",
-            "description": "Opens police evidence boxes and lockers. Single use.",
+            "description": "Opens the locked police evidence lockers (better loot). Single use.",
             "deleteOnRuined": 1
         },
         {
@@ -46,7 +46,7 @@
         {
             "classname": "LB_LC_Key1_White",
             "displayname": "Medical Supply Key",
-            "description": "Opens locked medical cabinets. Single use.",
+            "description": "Opens the locked medical supply cabinets (better loot). Single use.",
             "deleteOnRuined": 1
         },
         {

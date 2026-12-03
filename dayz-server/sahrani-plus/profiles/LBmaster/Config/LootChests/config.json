@@ -114,7 +114,7 @@
             "chestDescription": "",
             "comment": "Starter config 2026-12-03",
             "enabled": 1,
-            "maxSpawns": 15,
+            "maxSpawns": 12,
             "maxSpawnsPercent": 1.0,
             "spawnsPercentRoundUp": 1,
             "positionPool": "Medical",
@@ -125,14 +125,7 @@
                 "LB_LC_Medic_Metal_Small"
             ],
             "displayRequiredKeys": 1,
-            "keys": [
-                {
-                    "itemname": "LB_LC_Key1_White",
-                    "time": 5.0,
-                    "damage": 100.0,
-                    "successRate": 1.0
-                }
-            ],
+            "keys": [],
             "openable": 1,
             "openTimeDelay": 0,
             "playedSoundSets": [],
@@ -151,12 +144,52 @@
             "sendIngameOpenedNotification": 0
         },
         {
+            "name": "Medical Supply Cabinet",
+            "chestDisplayName": "",
+            "chestDescription": "",
+            "comment": "Starter config 2026-12-03",
+            "enabled": 1,
+            "maxSpawns": 5,
+            "maxSpawnsPercent": 1.0,
+            "spawnsPercentRoundUp": 1,
+            "positionPool": "Medical",
+            "chests": [
+                "LB_LC_Medic_MetalCabinet",
+                "LB_LC_Medic_MetalKit_Red"
+            ],
+            "displayRequiredKeys": 1,
+            "keys": [
+                {
+                    "itemname": "LB_LC_Key1_White",
+                    "time": 5.0,
+                    "damage": 100.0,
+                    "successRate": 1.0
+                }
+            ],
+            "openable": 1,
+            "openTimeDelay": 0,
+            "playedSoundSets": [],
+            "playedSoundSetsTimer": [],
+            "lootPreset": "LC_Medical_Locked",
+            "lootHealthMin": 0.85,
+            "lootHealthMax": 1.0,
+            "lootRespawnTimeMin": 3200,
+            "lootRespawnTimeMax": 4000,
+            "saveOpenedChestsOverRestart": 1,
+            "saveClosedChestsOverRestart": 0,
+            "sendOpenWebhook": 0,
+            "spawnTimerLaptop": 0,
+            "sendIngameSpawnNotification": 0,
+            "sendIngameOpeningNotification": 0,
+            "sendIngameOpenedNotification": 0
+        },
+        {
             "name": "Police",
             "chestDisplayName": "",
             "chestDescription": "",
             "comment": "Starter config 2026-12-03",
             "enabled": 1,
-            "maxSpawns": 12,
+            "maxSpawns": 10,
             "maxSpawnsPercent": 1.0,
             "spawnsPercentRoundUp": 1,
             "positionPool": "Police",
@@ -164,6 +197,39 @@
                 "LB_LC_Civ_WeaponBox",
                 "LB_LC_FileCabinet_Grey",
                 "LB_LC_Civ_IronBox"
+            ],
+            "displayRequiredKeys": 1,
+            "keys": [],
+            "openable": 1,
+            "openTimeDelay": 0,
+            "playedSoundSets": [],
+            "playedSoundSetsTimer": [],
+            "lootPreset": "LC_Police",
+            "lootHealthMin": 0.6,
+            "lootHealthMax": 1.0,
+            "lootRespawnTimeMin": 3200,
+            "lootRespawnTimeMax": 4000,
+            "saveOpenedChestsOverRestart": 1,
+            "saveClosedChestsOverRestart": 0,
+            "sendOpenWebhook": 0,
+            "spawnTimerLaptop": 0,
+            "sendIngameSpawnNotification": 0,
+            "sendIngameOpeningNotification": 0,
+            "sendIngameOpenedNotification": 0
+        },
+        {
+            "name": "Police Evidence Locker",
+            "chestDisplayName": "",
+            "chestDescription": "",
+            "comment": "Starter config 2026-12-03",
+            "enabled": 1,
+            "maxSpawns": 5,
+            "maxSpawnsPercent": 1.0,
+            "spawnsPercentRoundUp": 1,
+            "positionPool": "Police",
+            "chests": [
+                "LB_LC_Civ_WeaponBox",
+                "LB_LC_FileCabinet_Black"
             ],
             "displayRequiredKeys": 1,
             "keys": [
@@ -178,8 +244,8 @@
             "openTimeDelay": 0,
             "playedSoundSets": [],
             "playedSoundSetsTimer": [],
-            "lootPreset": "LC_Police",
-            "lootHealthMin": 0.6,
+            "lootPreset": "LC_Police_Locked",
+            "lootHealthMin": 0.85,
             "lootHealthMax": 1.0,
             "lootRespawnTimeMin": 3200,
             "lootRespawnTimeMax": 4000,
@@ -254,7 +320,7 @@
             "playedSoundSets": [],
             "playedSoundSetsTimer": [],
             "lootPreset": "LC_Military_Rare",
-            "lootHealthMin": 0.6,
+            "lootHealthMin": 0.85,
             "lootHealthMax": 1.0,
             "lootRespawnTimeMin": 3200,
             "lootRespawnTimeMax": 4000,
