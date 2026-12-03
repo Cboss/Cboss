@@ -20,3 +20,7 @@ Mirrored 2026-12-03: profiles/AIConvoy/LootPresets.json 72F5EE12… (+4 key pres
 config.json 177899164BC02A2C… : Police open (max 10) + locked Police Evidence Locker (max 5, Key1_Blue); Medical open (max 12) + locked Medical Supply Cabinet (max 5, Key1_White). All locked chests 4-7 items, lootHealthMin 0.85, better presets.
 ItemPresets.json 5ABAE8944E985DFA… : new locked presets; LC_Military_Rare + Helicrash_Rare get raid explosives (BSBB_C4Stick 20%, C4Homemade 20%, C4Heavy 10%, Plastic_Explosive 20%, ImprovisedExplosive 20%, RemoteDetonatorTrigger 30%, ExpansionSatchel 10%, ClaymoreMine 20%, LandMineTrap 20%; ~1 explosive per 4-5 chests).
 keynames.json 866E1085CDA872D5…, crashsites.json B76F1667E4D0743D….
+
+## 2026-12-03 Sahrani house spots (Boss: "Okay, you can do it"; backup .bak-20261203-sahranihouses 4A168C42…)
+houses.json live 41C25D9E19CA4A12… (1.63 MB; the stock file isn't kept in the repo). 486 -> 626 house types: +140 Sahrani buildings, 383 spots built from mapgroupproto.xml container points (floor level, up to 3 per building, at least 2 m apart, orientation 0,0,0). By pool: Civilian 68/194, Military 27/76, Industrial 15/34, Farm 13/30, Hunting 6/16, Church/Medical/Police/Store 2/6 each, Firefighter/Office/School 1/3 each. 39 groups skipped (ruins, walls, wrecks…).
+`houses.sahrani-insert.txt` (C729A8ED…) is the exact text inserted into the stock file at character offset 1,471,690, right after the last house's closing `}`. Stock file + insert = live.
