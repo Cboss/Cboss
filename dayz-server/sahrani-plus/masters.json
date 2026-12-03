@@ -1343,6 +1343,12 @@
           "replace": "<!-- <file name=\"BRDK_ZMB_type.xml\" type=\"types\" /> PACK_01 creature zombies removed (Boss, 2026-11-30) -->",
           "summary": "BRDK ZMB_PACK_01 creature zombie types off",
           "why": "Boss 2026-11-30: creatures 'not realistic', removed everywhere; BRDK_ZMB_type.xml is all ZMB_PACK_01 creature zombies"
+        },
+        {
+          "find": "</economycore>",
+          "replace": "\t<ce folder=\"CustomTypes/New folder\">\n\t\t<file name=\"types (1-12-24).xml\" type=\"types\" />\n\t</ce>\n\t<ce folder=\"CustomTypes/MuchFoodPack\">\n\t\t<file name=\"types (1-12-24).xml\" type=\"types\" />\n\t</ce>\n\t<ce folder=\"CustomTypes/LBmaster\">\n\t\t<file name=\"LB_LC_Keys_types.xml\" type=\"types\" />\n\t</ce>\n</economycore>",
+          "summary": "mirror Boss's New folder + MuchFoodPack blocks; register LB_LC_Keys_types.xml",
+          "why": "live 2026-12-03 (LB chest keys, Boss: go with that); New folder/MuchFoodPack added by Boss on the server"
         }
       ]
     },

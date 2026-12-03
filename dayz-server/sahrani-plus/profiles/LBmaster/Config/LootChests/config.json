@@ -125,7 +125,14 @@
                 "LB_LC_Medic_Metal_Small"
             ],
             "displayRequiredKeys": 1,
-            "keys": [],
+            "keys": [
+                {
+                    "itemname": "LB_LC_Key1_White",
+                    "time": 5.0,
+                    "damage": 100.0,
+                    "successRate": 1.0
+                }
+            ],
             "openable": 1,
             "openTimeDelay": 0,
             "playedSoundSets": [],
@@ -159,7 +166,14 @@
                 "LB_LC_Civ_IronBox"
             ],
             "displayRequiredKeys": 1,
-            "keys": [],
+            "keys": [
+                {
+                    "itemname": "LB_LC_Key1_Blue",
+                    "time": 5.0,
+                    "damage": 100.0,
+                    "successRate": 1.0
+                }
+            ],
             "openable": 1,
             "openTimeDelay": 0,
             "playedSoundSets": [],
@@ -227,7 +241,14 @@
                 "LB_LC_Military5_Black"
             ],
             "displayRequiredKeys": 1,
-            "keys": [],
+            "keys": [
+                {
+                    "itemname": "LB_LC_Key1_Red",
+                    "time": 5.0,
+                    "damage": 100.0,
+                    "successRate": 1.0
+                }
+            ],
             "openable": 1,
             "openTimeDelay": 0,
             "playedSoundSets": [],

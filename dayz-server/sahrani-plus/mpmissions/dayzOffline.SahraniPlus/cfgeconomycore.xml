@@ -259,4 +259,13 @@ Do not forget to add attribute act="car", if root class represents moveable vehi
 		<file name="cfgspawnabletypes.xml" type="spawnabletypes" />
 		<file name="cfgRandomPresets.xml" type="randompresets" />
 	</ce>
+	<ce folder="CustomTypes/New folder">
+		<file name="types (1-12-24).xml" type="types" />
+	</ce>
+	<ce folder="CustomTypes/MuchFoodPack">
+		<file name="types (1-12-24).xml" type="types" />
+	</ce>
+	<ce folder="CustomTypes/LBmaster">
+		<file name="LB_LC_Keys_types.xml" type="types" />
+	</ce>
 </economycore>

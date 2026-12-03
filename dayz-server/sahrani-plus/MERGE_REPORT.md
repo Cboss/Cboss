@@ -1768,8 +1768,9 @@ Patched copy of `../originals/sahrani-plus/cfgeconomycore.xml` (sha256 `8b088584
 | 8 | register CustomTypes/BeetleAnimals + register CustomTypes/YRTSK_Mods (5 files) + register CustomTypes/PowerGrid (Boss 2026-11-30 23:03) + GraffitiZ, GrenadePack, Mass (Boss edits, live by 2026-12-01) + register CustomTypes/Donut types+spawnabletypes+randompresets (Boss 2026-12-01 23:07) | Boss 2026-11-29: adding Cheetah + Beetle animal pack (Rhino, Camel, Tiger, Panther); live 2026-11-30 (1B17DDBB); YRTSK registered per Boss 2026-11-29 22:48 (E610E9CD) |
 | 9 | BRDK creature pack types off | Boss 2026-11-30: creatures 'not realistic', removed everywhere; BRDK_ZMB_type.xml is all ZMB_PACK_01 creature zombies |
 | 10 | BRDK ZMB_PACK_01 creature zombie types off | Boss 2026-11-30: creatures 'not realistic', removed everywhere; BRDK_ZMB_type.xml is all ZMB_PACK_01 creature zombies |
+| 11 | mirror Boss's New folder + MuchFoodPack blocks; register LB_LC_Keys_types.xml | live 2026-12-03 (LB chest keys, Boss: go with that); New folder/MuchFoodPack added by Boss on the server |
 
-Master sha256 `36a798b0a1ba`. Verification: passed.
+Master sha256 `2b7b40793aab`. Verification: passed.
 
 ## cfgeventspawns.xml
 

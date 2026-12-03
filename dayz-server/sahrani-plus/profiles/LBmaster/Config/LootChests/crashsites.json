@@ -22,7 +22,14 @@
                         "LB_LC_Military5_Green"
                     ],
                     "displayRequiredKeys": 1,
-                    "keys": [],
+                    "keys": [
+                        {
+                            "itemname": "LB_LC_Key2_Yellow",
+                            "time": 5.0,
+                            "damage": 100.0,
+                            "successRate": 1.0
+                        }
+                    ],
                     "openable": 1,
                     "openTimeDelay": 0,
                     "lootHealthMin": 0.6000000238418579,
@@ -45,7 +52,14 @@
                         "LB_LC_Military5_Green"
                     ],
                     "displayRequiredKeys": 1,
-                    "keys": [],
+                    "keys": [
+                        {
+                            "itemname": "LB_LC_Key2_White",
+                            "time": 5.0,
+                            "damage": 100.0,
+                            "successRate": 1.0
+                        }
+                    ],
                     "openable": 1,
                     "openTimeDelay": 0,
                     "lootHealthMin": 0.800000011920929,
@@ -162,7 +176,14 @@
                         "LB_LC_Military5_Green"
                     ],
                     "displayRequiredKeys": 1,
-                    "keys": [],
+                    "keys": [
+                        {
+                            "itemname": "LB_LC_Key2_Yellow",
+                            "time": 5.0,
+                            "damage": 100.0,
+                            "successRate": 1.0
+                        }
+                    ],
                     "openable": 1,
                     "openTimeDelay": 0,
                     "lootHealthMin": 0.6000000238418579,
@@ -185,7 +206,14 @@
                         "LB_LC_Military5_Green"
                     ],
                     "displayRequiredKeys": 1,
-                    "keys": [],
+                    "keys": [
+                        {
+                            "itemname": "LB_LC_Key2_White",
+                            "time": 5.0,
+                            "damage": 100.0,
+                            "successRate": 1.0
+                        }
+                    ],
                     "openable": 1,
                     "openTimeDelay": 0,
                     "lootHealthMin": 0.800000011920929,
