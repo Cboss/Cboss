@@ -1797,7 +1797,7 @@ Master sha256 `fa74724971c7`. Verification: passed.
 
 ## zombie_territories.xml
 
-Unchanged copy of `../originals/generated-town-zombie-zones/zombie_territories.xml` (sha256 `59a8390589e0`). Town zombie spread (Boss, 2026-12-02): built from the earlier patch (originals/sahrani-plus/env/zombie_territories.xml, dmin+1/dmax+2 all zones, Army +2/+3) and then every InfectedCity/InfectedVillage zone with r>=100 split into 3-5 sub-zones along the town's roads by tools/zombie-spread/zspread.ps1 (run on the server); live since 2026-12-02 ~17:10 CT
+Unchanged copy of `../originals/generated-town-zombie-zones/zombie_territories.xml` (sha256 `8aa4d768f61b`). Town zombie spread (Boss, 2026-12-02): built from the earlier patch (originals/sahrani-plus/env/zombie_territories.xml, dmin+1/dmax+2 all zones, Army +2/+3) and then every InfectedCity/InfectedVillage zone with r>=100 split into 3-5 sub-zones along the town roads by tools/zombie-spread/zspread.ps1 (run on the server, 2026-12-02); redo 2026-12-03 with tools/zombie-spread/zspread2.ps1: each sub-zone keeps the full original dmin/dmax (Boss: more locations, same count per spot)
 
 ## NM_TYPES.xml
 
