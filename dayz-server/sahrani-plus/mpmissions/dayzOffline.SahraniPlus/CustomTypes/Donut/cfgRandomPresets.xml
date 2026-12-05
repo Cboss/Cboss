@@ -1,0 +1,349 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<randompresets>
+
+<!-- 	             VERSION DONUTS                    -->
+
+/* 
+		
+		This is a version for you to adapt to your server. 
+		I only tried to help by showing you where you can add the items 
+		and spawn them along with the zombies, but you can configure 
+		the percentage chance to your liking and place or remove the item 
+		wherever you want.
+
+*/
+
+<!--                        FARM ATTACHMENTS                         -->
+
+
+
+<!--                             HUNTER ATTACHMENTS                 -->
+
+<!--                              VILLAGE ATTACHMENTS                    -->
+ 
+<!--                          INDUSTRIAL ATTACHMENTS                    -->
+
+ 
+<!--                          VEST ARMY ATTACHMENTS                          -->
+
+<!--                            POLICE ATTACHMENTS                   -->
+
+
+<!--                       UNIVERSAL ATTACHMENTS                      -->
+
+<!--                                T1 ATTACHMENTS                              -->
+
+
+
+        <!-- FOR Waldo -->
+
+		/* 
+		
+		This is a version for you to adapt to your server. 
+		I only tried to help by showing you where you can add the items 
+		and spawn them along with the zombies, but you can configure 
+		the percentage chance to your liking and place or remove the item 
+		wherever you want.
+
+		*/
+
+
+		<!-- 2026-12-01: the stock Donut presets hatsFarm, bagsHunter, vestsHunter, bagsVillage, hatsIndustrial, vestsArmy, hatsPolice, vestsPolice, hatsMotorbike, helmetsCommon_T1, hatsCommon_T1 and backpacks_T1 were removed here because those names already exist in the main cfgrandompresets.xml; their Donuts_ items are merged into those main presets. Original file: @3697360752\EXTRAS\cfgRandomPresets.xml -->
+		<!-- ================= DONUTS ZOMBIES (2026-12-01): Waldo hat + extra loot carried by Donuts_ zombies (expanded 2026-12-01 late) ================= -->
+		<attachments chance="1.0" name="hatsWaldo">
+				<item name="Donuts_BoonieHat_Waldo" chance="0.80" />
+		</attachments>
+		<cargo chance="0.85" name="donutFood">
+				<item name="SardinesCan" chance="0.08" />
+				<item name="TunaCan" chance="0.08" />
+				<item name="TacticalBaconCan" chance="0.06" />
+				<item name="PorkCan" chance="0.06" />
+				<item name="Lunchmeat" chance="0.06" />
+				<item name="Pajka" chance="0.05" />
+				<item name="Pate" chance="0.05" />
+				<item name="BrisketSpread" chance="0.04" />
+				<item name="DogFoodCan" chance="0.04" />
+				<item name="CatFoodCan" chance="0.04" />
+				<item name="UnknownFoodCan" chance="0.04" />
+				<item name="Zagorky" chance="0.06" />
+				<item name="ZagorkyChocolate" chance="0.05" />
+				<item name="ZagorkyPeanuts" chance="0.05" />
+				<item name="Apple" chance="0.06" />
+				<item name="Pear" chance="0.05" />
+				<item name="Plum" chance="0.05" />
+				<item name="Potato" chance="0.05" />
+				<item name="Tomato" chance="0.05" />
+				<item name="GreenBellPepper" chance="0.04" />
+				<item name="Zucchini" chance="0.04" />
+				<item name="Pumpkin" chance="0.02" />
+				<item name="AgaricusMushroom" chance="0.03" />
+				<item name="Marmalade" chance="0.03" />
+				<item name="ExpansionBread1" chance="0.04" />
+				<!-- Mass items -->
+				<item name="MassRavioli" chance="0.05" />
+				<item name="MassRusMRE" chance="0.02" />
+				<item name="MassMRE4" chance="0.02" />
+				<item name="MassMRE9" chance="0.02" />
+				<item name="MassMRE10" chance="0.02" />
+				<item name="MassMREMCSpaghetti" chance="0.03" />
+				<item name="MassMREMCChilliMac" chance="0.03" />
+				<item name="MassMREMCBeefStew" chance="0.03" />
+				<item name="MassMREMCBeefTaco" chance="0.03" />
+				<item name="MassMRECrackersW" chance="0.03" />
+				<item name="MassMREBreadW" chance="0.03" />
+				<item name="MassMREOatmealCookieW" chance="0.03" />
+				<item name="MassMREPoppySeedCakeW" chance="0.02" />
+				<item name="HM_Bars_01" chance="0.03" />
+				<item name="HM_Bars_02" chance="0.03" />
+				<item name="HM_Bars_03" chance="0.03" />
+				<item name="HM_Bars_04" chance="0.03" />
+				<item name="HM_Bars_05" chance="0.03" />
+				<item name="HM_Bars_06" chance="0.03" />
+				<item name="HM_Cheetos_01" chance="0.03" />
+				<item name="HM_Cheetos_02" chance="0.03" />
+				<item name="HM_Cheetos_03" chance="0.03" />
+				<item name="HM_Lays_01" chance="0.03" />
+				<item name="HM_Lays_02" chance="0.03" />
+				<item name="HM_Lays_03" chance="0.03" />
+				<item name="HM_MRE_01" chance="0.02" />
+				<item name="HM_MRE_02" chance="0.02" />
+				<item name="HM_MRE_03" chance="0.02" />
+				<item name="HM_MRE_04" chance="0.02" />
+				<item name="HM_Pringles_01" chance="0.03" />
+				<item name="HM_Pringles_02" chance="0.03" />
+				<item name="HM_Pringles_03" chance="0.03" />
+				<item name="HM_Snacks_01" chance="0.03" />
+				<item name="HM_Snacks_02" chance="0.03" />
+				<item name="HM_Snacks_03" chance="0.03" />
+				<item name="HM_Snacks_04" chance="0.03" />
+		</cargo>
+		<cargo chance="0.75" name="donutDrink">
+				<item name="SodaCan_Cola" chance="0.15" />
+				<item name="SodaCan_Pipsi" chance="0.15" />
+				<item name="SodaCan_Spite" chance="0.15" />
+				<item name="SodaCan_Kvass" chance="0.10" />
+				<item name="SodaCan_Fronta" chance="0.10" />
+				<item name="WaterBottle" chance="0.25" />
+				<item name="Canteen" chance="0.08" />
+				<item name="FilteringBottle" chance="0.02" />
+				<item name="HM_Burn" chance="0.04" />
+				<item name="HM_Cola" chance="0.04" />
+				<item name="HM_Cola_Light" chance="0.04" />
+				<item name="HM_Heineken" chance="0.02" />
+				<item name="HM_JD" chance="0.02" />
+				<item name="HM_Monster_Energy" chance="0.04" />
+				<item name="HM_Mr_Coffee" chance="0.04" />
+				<item name="HM_Redbull" chance="0.04" />
+				<item name="HM_Rush" chance="0.04" />
+				<item name="HM_Tornado" chance="0.04" />
+		</cargo>
+		<cargo chance="0.70" name="donutMedical">
+				<item name="BandageDressing" chance="0.16" />
+				<item name="Rag" chance="0.16" />
+				<item name="PainkillerTablets" chance="0.08" />
+				<item name="CharcoalTablets" chance="0.07" />
+				<item name="TetracyclineAntibiotics" chance="0.05" />
+				<item name="VitaminBottle" chance="0.07" />
+				<item name="PurificationTablets" chance="0.07" />
+				<item name="DisinfectantSpray" chance="0.05" />
+				<item name="DisinfectantAlcohol" chance="0.05" />
+				<item name="IodineTincture" chance="0.04" />
+				<item name="Splint" chance="0.04" />
+				<item name="Morphine" chance="0.03" />
+				<item name="Epinephrine" chance="0.03" />
+				<item name="AntiChemInjector" chance="0.02" />
+				<item name="SalineBagIV" chance="0.02" />
+				<item name="BloodBagIV" chance="0.01" />
+				<item name="StartKitIV" chance="0.02" />
+				<item name="BloodTestKit" chance="0.02" />
+				<item name="Thermometer" chance="0.02" />
+				<item name="FirstAidKit" chance="0.02" />
+				<!-- Mass items -->
+				<item name="MassBandageDressing" chance="0.10" />
+				<item name="Mass_IFAK_TAN" chance="0.01" />
+				<item name="Mass_IFAK_ODG" chance="0.01" />
+				<item name="Mass_IFAK_BLACK" chance="0.01" />
+				<item name="MedPlus_Naxalone" chance="0.025" />
+				<item name="MP_SurgeryKit" chance="0.01" />
+				<item name="MP_HP_Recover" chance="0.01" />
+				<item name="MP_BP_Recover" chance="0.01" />
+				<item name="MP_AntiZedInjector" chance="0.01" />
+				<item name="MedPlus_Ibuprofene" chance="0.05" />
+				<item name="MedPlus_Diazepam" chance="0.025" />
+				<item name="MedPlus_Vikasol" chance="0.025" />
+				<item name="MedPlus_Ematogel" chance="0.025" />
+				<item name="MedPlus_AntiRad" chance="0.025" />
+				<item name="MedPlus_Soap" chance="0.05" />
+				<item name="MedPlus_FastBandage" chance="0.05" />
+				<item name="MP_MedicalBag" chance="0.01" />
+		</cargo>
+		<cargo chance="0.65" name="donutTools">
+				<item name="Matchbox" chance="0.10" />
+				<item name="PetrolLighter" chance="0.04" />
+				<item name="Flashlight" chance="0.05" />
+				<item name="Headtorch_Black" chance="0.03" />
+				<item name="Headtorch_Grey" chance="0.03" />
+				<item name="Battery9V" chance="0.09" />
+				<item name="Roadflare" chance="0.05" />
+				<item name="Chemlight_Green" chance="0.04" />
+				<item name="Chemlight_Red" chance="0.04" />
+				<item name="CanOpener" chance="0.05" />
+				<item name="KitchenKnife" chance="0.04" />
+				<item name="HuntingKnife" chance="0.03" />
+				<item name="SteakKnife" chance="0.03" />
+				<item name="Screwdriver" chance="0.04" />
+				<item name="Pliers" chance="0.03" />
+				<item name="DuctTape" chance="0.04" />
+				<item name="SewingKit" chance="0.03" />
+				<item name="LeatherSewingKit" chance="0.02" />
+				<item name="WeaponCleaningKit" chance="0.02" />
+				<item name="Whetstone" chance="0.03" />
+				<item name="Lockpick" chance="0.02" />
+				<item name="Compass" chance="0.02" />
+				<item name="Binoculars" chance="0.02" />
+				<item name="Rope" chance="0.03" />
+				<item name="NailBox" chance="0.03" />
+				<item name="EpoxyPutty" chance="0.02" />
+				<item name="HandcuffKeys" chance="0.02" />
+				<item name="Heatpack" chance="0.03" />
+				<item name="PortableGasStove" chance="0.01" />
+				<item name="PortableGasLamp" chance="0.01" />
+				<item name="Paper" chance="0.02" />
+				<item name="Pen_Black" chance="0.02" />
+				<!-- Mass items -->
+				<item name="MassBinocs" chance="0.02" />
+				<item name="MassPaint" chance="0.02" />
+				<item name="MassScrap" chance="0.04" />
+				<item name="MassMRERationHeater" chance="0.03" />
+		</cargo>
+		<cargo chance="0.30" name="donutCarParts">
+				<item name="SparkPlug" chance="0.25" />
+				<item name="GlowPlug" chance="0.20" />
+				<item name="HeadlightH7" chance="0.20" />
+				<item name="TireRepairKit" chance="0.15" />
+				<item name="CarBattery" chance="0.10" />
+				<item name="TruckBattery" chance="0.05" />
+				<item name="CanisterGasoline" chance="0.05" />
+		</cargo>
+		<cargo chance="0.55" name="donutAmmo">
+				<item name="AmmoBox_9x19_25rnd" chance="0.14" />
+				<item name="AmmoBox_380_35rnd" chance="0.10" />
+				<item name="AmmoBox_45ACP_25rnd" chance="0.08" />
+				<item name="AmmoBox_357_20Rnd" chance="0.05" />
+				<item name="AmmoBox_22_50Rnd" chance="0.08" />
+				<item name="AmmoBox_00buck_10rnd" chance="0.10" />
+				<item name="AmmoBox_12gaSlug_10Rnd" chance="0.06" />
+				<item name="AmmoBox_762x39_20Rnd" chance="0.05" />
+				<item name="AmmoBox_545x39_20Rnd" chance="0.05" />
+				<item name="AmmoBox_556x45_20Rnd" chance="0.04" />
+				<item name="AmmoBox_9x39_20Rnd" chance="0.02" />
+				<item name="AmmoBox_308Win_20Rnd" chance="0.03" />
+				<item name="AmmoBox_762x54_20Rnd" chance="0.02" />
+				<item name="Mag_IJ70_8Rnd" chance="0.04" />
+				<item name="Mag_CZ75_15Rnd" chance="0.04" />
+				<item name="Mag_Glock_15Rnd" chance="0.04" />
+				<item name="Mag_FNX45_15Rnd" chance="0.03" />
+				<item name="Mag_1911_7Rnd" chance="0.03" />
+				<item name="Mag_MP5_30Rnd" chance="0.02" />
+				<item name="Mag_UMP_25Rnd" chance="0.02" />
+				<item name="Mag_AKM_30Rnd" chance="0.01" />
+				<item name="Mag_AK74_30Rnd" chance="0.01" />
+				<item name="Mag_STANAG_30Rnd" chance="0.01" />
+				<!-- Mass items -->
+				<item name="MassAmmoBox_556x45_10Rnd" chance="0.04" />
+				<item name="Mass_Mag_PPSh_30Rnd" chance="0.02" />
+				<item name="Mass_Mag_Mini14_10rnd" chance="0.02" />
+				<item name="Mass_Mag_Mini14_5rnd" chance="0.02" />
+				<item name="Candy_Ammo_300BLK" chance="0.02" />
+				<item name="Candy_Ammo_67x46" chance="0.02" />
+		</cargo>
+		<cargo chance="0.25" name="donutWeapons">
+				<item name="MakarovIJ70" chance="0.10" />
+				<item name="CZ75" chance="0.08" />
+				<item name="Glock19" chance="0.07" />
+				<item name="FNX45" chance="0.05" />
+				<item name="Colt1911" chance="0.06" />
+				<item name="MKII" chance="0.06" />
+				<item name="Magnum" chance="0.03" />
+				<item name="Deagle" chance="0.02" />
+				<item name="Derringer_Black" chance="0.04" />
+				<item name="LongHorn" chance="0.02" />
+				<item name="Izh18" chance="0.04" />
+				<item name="Ruger1022" chance="0.03" />
+				<item name="CZ527" chance="0.02" />
+				<item name="Mosin9130" chance="0.02" />
+				<item name="SKS" chance="0.02" />
+				<item name="ImprovisedSuppressor" chance="0.03" />
+				<item name="Machete" chance="0.05" />
+				<item name="Crowbar" chance="0.05" />
+				<item name="BaseballBat" chance="0.04" />
+				<item name="NailedBaseballBat" chance="0.03" />
+				<item name="Pipe" chance="0.03" />
+				<item name="PipeWrench" chance="0.03" />
+				<item name="Cleaver" chance="0.03" />
+				<item name="Hatchet" chance="0.04" />
+				<item name="FirefighterAxe" chance="0.02" />
+				<item name="WoodAxe" chance="0.02" />
+				<item name="Sickle" chance="0.02" />
+				<item name="Pitchfork" chance="0.02" />
+				<item name="Shovel" chance="0.02" />
+				<item name="StoneKnife" chance="0.02" />
+				<item name="Mace" chance="0.01" />
+				<!-- Mass items -->
+				<item name="MassStevens301" chance="0.02" />
+				<item name="MassStevens301_green" chance="0.01" />
+				<item name="MassStevens301_tan" chance="0.01" />
+				<item name="MassPPSH41" chance="0.01" />
+				<item name="Massmini14" chance="0.01" />
+				<item name="MassMuzzlePistol" chance="0.02" />
+				<item name="shotgun_Suppressor" chance="0.01" />
+		</cargo>
+		<cargo chance="0.25" name="donutValuables">
+				<item name="ExpansionSilverNugget" chance="0.30" />
+				<item name="ExpansionGoldNugget" chance="0.18" />
+				<item name="ExpansionSilverBar" chance="0.10" />
+				<item name="ExpansionGoldBar" chance="0.05" />
+				<item name="PersonalRadio" chance="0.03" />
+				<item name="GPSReceiver" chance="0.01" />
+				<item name="NVGoggles" chance="0.01" />
+				<item name="TacticalGloves_Black" chance="0.03" />
+				<item name="Balaclava3Holes_Black" chance="0.03" />
+				<item name="PlateCarrierPouches" chance="0.01" />
+				<!-- Mass items -->
+				<item name="Mass_LunchBox" chance="0.05" />
+				<item name="Mass_JunkBox" chance="0.05" />
+				<item name="Mass_PistolCase" chance="0.01" />
+				<!-- LB loot chest keys -->
+				<item name="LB_LC_Key1_Red" chance="0.02" />
+				<item name="LB_LC_Key1_Blue" chance="0.04" />
+				<item name="LB_LC_Key1_White" chance="0.04" />
+				<item name="LB_LC_Key2_Yellow" chance="0.03" />
+				<item name="LB_LC_Key2_White" chance="0.01" />
+		</cargo>
+		<cargo chance="0.20" name="donutGear">
+				<item name="MassSlingBag" chance="0.08" />
+				<item name="MassSlingBagDesert" chance="0.05" />
+				<item name="MassSlingBagGorka" chance="0.05" />
+				<item name="MassSurvivorBag" chance="0.04" />
+				<item name="MassSurvivorBag_Black" chance="0.03" />
+				<item name="MassSurvivorBag_Green" chance="0.03" />
+				<item name="MassSurvivorBag_Tan" chance="0.03" />
+				<item name="MassTacticalBag" chance="0.03" />
+				<item name="MassMolleBelt" chance="0.04" />
+				<item name="MassMolleBeltBlack" chance="0.03" />
+				<item name="MassMolleBeltODG" chance="0.03" />
+				<item name="MassDetectiveCoat" chance="0.03" />
+				<item name="MassDetectiveCoat_Black" chance="0.03" />
+				<item name="Mass_GunMittens" chance="0.04" />
+				<item name="Mass_GunMittensBlack" chance="0.04" />
+				<item name="Mass_GunMittensGrey" chance="0.04" />
+				<item name="Mass_TankerHelmet_Green" chance="0.02" />
+				<item name="MassCBhelmet" chance="0.02" />
+				<item name="MassBlackGorkatop" chance="0.02" />
+				<item name="MassBlackGorkabottom" chance="0.02" />
+				<item name="MassWinterBDUJacket" chance="0.02" />
+				<item name="MassWinterBDUPants" chance="0.02" />
+				<item name="Mass_MoppNBCGloves" chance="0.02" />
+				<item name="Mass_MoppNBCBoots" chance="0.02" />
+		</cargo>
+</randompresets>

@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<economycore>
+	<classes>
+<!--
+These are rootclasses to be used by economy.
+Do not forget to add attribute act="character", if root class represents character (player, infected, animal)
+Do not forget to add attribute act="car", if root class represents moveable vehicles
+-->
+		<rootclass name="DefaultWeapon" /> <!-- weapons -->
+		<rootclass name="DefaultMagazine" /> <!-- magazines -->
+		<rootclass name="Inventory_Base" /> <!-- inventory items -->
+		<rootclass name="HouseNoDestruct" reportMemoryLOD="no" /> <!-- houses, wrecks -->
+		<rootclass name="SurvivorBase" act="character" reportMemoryLOD="no" /> <!-- player characters -->
+		<rootclass name="DZ_LightAI" act="character" reportMemoryLOD="no" /> <!-- infected, animals -->
+		<rootclass name="CarScript" act="car" reportMemoryLOD="no" /> <!-- cars (sedan, hatchback, transitBus, V3S, ...) -->
+		<rootclass name="BoatScript" act="car" reportMemoryLOD="no" /> <!-- boats -->
+		<rootclass name="MotorbikeScript" act="car" reportMemoryLOD="no" /> <!-- Motorbike -->
+		<rootclass name="HouseDestructible" reportMemoryLOD="no" /> <!-- houses, wrecks -->
+	</classes>
+	<defaults>
+		<default name="dyn_radius" value="30" />
+		<default name="dyn_smin" value="0" />
+		<default name="dyn_smax" value="0" />
+		<default name="dyn_dmin" value="1" />
+		<default name="dyn_dmax" value="5" />
+		<default name="log_ce_loop" value="false"/>
+		<default name="log_ce_dynamicevent" value="false"/>
+		<default name="log_ce_vehicle" value="false"/>
+		<default name="log_ce_lootspawn" value="false"/>
+		<default name="log_ce_lootcleanup" value="false"/>
+		<default name="log_ce_lootrespawn" value="false"/>
+		<default name="log_ce_statistics" value="false"/>
+		<default name="log_ce_zombie" value="false"/>
+		<default name="log_storageinfo" value="false"/>
+		<default name="log_hivewarning" value="true"/>
+		<default name="log_missionfilewarning" value="true"/>
+		<default name="save_events_startup" value="true"/>
+		<default name="save_types_startup" value="true"/>
+	</defaults>
+	<!-- CENTRAL ECONOMY -->
+    <ce folder="types">
+	<file name="ammo_types.xml" type="types" />
+	<file name="animal_types.xml" type="types" />
+	<file name="attachments_types.xml" type="types" />
+	<file name="clothing_types.xml" type="types" />
+	<file name="explosives_types.xml" type="types" />
+	<file name="firearms_types.xml" type="types" />
+	<file name="firefighter_types.xml" type="types" />
+	<file name="food_types.xml" type="types" />
+	<file name="drinks_types.xml" type="types" />
+	<file name="medic_types.xml" type="types" />
+	<file name="melee_types.xml" type="types" />
+	<file name="misc_types.xml" type="types" />
+	<file name="police_types.xml" type="types" />
+	<file name="tools_types.xml" type="types" />
+	<file name="vehicles_types.xml" type="types" />
+	<file name="zmb_types.xml" type="types" />
+	</ce>
+	<ce folder="CustomTypes/AZREAL">
+			<file name="AZREAL_Mob_type.xml" type="types" />
+			<file name="types_AzraelKamikazeMod.xml" type="types" />
+			<file name="types_PatrolDrone.xml" type="types" />
+		</ce>
+	<ce folder="CustomTypes/BetterFirstAid_Pouches">
+			<file name="Better_First_Aid_Types.xml" type="types" />
+		</ce>
+	<ce folder="expansion_ce">
+			<file name="expansion_types.xml" type="types" />
+			<file name="expansion_spawnabletypes.xml" type="spawnabletypes" />
+		</ce>
+	<ce folder="CustomTypes/CandyWeapons">
+			<file name="Candy_VHQ_Weapons_Types.xml" type="types" />
+			<file name="Candy_VHQ_Weapons_Spawnabletypes.xml" type="spawnabletypes" />
+		</ce>
+	<ce folder="CustomTypes/CandyClothes">
+			<file name="types_ghost.xml" type="types" />
+			<file name="types_Set_Soldier.xml" type="types" />
+		</ce>
+	<ce folder="CustomTypes/Apokot_Fish">
+			<file name="fishing_apokot_types.xml" type="types" />
+		</ce>
+	<ce folder="CustomTypes/BRDK">
+			<file name="BRDK_Animals_type.xml" type="types" />
+			<file name="BRDK_Animals2_type.xml" type="types" />
+			<file name="BRDK_item_type.xml" type="types" />
+			<file name="BRDK_Kurogane95.xml" type="types" />
+			<!-- <file name="BRDK_Chupakabra_Types.xml" type="types" /> -->
+			<!-- <file name="BRDK_HellHunter_Types.xml" type="types" /> -->
+			<!-- <file name="BRDK_LtlCreature_types.xml" type="types" /> not used (Boss, 2026-11-27) -->
+			<!-- <file name="BRDK_CreaturePack_01_type.xml" type="types" /> creatures removed (Boss, 2026-11-30) -->
+			<file name="SimpleLootBox_types.xml" type="types" />
+		</ce>
+	<ce folder="CustomTypes/Hunter_Mods">
+			<file name="Food_Drinks_types.xml" type="types" />
+			<file name="GunMagLoader_types.xml" type="types" />
+			<file name="Gun_Work_Bench_types.xml" type="types" />
+			<file name="AutoStorage_types.xml" type="types" />
+			<file name="Loot_Containers_types.xml" type="types" />
+			<file name="Safe_Zone_types.xml" type="types" />
+			<file name="Ambulance_Event_Types.xml" type="types" />
+			<file name="Bunker_Tunnels_types.xml" type="types" />
+			<file name="Secure_Zone_types.xml" type="types" />
+			<file name="Craft_Bench_types.xml" type="types" />
+			<file name="Bunker_Stuff.xml" type="types" />
+			<file name="BitCoin_types.xml" type="types" />
+			<file name="Recycler_types.xml" type="types" />
+			<file name="Advanced_Printer_types.xml" type="types" />
+			<file name="BaseRadio_types.xml" type="types" />
+			<file name="Advanced_Teleports_types.xml" type="types" />
+			<file name="Mystery_Box_types.xml" type="types" />
+			<file name="Bunker_Hideout_types.xml" type="types" />
+		</ce>	
+	<ce folder="CustomTypes/Nemsis">
+			<file name="NM_TYPES.xml" type="types" />
+			<file name="NM_CFGSPAWNABLETYPES.xml" type="spawnabletypes" />
+		</ce>	
+	<ce folder="CustomTypes/OH_Mods">
+			<file name="furniture_types.xml" type="types" />
+			<file name="OH_Clothing_types.xml" type="types" />
+		</ce>
+	<ce folder="CustomTypes/Zombies_BRDK">
+			<!-- <file name="BRDK_Mobs-1_type.xml" type="types" /> -->
+			<file name="BRDK_Mobs-2_type.xml" type="types" />
+			<file name="BRDK_Mobs-4_type.xml" type="types" />
+			<!-- <file name="BRDK_ZMB_PACK_02_type.xml" type="types" /> -->
+			<!-- <file name="BRDK_ZMB_type.xml" type="types" /> PACK_01 creature zombies removed (Boss, 2026-11-30) -->
+		</ce>
+	<ce folder="CustomTypes/BS_BaseBuilding">
+			<file name="types_bs.xml" type="types" />
+		</ce>
+	<ce folder="CustomTypes/MaharlikaPH_Boats">
+			<file name="maharlikaph_boats_types.xml" type="types" />
+			<file name="maharlikaph_boats_spawnabletypes.xml" type="spawnabletypes" />
+		</ce>
+	<!-- CustomTypes added 2026-11-29 (Boss: register all unlisted CustomTypes) -->
+	<ce folder="CustomTypes/Cars_CandyVehicles">
+		<file name="Candy_RamTRX_types.xml" type="types" />
+		<file name="JeepGlad_types.xml" type="types" />
+		<file name="JLTV_types.xml" type="types" />
+		<file name="SWAT_types.xml" type="types" />
+	</ce>
+	<ce folder="CustomTypes/Cars_CZ">
+		<file name="AudiRS6_types.xml" type="types" />
+		<file name="BentleyMullinerBacalar_types.xml" type="types" />
+		<file name="BlackMamba_types.xml" type="types" />
+		<file name="FordFocus_types.xml" type="types" />
+		<file name="LANEvoque2016_types.xml" type="types" />
+		<file name="Mercedes_AMG_types.xml" type="types" />
+		<file name="MercedesBenzUnimog_types.xml" type="types" />
+		<file name="Nissan350Z_types.xml" type="types" />
+		<file name="Porsche911GT3RS2018_types.xml" type="types" />
+		<file name="ShelbySuperSnake19_types.xml" type="types" />
+		<file name="types_BTR4E.xml" type="types" />
+		<file name="types_FordRaptorTruck.xml" type="types" />
+		<file name="types_HEMTTBox.xml" type="types" />
+		<file name="types_JeepGladiatorRubicon.xml" type="types" />
+		<file name="types_LAPV.xml" type="types" />
+		<file name="types_MercedesG63AMG.xml" type="types" />
+		<file name="types_MercedesZetros.xml" type="types" />
+		<file name="types_MRAPPunisher.xml" type="types" />
+		<file name="types_SubaruImprezaWRXF4.xml" type="types" />
+		<file name="types_WarthogM12S.xml" type="types" />
+		<file name="VWGolfGTI_types.xml" type="types" />
+	</ce>
+	<ce folder="CustomTypes/DeltaGear">
+		<file name="DeltaGear_Types.xml" type="types" />
+	</ce>
+	<ce folder="CustomTypes/Heli_Sibnic">
+		<file name="SibnicHeli_Types.xml" type="types" />
+	</ce>
+	<ce folder="CustomTypes/MedPlus">
+		<file name="medplus_types.xml" type="types" />
+	</ce>
+	<ce folder="CustomTypes/MyBackPacks">
+		<file name="types.xml" type="types" />
+	</ce>
+	<ce folder="CustomTypes/NomadBackPack">
+		<file name="types_nomadbackpack.xml" type="types" />
+	</ce>
+	<ce folder="CustomTypes/Real_Clothing">
+		<file name="typesRealClothing.xml" type="types" />
+		<file name="cfgspawnabletypesRealClothing.xml" type="spawnabletypes" />
+	</ce>
+	<ce folder="CustomTypes/SetComplete">
+		<file name="SetComplete_Types.xml" type="types" />
+	</ce>
+	<ce folder="CustomTypes/SIB_Boats">
+		<file name="types.xml" type="types" />
+	</ce>
+	<ce folder="CustomTypes/SportRing">
+		<file name="Sport_types.xml" type="types" />
+	</ce>
+	<ce folder="CustomTypes/TweaksItemPack">
+		<file name="types.xml" type="types" />
+	</ce>
+	<ce folder="CustomTypes/VanillaAttachments_Expansion">
+		<file name="types.xml" type="types" />
+	</ce>
+	<!-- KHAOS Pack 8 (2026-11-29): clothes at nominal 1, loot-box spawnabletypes; item types not loaded yet -->
+	<ce folder="CustomTypes/KHAOS_Clothes">
+		<file name="Types_Beige.xml" type="types" />
+		<file name="Types_Camel.xml" type="types" />
+		<file name="Types_CAMO01.xml" type="types" />
+		<file name="Types_CAMO02.xml" type="types" />
+		<file name="Types_CAMO03.xml" type="types" />
+		<file name="Types_CAMO04.xml" type="types" />
+		<file name="Types_CAMO05.xml" type="types" />
+		<file name="Types_CAMO06.xml" type="types" />
+		<file name="Types_CAMO07.xml" type="types" />
+		<file name="Types_CAMO08.xml" type="types" />
+		<file name="Types_CAMO09.xml" type="types" />
+		<file name="Types_CAMO10.xml" type="types" />
+		<file name="Types_CAMO11.xml" type="types" />
+		<file name="Types_Charcoal.xml" type="types" />
+		<file name="Types_Khaki.xml" type="types" />
+		<file name="Types_Mocha.xml" type="types" />
+		<file name="Types_NavyBlue.xml" type="types" />
+		<file name="Types_Olive.xml" type="types" />
+		<file name="Types_Sand.xml" type="types" />
+		<file name="Types_Tan.xml" type="types" />
+		<file name="Types_Taupe.xml" type="types" />
+	</ce>
+	<ce folder="CustomTypes/KHAOS">
+		<file name="spawnabletypes_Khaos.xml" type="spawnabletypes" />
+	</ce>
+	<ce folder="CustomTypes/BeetleAnimals">
+		<file name="types_animals.xml" type="types" />
+	</ce>
+	<ce folder="CustomTypes/YRTSK_Mods">
+		<!-- <file name="Drone_Support_types.xml" type="types" /> YRTSK drones removed (Boss, 2026-11-30) -->
+		<!-- <file name="DRONES_DLC_types.xml" type="types" /> YRTSK drones removed (Boss, 2026-11-30) -->
+		<file name="Fire_Grizzly_types.xml" type="types" />
+		<!-- <file name="types_DRONES.xml" type="types" /> YRTSK drones removed (Boss, 2026-11-30) -->
+		<file name="WOLF_types.xml" type="types" />
+	</ce>
+	<ce folder="CustomTypes/PowerGrid">
+		<file name="LFPGtypes.xml" type="types" />
+	</ce>
+	<ce folder="CustomTypes/GraffitiZ">
+		<file name="types_graffiti.xml" type="types" />
+	</ce>
+	<ce folder="CustomTypes/GrenadePack">
+		<file name="types_grenade_pack.xml" type="types" />
+	</ce>
+	<ce folder="CustomTypes/Mass">
+		<file name="Mass_Bags.xml" type="types" />
+		<file name="Mass_Clothing.xml" type="types" />
+		<file name="Mass_Food.xml" type="types" />
+		<file name="Mass_Military_Items.xml" type="types" />
+		<file name="Mass_Military_Vests.xml" type="types" />
+		<file name="Mass_Misc.xml" type="types" />
+		<file name="Mass_Muzzle.xml" type="types" />
+		<file name="Mass_Short_Types.xml" type="types" />
+		<file name="Mass_Weapon_Attachments.xml" type="types" />
+		<file name="Mass_Weapons.xml" type="types" />
+	</ce>
+	<ce folder="CustomTypes/Donut">
+		<file name="types.xml" type="types" />
+		<file name="cfgspawnabletypes.xml" type="spawnabletypes" />
+		<file name="cfgRandomPresets.xml" type="randompresets" />
+	</ce>
+	<ce folder="CustomTypes/New folder">
+		<file name="types (1-12-24).xml" type="types" />
+	</ce>
+	<ce folder="CustomTypes/MuchFoodPack">
+		<file name="types (1-12-24).xml" type="types" />
+	</ce>
+	<ce folder="CustomTypes/LBmaster">
+		<file name="LB_LC_Keys_types.xml" type="types" />
+	</ce>
+</economycore>

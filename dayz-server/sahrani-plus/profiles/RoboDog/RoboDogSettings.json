@@ -1,0 +1,277 @@
+{
+    "DamagePerHit": 17.0,
+    "HitChanceClose": 0.20000000298023224,
+    "HitChanceFar": 0.03999999910593033,
+    "HeadshotChance": 0.07999999821186066,
+    "MovingTargetPenalty": 0.6000000238418579,
+    "RobotHealth": 1500.0,
+    "DamageTakenMultiplier": 1.05,
+    "DetectRange": 180.0,
+    "LoseTargetRange": 250.0,
+    "LoseTargetSeconds": 12.0,
+    "ReactionSeconds": 1.0,
+    "WalkSpeed": 1.399999976158142,
+    "ChaseSpeed": 3.200000047683716,
+    "TurnSpeedDegPerSec": 140.0,
+    "TurnInPlaceSpeedDegPerSec": 75.0,
+    "KeepDistance": 30.0,
+    "WanderRadius": 60.0,
+    "MaxClimbSlope": 0.8999999761581421,
+    "FireRange": 120.0,
+    "ShotsPerBurst": 15,
+    "ShotIntervalSec": 0.07670000195503235,
+    "BurstPauseMin": 2.5,
+    "BurstPauseMax": 4.5,
+    "RoboAmmoClass": "Bullet_545x39",
+    "DebugLogging": 0,
+    "WreckLifetimeSec": 600.0,
+    "LootOnDeath": [
+        "M4A1",
+        "Mag_STANAG_30Rnd",
+        "AmmoBox_556x45_20Rnd",
+        "AmmoBox_556x45_20Rnd",
+        "BRDK_ID_Soldier_CARD"
+    ],
+    "PatrolZones": [
+        {
+            "ZoneName": "Paraiso Intl Airport",
+            "Enabled": 1,
+            "Center": [
+                9620.0,
+                0.0,
+                9893.0
+            ],
+            "Radius": 150.0,
+            "RobotCount": 4,
+            "RespawnMinutes": 30.0
+        },
+        {
+            "ZoneName": "North Army Base",
+            "Enabled": 1,
+            "Center": [
+                12181.0,
+                0.0,
+                17629.0
+            ],
+            "Radius": 150.0,
+            "RobotCount": 4,
+            "RespawnMinutes": 30.0
+        },
+        {
+            "ZoneName": "North Barracks",
+            "Enabled": 1,
+            "Center": [
+                11916.0,
+                0.0,
+                15382.0
+            ],
+            "Radius": 90.0,
+            "RobotCount": 4,
+            "RespawnMinutes": 30.0
+        },
+        {
+            "ZoneName": "Central South Army Camp",
+            "Enabled": 1,
+            "Center": [
+                8153.0,
+                0.0,
+                7824.0
+            ],
+            "Radius": 100.0,
+            "RobotCount": 4,
+            "RespawnMinutes": 30.0
+        },
+        {
+            "ZoneName": "Cala Marisca Base",
+            "Enabled": 1,
+            "Center": [
+                2591.0,
+                0.0,
+                2610.0
+            ],
+            "Radius": 90.0,
+            "RobotCount": 3,
+            "RespawnMinutes": 45.0
+        },
+        {
+            "ZoneName": "North Ridge Outpost",
+            "Enabled": 1,
+            "Center": [
+                8171.0,
+                0.0,
+                17012.0
+            ],
+            "Radius": 50.0,
+            "RobotCount": 3,
+            "RespawnMinutes": 45.0
+        },
+        {
+            "ZoneName": "Northwest Tent Camp",
+            "Enabled": 1,
+            "Center": [
+                4650.0,
+                0.0,
+                15560.0
+            ],
+            "Radius": 150.0,
+            "RobotCount": 4,
+            "RespawnMinutes": 30.0
+        },
+        {
+            "ZoneName": "East Barracks",
+            "Enabled": 1,
+            "Center": [
+                17769.0,
+                0.0,
+                12397.0
+            ],
+            "Radius": 80.0,
+            "RobotCount": 3,
+            "RespawnMinutes": 45.0
+        },
+        {
+            "ZoneName": "Central East Base",
+            "Enabled": 1,
+            "Center": [
+                14913.0,
+                0.0,
+                14977.0
+            ],
+            "Radius": 140.0,
+            "RobotCount": 3,
+            "RespawnMinutes": 45.0
+        },
+        {
+            "ZoneName": "Central Barracks",
+            "Enabled": 1,
+            "Center": [
+                14646.0,
+                0.0,
+                10624.0
+            ],
+            "Radius": 90.0,
+            "RobotCount": 3,
+            "RespawnMinutes": 45.0
+        },
+        {
+            "ZoneName": "South Army Camp",
+            "Enabled": 1,
+            "Center": [
+                11465.0,
+                0.0,
+                6254.0
+            ],
+            "Radius": 150.0,
+            "RobotCount": 2,
+            "RespawnMinutes": 45.0
+        },
+        {
+            "ZoneName": "Pita Airfield",
+            "Enabled": 1,
+            "Center": [
+                19163.0,
+                0.0,
+                13973.0
+            ],
+            "Radius": 110.0,
+            "RobotCount": 2,
+            "RespawnMinutes": 45.0
+        },
+        {
+            "ZoneName": "Rio Pallido Camp",
+            "Enabled": 1,
+            "Center": [
+                18086.0,
+                0.0,
+                18228.0
+            ],
+            "Radius": 40.0,
+            "RobotCount": 2,
+            "RespawnMinutes": 45.0
+        },
+        {
+            "ZoneName": "South Central Camp",
+            "Enabled": 1,
+            "Center": [
+                12360.0,
+                0.0,
+                8471.0
+            ],
+            "Radius": 50.0,
+            "RobotCount": 2,
+            "RespawnMinutes": 45.0
+        },
+        {
+            "ZoneName": "Central Depot",
+            "Enabled": 1,
+            "Center": [
+                13244.0,
+                0.0,
+                10203.0
+            ],
+            "Radius": 80.0,
+            "RobotCount": 2,
+            "RespawnMinutes": 45.0
+        },
+        {
+            "ZoneName": "East Central Base",
+            "Enabled": 1,
+            "Center": [
+                14190.0,
+                0.0,
+                12180.0
+            ],
+            "Radius": 150.0,
+            "RobotCount": 3,
+            "RespawnMinutes": 45.0
+        },
+        {
+            "ZoneName": "Southeast Post",
+            "Enabled": 1,
+            "Center": [
+                17572.0,
+                0.0,
+                9552.0
+            ],
+            "Radius": 40.0,
+            "RobotCount": 1,
+            "RespawnMinutes": 60.0
+        },
+        {
+            "ZoneName": "Central Checkpoint",
+            "Enabled": 1,
+            "Center": [
+                13347.0,
+                0.0,
+                8972.0
+            ],
+            "Radius": 150.0,
+            "RobotCount": 1,
+            "RespawnMinutes": 60.0
+        },
+        {
+            "ZoneName": "Central Post",
+            "Enabled": 1,
+            "Center": [
+                12964.0,
+                0.0,
+                11306.0
+            ],
+            "Radius": 40.0,
+            "RobotCount": 1,
+            "RespawnMinutes": 60.0
+        },
+        {
+            "ZoneName": "North Tent Camp",
+            "Enabled": 1,
+            "Center": [
+                8816.0,
+                0.0,
+                15832.0
+            ],
+            "Radius": 50.0,
+            "RobotCount": 1,
+            "RespawnMinutes": 60.0
+        }
+    ]
+}

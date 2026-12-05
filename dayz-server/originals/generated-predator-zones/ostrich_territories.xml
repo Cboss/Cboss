@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<territory-type>
+    <territory color="1073698048">
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="3092" z="2036" r="100"/>
+        <zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="3200" z="2070" r="120"/>
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="3228" z="2044" r="100"/>
+        <zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="3222.86" z="2085.71" r="100"/>
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="3368" z="2050" r="100"/>
+        <zone name="Water" smin="0" smax="0" dmin="0" dmax="0" x="3180" z="2861" r="100"/>
+    </territory>
+    <territory color="1107252480">
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="9528" z="3498" r="100"/>
+        <zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="9682" z="3576" r="100"/>
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="9352" z="3576" r="100"/>
+        <zone name="Water" smin="0" smax="0" dmin="0" dmax="0" x="9410.77" z="4878.46" r="100"/>
+    </territory>
+    <territory color="1073698048">
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="16350" z="4476" r="100"/>
+        <zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="16456" z="4598" r="100"/>
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="16490" z="4643.75" r="100"/>
+        <zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="16646" z="4586" r="100"/>
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="16542" z="4728" r="100"/>
+    </territory>
+    <territory color="1107252480">
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="11220" z="7028" r="100"/>
+        <zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="11444" z="7414" r="100"/>
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="10998" z="6564" r="100"/>
+        <zone name="Water" smin="0" smax="0" dmin="0" dmax="0" x="11801.7" z="6247.5" r="100"/>
+    </territory>
+    <territory color="1073698048">
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="15488" z="8316" r="100"/>
+        <zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="15384" z="8438" r="100"/>
+        <zone name="Graze" smin="0" smax="0" dmin="0" dmax="0" x="15060" z="8364" r="100"/>
+        <zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="15054" z="8578" r="100"/>
+        <zone name="Water" smin="0" smax="0" dmin="0" dmax="0" x="14754" z="8790.1" r="100"/>
+    </territory>
+</territory-type>
