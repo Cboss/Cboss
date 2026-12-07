@@ -1,0 +1,125 @@
+{
+    "version": 3,
+    "positionPools": [
+        {
+            "name": "Military",
+            "comment": "Filled from houses.json building spawns",
+            "positions": [],
+            "spawnBlockingItems": []
+        },
+        {
+            "name": "Farm",
+            "comment": "Filled from houses.json building spawns",
+            "positions": [],
+            "spawnBlockingItems": []
+        },
+        {
+            "name": "Fishing",
+            "comment": "Filled from houses.json building spawns",
+            "positions": [],
+            "spawnBlockingItems": []
+        },
+        {
+            "name": "Civilian",
+            "comment": "Filled from houses.json building spawns",
+            "positions": [],
+            "spawnBlockingItems": []
+        },
+        {
+            "name": "Castle",
+            "comment": "Filled from houses.json building spawns",
+            "positions": [],
+            "spawnBlockingItems": []
+        },
+        {
+            "name": "Industrial",
+            "comment": "Filled from houses.json building spawns",
+            "positions": [],
+            "spawnBlockingItems": []
+        },
+        {
+            "name": "Church",
+            "comment": "Filled from houses.json building spawns",
+            "positions": [],
+            "spawnBlockingItems": []
+        },
+        {
+            "name": "Firefighter",
+            "comment": "Filled from houses.json building spawns",
+            "positions": [],
+            "spawnBlockingItems": []
+        },
+        {
+            "name": "Medical",
+            "comment": "Filled from houses.json building spawns",
+            "positions": [],
+            "spawnBlockingItems": []
+        },
+        {
+            "name": "Police",
+            "comment": "Filled from houses.json building spawns",
+            "positions": [],
+            "spawnBlockingItems": []
+        },
+        {
+            "name": "School",
+            "comment": "Filled from houses.json building spawns",
+            "positions": [],
+            "spawnBlockingItems": []
+        },
+        {
+            "name": "Store",
+            "comment": "Filled from houses.json building spawns",
+            "positions": [],
+            "spawnBlockingItems": []
+        },
+        {
+            "name": "Hunting",
+            "comment": "Filled from houses.json building spawns",
+            "positions": [],
+            "spawnBlockingItems": []
+        },
+        {
+            "name": "Water",
+            "comment": "Filled from houses.json building spawns",
+            "positions": [],
+            "spawnBlockingItems": []
+        },
+        {
+            "name": "Office",
+            "comment": "Filled from houses.json building spawns",
+            "positions": [],
+            "spawnBlockingItems": []
+        },
+        {
+            "name": "Lab",
+            "comment": "Filled from houses.json building spawns",
+            "positions": [],
+            "spawnBlockingItems": []
+        },
+        {
+            "name": "Prison",
+            "comment": "Filled from houses.json building spawns",
+            "positions": [],
+            "spawnBlockingItems": []
+        },
+        {
+            "name": "Ship",
+            "comment": "Filled from houses.json building spawns",
+            "positions": [],
+            "spawnBlockingItems": []
+        },
+        {
+            "name": "Wreck",
+            "comment": "Filled from houses.json building spawns",
+            "positions": [],
+            "spawnBlockingItems": []
+        },
+        {
+            "name": "Underground",
+            "comment": "Filled from houses.json building spawns",
+            "positions": [],
+            "spawnBlockingItems": []
+        }
+    ]
+}

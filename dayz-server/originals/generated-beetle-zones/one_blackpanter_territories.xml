@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<territory-type>
+    <!-- One_BlackPanter: zones copied from jaguar_territories.xml, 2026-11-30 -->
+    <territory color="4294902015">
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="6180" z="16150" r="100"/>
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="6240" z="16230" r="220"/>
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="6220" z="16060" r="150"/>
+    </territory>
+    <territory color="4294902015">
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="6315" z="16440" r="100"/>
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="6375" z="16520" r="220"/>
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="6355" z="16350" r="150"/>
+    </territory>
+    <territory color="4294902015">
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="6075" z="16515" r="100"/>
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="6135" z="16595" r="220"/>
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="6115" z="16425" r="150"/>
+    </territory>
+    <territory color="4294902015">
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="6425" z="16690" r="100"/>
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="6485" z="16770" r="220"/>
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="6465" z="16600" r="150"/>
+    </territory>
+    <territory color="4294902015">
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="6005" z="16775" r="100"/>
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="6065" z="16855" r="220"/>
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="6045" z="16685" r="150"/>
+    </territory>
+    <territory color="4294902015">
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="5830" z="16870" r="100"/>
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="5890" z="16950" r="220"/>
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="5870" z="16780" r="150"/>
+    </territory>
+    <territory color="4294902015">
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="6230" z="17085" r="100"/>
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="6290" z="17165" r="220"/>
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="6270" z="16995" r="150"/>
+    </territory>
+    <territory color="4294902015">
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="5990" z="17280" r="100"/>
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="6050" z="17360" r="220"/>
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="6030" z="17190" r="150"/>
+    </territory>
+    <territory color="4294902015">
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="6110" z="17390" r="100"/>
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="6170" z="17470" r="220"/>
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="6150" z="17300" r="150"/>
+    </territory>
+</territory-type>

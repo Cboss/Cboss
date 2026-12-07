@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<territory-type>
+    <!-- Beetle_Cheetah: zones copied from lion_territories.xml, 2026-11-30 -->
+    <territory color="1073698048">
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="1602" z="1604" r="100"/>
+        <zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="1582" z="1742" r="100"/>
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="1646" z="2174" r="100"/>
+        <zone name="Water" smin="0" smax="0" dmin="0" dmax="0" x="2291.59" z="2781.27" r="100"/>
+    </territory>
+    <territory color="1107252480">
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="18220" z="3204" r="100"/>
+        <zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="18200" z="3180" r="150"/>
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="18094" z="3266" r="100"/>
+        <zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="18110" z="3091.25" r="100"/>
+    </territory>
+    <territory color="1073698048">
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="16086" z="3988" r="100"/>
+        <zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="16350" z="4476" r="100"/>
+    </territory>
+    <territory color="1107252480">
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="18412" z="5144" r="100"/>
+        <zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="17946" z="4780" r="100"/>
+    </territory>
+    <territory color="1073698048">
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="11220" z="7028" r="100"/>
+        <zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="11444" z="7414" r="100"/>
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="10998" z="6564" r="100"/>
+        <zone name="Water" smin="0" smax="0" dmin="0" dmax="0" x="11801.7" z="6247.5" r="100"/>
+    </territory>
+    <territory color="1107252480">
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="6252" z="7854" r="100"/>
+        <zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="6394" z="7956" r="100"/>
+        <zone name="Water" smin="0" smax="0" dmin="0" dmax="0" x="6763.33" z="7280" r="100"/>
+    </territory>
+    <territory color="1073698048">
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="15488" z="8316" r="100"/>
+        <zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="15384" z="8438" r="100"/>
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="15060" z="8364" r="100"/>
+        <zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="15054" z="8578" r="100"/>
+        <zone name="Water" smin="0" smax="0" dmin="0" dmax="0" x="14754" z="8790.1" r="100"/>
+    </territory>
+    <territory color="1107252480">
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="11254" z="10346" r="100"/>
+        <zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="11223.8" z="10182.5" r="100"/>
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="11128" z="10458" r="100"/>
+        <zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="10908" z="10694" r="100"/>
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="10784" z="10488" r="100"/>
+        <zone name="Water" smin="0" smax="0" dmin="0" dmax="0" x="11195.7" z="9207.86" r="100"/>
+    </territory>
+    <territory color="1073698048">
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="15338" z="12890" r="100"/>
+        <zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="15366" z="12702" r="100"/>
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="15396" z="13076" r="100"/>
+        <zone name="Rest" smin="0" smax="0" dmin="0" dmax="0" x="15360" z="12534" r="100"/>
+        <zone name="HuntingGround" smin="0" smax="0" dmin="0" dmax="0" x="15314" z="12396" r="100"/>
+        <zone name="Water" smin="0" smax="0" dmin="0" dmax="0" x="15792" z="13392" r="125"/>
+    </territory>
+</territory-type>
