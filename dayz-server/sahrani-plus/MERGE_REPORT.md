@@ -1739,8 +1739,9 @@ Patched copy of `../originals/sahrani-plus/cfglimitsdefinition.xml` (sha256 `587
 |---|---|---|
 | 1 | define usages `Historical` and `Underground` | used by the SahraniPlus mapgroupproto and types; the 2:07 boot logged 18 'Unknown usage' for them |
 | 2 | define category `vehicleparts` | used by the SahraniPlus mapgroupproto; the 2:07 boot logged 51 'Unknown category' |
+| 3 | +usage HeliCrashMilitary | Defined on the live server (heli crash wreck loot uses it); repo copy was missing it. Found 2026-12-08; exact live placement to be mirrored when the server is reachable |
 
-Master sha256 `20d7248efc23`. Verification: passed.
+Master sha256 `e12be89cb6c3`. Verification: passed.
 
 ## food_types.xml
 
@@ -1946,8 +1947,12 @@ Patched copy of `../originals/sahrani-plus/CustomTypes/OH_Mods/OH_Clothing_types
 | 14 | OH_Tactical_Belt_Camo: min 5 -> 1 (nominal 1) | Boss 2026-12-07: min 5 was above nominal 1 (weekly check flag); set min 1 |
 | 15 | OH_Tactical_Belt_green: min 5 -> 1 (nominal 1) | Boss 2026-12-07: min 5 was above nominal 1 (weekly check flag); set min 1 |
 | 16 | OH_Tactical_Belt_Tan: min 5 -> 1 (nominal 1) | Boss 2026-12-07: min 5 was above nominal 1 (weekly check flag); set min 1 |
+| 17 | OH_mil_jacket_tan: +usage HeliCrashMilitary | Boss's own live edit, kept (Boss 2026-12-08: "keep the tags") |
+| 18 | OH_mil_jacket_black: +usage HeliCrashMilitary | Boss's own live edit, kept (Boss 2026-12-08: "keep the tags") |
+| 19 | OH_mil_pants_tan: +usage HeliCrashMilitary | Boss's own live edit, kept (Boss 2026-12-08: "keep the tags") |
+| 20 | OH_tactical_pants_Green: +usage HeliCrashMilitary | Boss's own live edit, kept (Boss 2026-12-08: "keep the tags") |
 
-Master sha256 `a873e9644b05`. Verification: passed.
+Master sha256 `4352c59c4bea`. Verification: passed.
 
 ## Advanced_Teleports_types.xml
 

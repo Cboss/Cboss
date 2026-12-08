@@ -1265,6 +1265,12 @@
           "replace": "        <category name=\"vehicleparts\"/>\n    </categories>",
           "summary": "define category `vehicleparts`",
           "why": "used by the SahraniPlus mapgroupproto; the 2:07 boot logged 51 'Unknown category'"
+        },
+        {
+          "find": "        <usage name=\"Underground\"/>\n    </usageflags>",
+          "replace": "        <usage name=\"Underground\"/>\n        <usage name=\"HeliCrashMilitary\"/>\n    </usageflags>",
+          "summary": "+usage HeliCrashMilitary",
+          "why": "Defined on the live server (heli crash wreck loot uses it); repo copy was missing it. Found 2026-12-08; exact live placement to be mirrored when the server is reachable"
         }
       ]
     },
@@ -1909,6 +1915,30 @@
           "replace": "<type name=\"OH_Tactical_Belt_Tan\">\n        <nominal>1</nominal>\n        <lifetime>28800</lifetime>\n        <restock>1800</restock>\n        <min>1</min>",
           "summary": "OH_Tactical_Belt_Tan: min 5 -> 1 (nominal 1)",
           "why": "Boss 2026-12-07: min 5 was above nominal 1 (weekly check flag); set min 1"
+        },
+        {
+          "find": "<type name=\"OH_mil_jacket_tan\">\n        <nominal>1</nominal>\n        <lifetime>14400</lifetime>\n        <restock>0</restock>\n        <min>0</min>\n        <quantmin>-1</quantmin>\n        <quantmax>-1</quantmax>\n        <cost>100</cost>\n        <flags count_in_cargo=\"0\" count_in_hoarder=\"0\" count_in_map=\"1\" count_in_player=\"0\" crafted=\"0\" deloot=\"1\"/>\n        <category name=\"clothes\"/>\n        <usage name=\"Military\"/>\n    </type>",
+          "replace": "<type name=\"OH_mil_jacket_tan\">\n        <nominal>1</nominal>\n        <lifetime>14400</lifetime>\n        <restock>0</restock>\n        <min>0</min>\n        <quantmin>-1</quantmin>\n        <quantmax>-1</quantmax>\n        <cost>100</cost>\n        <flags count_in_cargo=\"0\" count_in_hoarder=\"0\" count_in_map=\"1\" count_in_player=\"0\" crafted=\"0\" deloot=\"1\"/>\n        <category name=\"clothes\"/>\n        <usage name=\"Military\"/>\n        <usage name=\"HeliCrashMilitary\"/>\n    </type>",
+          "summary": "OH_mil_jacket_tan: +usage HeliCrashMilitary",
+          "why": "Boss's own live edit, kept (Boss 2026-12-08: \"keep the tags\")"
+        },
+        {
+          "find": "<type name=\"OH_mil_jacket_black\">\n        <nominal>1</nominal>\n        <lifetime>14400</lifetime>\n        <restock>0</restock>\n        <min>0</min>\n        <quantmin>-1</quantmin>\n        <quantmax>-1</quantmax>\n        <cost>100</cost>\n        <flags count_in_cargo=\"0\" count_in_hoarder=\"0\" count_in_map=\"1\" count_in_player=\"0\" crafted=\"0\" deloot=\"1\"/>\n        <category name=\"clothes\"/>\n        <usage name=\"Military\"/>\n    </type>",
+          "replace": "<type name=\"OH_mil_jacket_black\">\n        <nominal>1</nominal>\n        <lifetime>14400</lifetime>\n        <restock>0</restock>\n        <min>0</min>\n        <quantmin>-1</quantmin>\n        <quantmax>-1</quantmax>\n        <cost>100</cost>\n        <flags count_in_cargo=\"0\" count_in_hoarder=\"0\" count_in_map=\"1\" count_in_player=\"0\" crafted=\"0\" deloot=\"1\"/>\n        <category name=\"clothes\"/>\n        <usage name=\"Military\"/>\n        <usage name=\"HeliCrashMilitary\"/>\n    </type>",
+          "summary": "OH_mil_jacket_black: +usage HeliCrashMilitary",
+          "why": "Boss's own live edit, kept (Boss 2026-12-08: \"keep the tags\")"
+        },
+        {
+          "find": "<type name=\"OH_mil_pants_tan\">\n        <nominal>1</nominal>\n        <lifetime>14400</lifetime>\n        <restock>0</restock>\n        <min>0</min>\n        <quantmin>-1</quantmin>\n        <quantmax>-1</quantmax>\n        <cost>100</cost>\n        <flags count_in_cargo=\"0\" count_in_hoarder=\"0\" count_in_map=\"1\" count_in_player=\"0\" crafted=\"0\" deloot=\"1\"/>\n        <category name=\"clothes\"/>\n        <usage name=\"Military\"/>\n    </type>",
+          "replace": "<type name=\"OH_mil_pants_tan\">\n        <nominal>1</nominal>\n        <lifetime>14400</lifetime>\n        <restock>0</restock>\n        <min>0</min>\n        <quantmin>-1</quantmin>\n        <quantmax>-1</quantmax>\n        <cost>100</cost>\n        <flags count_in_cargo=\"0\" count_in_hoarder=\"0\" count_in_map=\"1\" count_in_player=\"0\" crafted=\"0\" deloot=\"1\"/>\n        <category name=\"clothes\"/>\n        <usage name=\"Military\"/>\n        <usage name=\"HeliCrashMilitary\"/>\n    </type>",
+          "summary": "OH_mil_pants_tan: +usage HeliCrashMilitary",
+          "why": "Boss's own live edit, kept (Boss 2026-12-08: \"keep the tags\")"
+        },
+        {
+          "find": "<type name=\"OH_tactical_pants_Green\">\n        <nominal>1</nominal>\n        <lifetime>28800</lifetime>\n        <restock>0</restock>\n        <min>0</min>\n        <quantmin>-1</quantmin>\n        <quantmax>-1</quantmax>\n        <cost>100</cost>\n        <flags count_in_cargo=\"0\" count_in_hoarder=\"0\" count_in_map=\"1\" count_in_player=\"0\" crafted=\"0\" deloot=\"0\"/>\n        <category name=\"clothes\"/>\n        <usage name=\"Military\"/>\n    </type>",
+          "replace": "<type name=\"OH_tactical_pants_Green\">\n        <nominal>1</nominal>\n        <lifetime>28800</lifetime>\n        <restock>0</restock>\n        <min>0</min>\n        <quantmin>-1</quantmin>\n        <quantmax>-1</quantmax>\n        <cost>100</cost>\n        <flags count_in_cargo=\"0\" count_in_hoarder=\"0\" count_in_map=\"1\" count_in_player=\"0\" crafted=\"0\" deloot=\"0\"/>\n        <category name=\"clothes\"/>\n        <usage name=\"Military\"/>\n        <usage name=\"HeliCrashMilitary\"/>\n    </type>",
+          "summary": "OH_tactical_pants_Green: +usage HeliCrashMilitary",
+          "why": "Boss's own live edit, kept (Boss 2026-12-08: \"keep the tags\")"
         }
       ]
     },
