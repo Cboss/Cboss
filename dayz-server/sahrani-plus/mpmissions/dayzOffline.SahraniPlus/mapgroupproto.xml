@@ -6106,9 +6106,9 @@
 						<point pos="-3.165771 -16.946526 6.819825" range="1.038574" height="1.508690" />
 				</container>
 		</group>
-		<group name="Wreck_UH1Y" lootmax="15">
-				<usage name="Military" />
-				<container name="lootFloor" lootmax="15">
+		<group name="Wreck_UH1Y" lootmax="8">
+				<usage name="HeliCrashMilitary" />
+				<container name="lootFloor" lootmax="8">
 						<category name="tools" />
 						<category name="containers" />
 						<category name="clothes" />
@@ -6186,9 +6186,9 @@
 						<point pos="2.554070 -1.697937 4.891639" range="0.925143" height="1.900002" />
 				</container>
 		</group>
-		<group name="Wreck_Mi8_Crashed" lootmax="15">
-				<usage name="Military" />
-				<container name="lootFloor" lootmax="15">
+		<group name="Wreck_Mi8_Crashed" lootmax="8">
+				<usage name="HeliCrashMilitary" />
+				<container name="lootFloor" lootmax="8">
 						<category name="tools" />
 						<category name="containers" />
 						<category name="clothes" />
@@ -11723,6 +11723,10 @@
 					<point pos="20.633995 -0.034305 6.517815" range="1.2" height="2" /> 
 					<point pos="22.548433 -0.034304 -1.498076" range="1.2" height="2" /> 
 			</container>
+			<dispatch>
+				<proxy type="AMS_MedChest_Red" pos="22.85 0.87 6.20" rpy="0.0 90.0 0.0" />
+				<proxy type="AMS_MedChest_Green" pos="-2.95 0.87 7.20" rpy="0.0 -90.0 0.0" />
+			</dispatch>
 		</group>
 		<group name="Land_S_hospoda_mesto" lootmax="7">
 			<usage name="Town" />
@@ -12097,6 +12101,9 @@
 					<point pos="-2.469883 -0.063935 0.877260" range="1.2" height="2" /> 
 					<point pos="-0.106709 -0.063935 1.721459" range="1.2" height="2" /> 
 			</container>
+			<dispatch>
+				<proxy type="AMS_MedChest_Red" pos="3.25 0.84 -1.40" rpy="0.0 90.0 0.0" />
+			</dispatch>
 		</group>
 		<group name="Land_S_Sara_Hasic_zbroj" lootmax="3">
 			<usage name="Farm" />
@@ -16403,6 +16410,9 @@
 					<point pos="7.986435 6.733522 9.063952" range="1.2" height="2" /> 
 					<point pos="4.829399 6.733522 -17.317600" range="1.2" height="2" /> 
 			</container>
+			<dispatch>
+				<proxy type="AMS_MedChest_Red" pos="9.75 0.92 -7.00" rpy="0.0 90.0 0.0" />
+			</dispatch>
 		</group>
 		<group name="Land_z_guardpost01" lootmax="3">
 				<usage name="Military" />
@@ -16671,6 +16681,9 @@
 					<point pos="8.623906 0.445406 -2.442952" range="0.2" height="0.3" /> 
 					<point pos="8.634935 0.814816 -3.180183" range="0.2" height="0.3" /> 
 			</container>
+			<dispatch>
+				<proxy type="AMS_MedChest_Red" pos="5.40 0.86 -7.20" rpy="0.0 180.0 0.0" />
+			</dispatch>
 		</group>
 		<group name="Land_z_helipad_medic" lootmax="4">
 			<usage name="Medic" />

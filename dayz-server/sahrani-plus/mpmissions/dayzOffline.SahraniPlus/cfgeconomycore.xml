@@ -64,6 +64,9 @@ Do not forget to add attribute act="car", if root class represents moveable vehi
 	<ce folder="CustomTypes/BetterFirstAid_Pouches">
 			<file name="Better_First_Aid_Types.xml" type="types" />
 		</ce>
+	<ce folder="CustomTypes/Baysic_Bar_Items">
+			<file name="Baysic_Bar_types.xml" type="types" />
+		</ce>	
 	<ce folder="expansion_ce">
 			<file name="expansion_types.xml" type="types" />
 			<file name="expansion_spawnabletypes.xml" type="spawnabletypes" />
@@ -110,10 +113,10 @@ Do not forget to add attribute act="car", if root class represents moveable vehi
 			<file name="Mystery_Box_types.xml" type="types" />
 			<file name="Bunker_Hideout_types.xml" type="types" />
 		</ce>	
-	<ce folder="CustomTypes/Nemsis">
+<!-- 	<ce folder="CustomTypes/Nemsis">
 			<file name="NM_TYPES.xml" type="types" />
 			<file name="NM_CFGSPAWNABLETYPES.xml" type="spawnabletypes" />
-		</ce>	
+		</ce> -->	
 	<ce folder="CustomTypes/OH_Mods">
 			<file name="furniture_types.xml" type="types" />
 			<file name="OH_Clothing_types.xml" type="types" />
@@ -131,6 +134,7 @@ Do not forget to add attribute act="car", if root class represents moveable vehi
 	<ce folder="CustomTypes/MaharlikaPH_Boats">
 			<file name="maharlikaph_boats_types.xml" type="types" />
 			<file name="maharlikaph_boats_spawnabletypes.xml" type="spawnabletypes" />
+			<file name="maharlikaph_houses.xml" type="types" />
 		</ce>
 	<!-- CustomTypes added 2026-11-29 (Boss: register all unlisted CustomTypes) -->
 	<ce folder="CustomTypes/Cars_CandyVehicles">
@@ -161,6 +165,7 @@ Do not forget to add attribute act="car", if root class represents moveable vehi
 		<file name="types_SubaruImprezaWRXF4.xml" type="types" />
 		<file name="types_WarthogM12S.xml" type="types" />
 		<file name="VWGolfGTI_types.xml" type="types" />
+		<file name="Keys.xml" type="types" />
 	</ce>
 	<ce folder="CustomTypes/DeltaGear">
 		<file name="DeltaGear_Types.xml" type="types" />
@@ -236,36 +241,25 @@ Do not forget to add attribute act="car", if root class represents moveable vehi
 	<ce folder="CustomTypes/PowerGrid">
 		<file name="LFPGtypes.xml" type="types" />
 	</ce>
-	<ce folder="CustomTypes/GraffitiZ">
-		<file name="types_graffiti.xml" type="types" />
-	</ce>
 	<ce folder="CustomTypes/GrenadePack">
 		<file name="types_grenade_pack.xml" type="types" />
-	</ce>
-	<ce folder="CustomTypes/Mass">
-		<file name="Mass_Bags.xml" type="types" />
-		<file name="Mass_Clothing.xml" type="types" />
-		<file name="Mass_Food.xml" type="types" />
-		<file name="Mass_Military_Items.xml" type="types" />
-		<file name="Mass_Military_Vests.xml" type="types" />
-		<file name="Mass_Misc.xml" type="types" />
-		<file name="Mass_Muzzle.xml" type="types" />
-		<file name="Mass_Short_Types.xml" type="types" />
-		<file name="Mass_Weapon_Attachments.xml" type="types" />
-		<file name="Mass_Weapons.xml" type="types" />
 	</ce>
 	<ce folder="CustomTypes/Donut">
 		<file name="types.xml" type="types" />
 		<file name="cfgspawnabletypes.xml" type="spawnabletypes" />
 		<file name="cfgRandomPresets.xml" type="randompresets" />
 	</ce>
-	<ce folder="CustomTypes/New folder">
-		<file name="types (1-12-24).xml" type="types" />
-	</ce>
 	<ce folder="CustomTypes/MuchFoodPack">
 		<file name="types (1-12-24).xml" type="types" />
 	</ce>
 	<ce folder="CustomTypes/LBmaster">
 		<file name="LB_LC_Keys_types.xml" type="types" />
+	</ce>
+    <ce folder="CustomTypes/Ice_Packs">
+        <file name="types_shgelo.xml" type="types" />
+    </ce>
+	<ce folder="CustomTypes/AdvancedMedicalSupplies">
+		<file name="types_AMS.xml" type="types" />
+		<file name="cfgspawnabletypes_AMS.xml" type="spawnabletypes" />
 	</ce>
 </economycore>

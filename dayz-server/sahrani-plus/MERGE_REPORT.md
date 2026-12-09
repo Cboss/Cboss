@@ -18,7 +18,18 @@ Master sha256 `93c1e2b43f54`. Verification: passed.
 
 ## mapgroupproto.xml
 
-Unchanged copy of `../originals/sahraniplus-economy/mapgroupproto.xml` (sha256 `95bcf9b8d36d`). SahraniPlus economy version: matches the installed SahraniPlus 2.0 terrain (Land_S_* buildings); the older map files use Land_smd_* buildings that aren't in the mod (checked on the server 2026-11-27)
+Patched copy of `../originals/sahraniplus-economy/mapgroupproto.xml` (sha256 `95bcf9b8d36d`) → `mpmissions/dayzOffline.SahraniPlus/mapgroupproto.xml`.
+
+| # | Change | Why |
+|---|---|---|
+| 1 | Wreck_UH1Y: usage Military -> HeliCrashMilitary, lootmax 15 -> 8 | Boss's live edit (heli crash loot); mirrored 2026-12-09 |
+| 2 | Wreck_Mi8_Crashed: usage Military -> HeliCrashMilitary, lootmax 15 -> 8 | Boss's live edit (heli crash loot); mirrored 2026-12-09 |
+| 3 | Land_S_hospital: 2 AMS med chests (AMS_MedChest_Red, AMS_MedChest_Green) | Boss 2026-12-09: place the AMS med chests in Sahrani buildings; live 2026-12-09 |
+| 4 | Land_S_PoliceStation_small: 1 AMS med chest (AMS_MedChest_Red) | Boss 2026-12-09: place the AMS med chests in Sahrani buildings; live 2026-12-09 |
+| 5 | Land_z_FireDep: 1 AMS med chest (AMS_MedChest_Red) | Boss 2026-12-09: place the AMS med chests in Sahrani buildings; live 2026-12-09 |
+| 6 | Land_Z_PoliceStation_big: 1 AMS med chest (AMS_MedChest_Red) | Boss 2026-12-09: place the AMS med chests in Sahrani buildings; live 2026-12-09 |
+
+Master sha256 `d1d41075ff26`. Verification: passed.
 
 ## mapclusterproto.xml
 
@@ -1740,8 +1751,10 @@ Patched copy of `../originals/sahrani-plus/cfglimitsdefinition.xml` (sha256 `587
 |---|---|---|
 | 1 | define usages `Historical` and `Underground` | used by the SahraniPlus mapgroupproto and types; the 2:07 boot logged 18 'Unknown usage' for them |
 | 2 | define category `vehicleparts` | used by the SahraniPlus mapgroupproto; the 2:07 boot logged 51 'Unknown category' |
+| 3 | +usage HeliCrashMilitary | Defined on the live server (heli crash wreck loot uses it); repo copy was missing it. Found 2026-12-08; exact live placement to be mirrored when the server is reachable |
+| 4 | +category amsmedchest | used by the Advanced Medical Supplies types (med chest); live 2026-12-09 (Boss OK) |
 
-Master sha256 `20d7248efc23`. Verification: passed.
+Master sha256 `03b62cdc46dd`. Verification: passed.
 
 ## food_types.xml
 
@@ -1770,8 +1783,16 @@ Patched copy of `../originals/sahrani-plus/cfgeconomycore.xml` (sha256 `8b088584
 | 9 | BRDK creature pack types off | Boss 2026-11-30: creatures 'not realistic', removed everywhere; BRDK_ZMB_type.xml is all ZMB_PACK_01 creature zombies |
 | 10 | BRDK ZMB_PACK_01 creature zombie types off | Boss 2026-11-30: creatures 'not realistic', removed everywhere; BRDK_ZMB_type.xml is all ZMB_PACK_01 creature zombies |
 | 11 | mirror Boss's New folder + MuchFoodPack blocks; register LB_LC_Keys_types.xml | live 2026-12-03 (LB chest keys, Boss: go with that); New folder/MuchFoodPack added by Boss on the server |
+| 12 | mirror Boss's CustomTypes/Baysic_Bar_Items block | Boss's live edit; live 2026-12-09 (repo had lagged the server) |
+| 13 | Nemsis block commented out | Nemsis mod dropped by Boss 2026-12-01; live 2026-12-09 (repo had lagged the server) |
+| 14 | register maharlikaph_houses.xml | Boss's live edit; live 2026-12-09 (repo had lagged the server) |
+| 15 | register Keys.xml in the CZ cars folder | Boss's live edit; live 2026-12-09 (repo had lagged the server) |
+| 16 | GraffitiZ block removed | removed by Boss on the server; live 2026-12-09 (repo had lagged the server) |
+| 17 | Mass block removed | removed by Boss on the server; live 2026-12-09 (repo had lagged the server) |
+| 18 | `New folder` block removed | removed by Boss on the server; live 2026-12-09 (repo had lagged the server) |
+| 19 | mirror Boss's Ice_Packs block; register CustomTypes/AdvancedMedicalSupplies types + spawnabletypes | Ice_Packs is Boss's live edit; AMS added live 2026-12-09 (Boss OK) |
 
-Master sha256 `2b7b40793aab`. Verification: passed.
+Master sha256 `34684bddbdfe`. Verification: passed.
 
 ## cfgeventspawns.xml
 

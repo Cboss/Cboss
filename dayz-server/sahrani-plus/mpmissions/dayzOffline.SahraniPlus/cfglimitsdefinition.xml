@@ -40,6 +40,7 @@
         <category name="civilianguns"/>
         <category name="civilian"/>
         <category name="boat"/>
+        <category name="amsmedchest"/>
         
         
         <category name="vehicleparts"/>
@@ -89,6 +90,7 @@
         <usage name="DRS"/>
         <usage name="Historical"/>
         <usage name="Underground"/>
+        <usage name="HeliCrashMilitary"/>
     </usageflags>
     <valueflags>
         <value name="Tier1"/>
