@@ -1,0 +1,668 @@
+[
+  {
+    "name": "AntiChemInjector",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.05,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "BandageDressing",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.5,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "BloodBagEmpty",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.25,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "BloodTestKit",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.12,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "CharcoalTablets",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.25,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "DisinfectantAlcohol",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 1.0,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "DisinfectantSpray",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.38,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "Epinephrine",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.38,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "FirstAidKit",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.19,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "IodineTincture",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.5,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "Morphine",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.19,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "PainkillerTablets",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.25,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "PurificationTablets",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.62,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "SalineBag",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.31,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "StartKitIV",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.38,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "TetracyclineAntibiotics",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.25,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "Thermometer",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.5,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "VitaminBottle",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.5,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "OH_InjectRED",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.35,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "Better_First_Aid_Small_Tropic",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.15,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "Better_First_Aid_Mini_Splinterdark",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.15,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "MedPlus_Ibuprofene",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.35,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "Better_First_Aid_Mini_DPM",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.15,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "MP_Spinello",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.35,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "Better_First_Aid_Mini_Yeger",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.15,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "Better_First_Aid_Big_Flt",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.15,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "Better_First_Aid_Mini_Splinter",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.15,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "Better_First_Aid_Big_Atacs",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.15,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "LabCoat",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.35,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "Better_First_Aid_Big_DPM",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.15,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "MP_AntiZedInjector",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.35,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "Better_First_Aid_Big_Tropic",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.15,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "MP_Crucifix",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.35,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "Better_First_Aid_Small_Partizan",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.15,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "Better_First_Aid_Mini_Flt",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.15,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "Better_First_Aid_Small_Splinterdark",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.15,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "OH_InjectGreen",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.35,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "MedPlus_Diazepam",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.35,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "MP_Piss",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.35,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "MedPlus_Vikasol",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.35,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "Better_First_Aid_Small_Yeger",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.15,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "MedPlus_AntiRad",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.35,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "Better_First_Aid_Small_Flt",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.15,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "MP_MedicalBag",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.35,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "Better_First_Aid_Mini_Tropic",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.15,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "OH_InjectOrange",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.35,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "SalineBagIV",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.35,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "MP_HP_Recover",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.35,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "Better_First_Aid_Big_Splinterdark",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.15,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "MedPlus_Soap",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.35,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "MedPlus_FastBandage",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.35,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "Better_First_Aid_Mini_Partizan",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.15,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "MP_Sigaretta",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.35,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "Better_First_Aid_Big_Woodland",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.15,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "Better_First_Aid_Mini_Atacs",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.15,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "Better_First_Aid_Big_Splinter",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.15,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "Better_First_Aid_Big_Partizan",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.15,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "MP_Monster",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.35,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "MP_SurgeryKit",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.35,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "MedPlus_Ematogel",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.35,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "Better_First_Aid_Small_Splinter",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.15,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "Better_First_Aid_Small_DPM",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.15,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "BloodBagFull",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.35,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "Better_First_Aid_Mini_Woodland",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.15,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "Better_First_Aid_Small_Woodland",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.15,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "MP_BP_Recover",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.35,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "OH_InjectBlue",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.35,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "BloodBagIV",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.35,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "MedPlus_Naxalone",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.35,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "Better_First_Aid_Small_Atacs",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.15,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "Better_First_Aid_Big_Yeger",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.15,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "SHGL_FrascoNitrato",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.2,
+    "minHealth": 0.6,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "SHGL_FrascoReagente",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.2,
+    "minHealth": 0.6,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "SHGL_BolsaGelo",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.2,
+    "minHealth": 0.6,
+    "maxHealth": 1.0,
+    "attachments": []
+  }
+]

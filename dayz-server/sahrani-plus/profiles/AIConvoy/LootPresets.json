@@ -234,51 +234,6 @@
       "spawnIn": "cargo"
     },
     {
-      "presetName": "AIConvoy_W_RugerPrecision",
-      "itemname": "Mass_RugerPrecision",
-      "items": [],
-      "chance": 0.02,
-      "individualChance": 0,
-      "minSpawnTries": 1,
-      "maxSpawnTries": 1,
-      "allowDuplicates": 0,
-      "quantmin": -1,
-      "quantmax": -1,
-      "lootHealthMin": -1,
-      "lootHealthMax": -1,
-      "spawnIn": "cargo"
-    },
-    {
-      "presetName": "AIConvoy_M_RugerPrecisionMag",
-      "itemname": "Mass_Mag_RugerPrecision_10Rnd",
-      "items": [],
-      "chance": 0.02,
-      "individualChance": 0,
-      "minSpawnTries": 1,
-      "maxSpawnTries": 1,
-      "allowDuplicates": 0,
-      "quantmin": -1,
-      "quantmax": -1,
-      "lootHealthMin": -1,
-      "lootHealthMax": -1,
-      "spawnIn": "cargo"
-    },
-    {
-      "presetName": "AIConvoy_M_338Box",
-      "itemname": "AmmoBox_338Mass",
-      "items": [],
-      "chance": 0.02,
-      "individualChance": 0,
-      "minSpawnTries": 1,
-      "maxSpawnTries": 1,
-      "allowDuplicates": 0,
-      "quantmin": -1,
-      "quantmax": -1,
-      "lootHealthMin": -1,
-      "lootHealthMax": -1,
-      "spawnIn": "cargo"
-    },
-    {
       "presetName": "AIConvoy_K_MilitaryArmory",
       "itemname": "LB_LC_Key1_Red",
       "items": [],
@@ -1122,7 +1077,10 @@
         "AIConvoy_M_Morphine",
         "AIConvoy_M_Epi",
         "AIConvoy_M_Saline",
-        "AIConvoy_M_Blood"
+        "AIConvoy_M_Blood",
+        "SHGL_FrascoNitrato",
+        "SHGL_FrascoReagente",
+        "SHGL_BolsaGelo"
       ],
       "chance": 0.5,
       "individualChance": 0,
