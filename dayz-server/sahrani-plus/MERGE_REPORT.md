@@ -1489,7 +1489,7 @@ Verification: passed. Line endings: LF, as in the map file.
 |---|---|---|
 | 1 | new event AmbientDuck (BRDK_Duck_nml 2-5, max 60), before AmbientHen | Boss 2026-11-29: no duck event, make one by all water and islands. Live since 2026-11-30 (CBB01BE4) |
 | 2 | new events AnimalBuffalo, AnimalBrahman, AnimalRatel, AnimalWildDog, AmbientLizard | Boss 2026-11-29 new animals; live 2026-11-30 (063773E5) |
-| 3 | 3 events: AnimalBeetleRhino, AnimalOneCamel, AnimalBeetleCheetah | Boss 2026-11-29 new animal mods; live 2026-11-30 (171FE736) |
+| 3 | 2 events: AnimalBeetleRhino, AnimalOneCamel (AnimalBeetleCheetah removed 2026-12-09: Cheetah mod dropped) | Boss 2026-11-29 new animal mods; live 2026-11-30 (171FE736) |
 | 4 | AnimalJaguar: add One_BlackPanter child (max 1, min 0) | Boss 2026-11-30 card: DZTigerGroupBeh never spawned them, add to BRDK tiger/jaguar events. Live 12F429CE |
 | 5 | AnimalBengalTiger: add Beetle_tiger child (max 1, min 0) | Boss 2026-11-30 card: DZTigerGroupBeh never spawned them, add to BRDK tiger/jaguar events. Live 12F429CE |
 | 6 | AnimalRhinoceros nominal 4 -> 2 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
@@ -1515,32 +1515,31 @@ Verification: passed. Line endings: LF, as in the map file.
 | 26 | AnimalWildDog nominal 5 -> 3 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
 | 27 | AnimalBeetleRhino nominal 3 -> 2 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
 | 28 | AnimalOneCamel nominal 4 -> 3 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
-| 29 | AnimalBeetleCheetah nominal 4 -> 2 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
-| 30 | AnimalDeer nominal 9 -> 7 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
-| 31 | AnimalGoat nominal 6 -> 5 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
-| 32 | AnimalPig nominal 4 -> 3 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
-| 33 | AnimalRoeDeer nominal 10 -> 8 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
-| 34 | AnimalSheep nominal 4 -> 3 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
-| 35 | AnimalWolf nominal 14 -> 7 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
-| 36 | InfectedArmyNorth: +3 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
-| 37 | InfectedArmySouth: +3 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
-| 38 | InfectedArmyHardNorth: +4 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
-| 39 | InfectedArmyHardSouth: +4 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
-| 40 | InfectedCity: +35 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
-| 41 | InfectedCityTier1: +19 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
-| 42 | InfectedFirefighterNorth: +3 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
-| 43 | InfectedFirefighterSouth: +3 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
-| 44 | InfectedIndustrial: +7 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
-| 45 | InfectedMedic: +11 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
-| 46 | InfectedNBC: +2 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
-| 47 | InfectedNBCYellow: +2 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
-| 48 | InfectedPoliceNorth: +17 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
-| 49 | InfectedPoliceSouth: +17 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
-| 50 | InfectedReligious: +4 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
-| 51 | InfectedSolitude: +12 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
-| 52 | InfectedVillage: +19 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
-| 53 | InfectedVillageTier1: +19 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
-| 54 | StaticHeliCrash: Mi8/UH1Y wreck lootmax/lootmin 15/10 -> 8/4 | live change found 2026-12-01 (mirrored so repo = live) |
+| 29 | AnimalDeer nominal 9 -> 7 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
+| 30 | AnimalGoat nominal 6 -> 5 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
+| 31 | AnimalPig nominal 4 -> 3 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
+| 32 | AnimalRoeDeer nominal 10 -> 8 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
+| 33 | AnimalSheep nominal 4 -> 3 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
+| 34 | AnimalWolf nominal 14 -> 7 | Boss 2026-11-30 01:29: too many animals, lower nominals (predators ~half, others ~3/4; packs kept). Live C96FF2FD |
+| 35 | InfectedArmyNorth: +3 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
+| 36 | InfectedArmySouth: +3 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
+| 37 | InfectedArmyHardNorth: +4 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
+| 38 | InfectedArmyHardSouth: +4 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
+| 39 | InfectedCity: +35 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
+| 40 | InfectedCityTier1: +19 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
+| 41 | InfectedFirefighterNorth: +3 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
+| 42 | InfectedFirefighterSouth: +3 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
+| 43 | InfectedIndustrial: +7 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
+| 44 | InfectedMedic: +11 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
+| 45 | InfectedNBC: +2 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
+| 46 | InfectedNBCYellow: +2 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
+| 47 | InfectedPoliceNorth: +17 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
+| 48 | InfectedPoliceSouth: +17 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
+| 49 | InfectedReligious: +4 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
+| 50 | InfectedSolitude: +12 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
+| 51 | InfectedVillage: +19 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
+| 52 | InfectedVillageTier1: +19 Donuts_ zombie children (~25% of event weight) | Boss 2026-12-01 23:17: Donut zombies into village/city/police/military spawns (fantasy clown/devil skipped) |
+| 53 | StaticHeliCrash: Mi8/UH1Y wreck lootmax/lootmin 15/10 -> 8/4 | live change found 2026-12-01 (mirrored so repo = live) |
 
 ## globals.xml
 
@@ -1566,10 +1565,10 @@ Patched copy of `../originals/sahrani-plus/cfgenvironment.xml` (sha256 `851b838c
 | 5 | AmbientDuck territory (BRDK_Duck_nml, globalCountMax 60) | Boss 2026-11-29 duck event; live 2026-11-30 |
 | 6 | load lizard/buffalo/brahman/ratel/wilddog territory files | Boss 2026-11-29: add monitor lizard, buffalo, Brahman, honey badger, wild dogs; live 2026-11-30 |
 | 7 | Buffalo/Brahman/Ratel/WildDog herd territories + AmbientLizard (max 20) | Boss 2026-11-29 new animals; live 2026-11-30 |
-| 8 | load 5 Beetle/Cheetah territory files | Boss 2026-11-29 new animal mods; live 2026-11-30 |
-| 9 | BeetleRhino/OneCamel/BeetleCheetah territories (own AI behaviours per mod README) | Boss 2026-11-29 new animal mods; live 2026-11-30 |
+| 8 | load Beetle/One territory files (Cheetah removed 2026-12-09) | Boss 2026-11-29 new animal mods; live 2026-11-30 |
+| 9 | BeetleRhino/OneCamel territories (own AI behaviours per mod README; BeetleCheetah removed 2026-12-09) | Boss 2026-11-29 new animal mods; live 2026-11-30 |
 
-Master sha256 `31c66e3b97d9`. Verification: passed.
+Master sha256 `7d11c5a04a62`. Verification: passed.
 
 ## duck_territories.xml
 
@@ -1621,7 +1620,13 @@ Master sha256 `76cfae5699ef`. Verification: passed.
 
 ## types_animals.xml
 
-Unchanged copy of `../originals/beetle-animals/types_animals.xml` (sha256 `89c76c3d3015`). BeetleAnimalPack + Cheetah types (5), registered 2026-11-30
+Patched copy of `../originals/beetle-animals/types_animals.xml` (sha256 `89c76c3d3015`) → `mpmissions/dayzOffline.SahraniPlus/CustomTypes/BeetleAnimals/types_animals.xml`.
+
+| # | Change | Why |
+|---|---|---|
+| 1 | remove Beetle_Cheetah type | Boss removed the Cheetah mod (@3823913708) from the server 2026-12-09 |
+
+Master sha256 `9103f2373205`. Verification: passed.
 
 ## LFPGtypes.xml
 
@@ -1642,10 +1647,6 @@ Unchanged copy of `../originals/generated-beetle-zones/one_blackpanter_territori
 ## one_camel_territories.xml
 
 Unchanged copy of `../originals/generated-beetle-zones/one_camel_territories.xml` (sha256 `1bb6999b683a`). zones copied from the neighbour animal on the live server 2026-11-30
-
-## beetle_cheetah_territories.xml
-
-Unchanged copy of `../originals/generated-beetle-zones/beetle_cheetah_territories.xml` (sha256 `eeafdd4a7ae6`). zones copied from the neighbour animal on the live server 2026-11-30
 
 ## lion_territories.xml
 
