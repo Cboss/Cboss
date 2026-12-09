@@ -664,5 +664,203 @@
     "minHealth": 0.6,
     "maxHealth": 1.0,
     "attachments": []
+  },
+  {
+    "name": "AMS_FirstAidKit",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.2,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "AMS_BandageBox",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.15,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "AMS_Bandage",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.4,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "AMS_Absorbent",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.3,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "AMS_BandageTape",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.25,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "AMS_AntiSept",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.3,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "AMS_Ai2",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.12,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "AMS_Polaris",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.2,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "AMS_Aspirin",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.25,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "AMS_Poter",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.15,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "AMS_Vikasol",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.15,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "AMS_Energy",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.2,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "AMS_Narcotics",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.1,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "AMS_Tourniquet",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.2,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "AMS_Methadone",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.1,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "AMS_BandAid",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.3,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "AMS_Splint",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.2,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "AMS_MFAK",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.12,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "AMS_POX",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.1,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "AMS_GasMaskGP21_Filter",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.12,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "AMS_Heatpack",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.25,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
+  },
+  {
+    "name": "AMS_WaterStraw",
+    "quantity": 1,
+    "amount": 0,
+    "chance": 0.12,
+    "minHealth": 0.5,
+    "maxHealth": 1.0,
+    "attachments": []
   }
 ]

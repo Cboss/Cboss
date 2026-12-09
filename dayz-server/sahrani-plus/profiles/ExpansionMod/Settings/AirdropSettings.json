@@ -2587,6 +2587,60 @@
           "Max": 1,
           "Min": 0,
           "Variants": []
+        },
+        {
+          "Name": "AMS_FirstAidKit",
+          "Chance": 0.1,
+          "Attachments": [],
+          "QuantityPercent": -1.0,
+          "Max": -1,
+          "Min": 0,
+          "Variants": []
+        },
+        {
+          "Name": "AMS_Bandage",
+          "Chance": 0.15,
+          "Attachments": [],
+          "QuantityPercent": -1.0,
+          "Max": -1,
+          "Min": 0,
+          "Variants": []
+        },
+        {
+          "Name": "AMS_AntiSept",
+          "Chance": 0.1,
+          "Attachments": [],
+          "QuantityPercent": -1.0,
+          "Max": -1,
+          "Min": 0,
+          "Variants": []
+        },
+        {
+          "Name": "AMS_BandAid",
+          "Chance": 0.1,
+          "Attachments": [],
+          "QuantityPercent": -1.0,
+          "Max": -1,
+          "Min": 0,
+          "Variants": []
+        },
+        {
+          "Name": "AMS_Heatpack",
+          "Chance": 0.1,
+          "Attachments": [],
+          "QuantityPercent": -1.0,
+          "Max": -1,
+          "Min": 0,
+          "Variants": []
+        },
+        {
+          "Name": "AMS_WaterStraw",
+          "Chance": 0.1,
+          "Attachments": [],
+          "QuantityPercent": -1.0,
+          "Max": -1,
+          "Min": 0,
+          "Variants": []
         }
       ]
     },
@@ -3752,6 +3806,213 @@
           "Attachments": [],
           "QuantityPercent": -1.0,
           "Max": 1,
+          "Min": 0,
+          "Variants": []
+        },
+        {
+          "Name": "AMS_FirstAidKit",
+          "Chance": 0.25,
+          "Attachments": [],
+          "QuantityPercent": -1.0,
+          "Max": -1,
+          "Min": 0,
+          "Variants": []
+        },
+        {
+          "Name": "AMS_BandageBox",
+          "Chance": 0.2,
+          "Attachments": [],
+          "QuantityPercent": -1.0,
+          "Max": -1,
+          "Min": 0,
+          "Variants": []
+        },
+        {
+          "Name": "AMS_Bandage",
+          "Chance": 0.3,
+          "Attachments": [],
+          "QuantityPercent": -1.0,
+          "Max": -1,
+          "Min": 0,
+          "Variants": []
+        },
+        {
+          "Name": "AMS_Absorbent",
+          "Chance": 0.25,
+          "Attachments": [],
+          "QuantityPercent": -1.0,
+          "Max": -1,
+          "Min": 0,
+          "Variants": []
+        },
+        {
+          "Name": "AMS_BandageTape",
+          "Chance": 0.2,
+          "Attachments": [],
+          "QuantityPercent": -1.0,
+          "Max": -1,
+          "Min": 0,
+          "Variants": []
+        },
+        {
+          "Name": "AMS_AntiSept",
+          "Chance": 0.25,
+          "Attachments": [],
+          "QuantityPercent": -1.0,
+          "Max": -1,
+          "Min": 0,
+          "Variants": []
+        },
+        {
+          "Name": "AMS_Ai2",
+          "Chance": 0.15,
+          "Attachments": [],
+          "QuantityPercent": -1.0,
+          "Max": -1,
+          "Min": 0,
+          "Variants": []
+        },
+        {
+          "Name": "AMS_Polaris",
+          "Chance": 0.15,
+          "Attachments": [],
+          "QuantityPercent": -1.0,
+          "Max": -1,
+          "Min": 0,
+          "Variants": []
+        },
+        {
+          "Name": "AMS_Aspirin",
+          "Chance": 0.2,
+          "Attachments": [],
+          "QuantityPercent": -1.0,
+          "Max": -1,
+          "Min": 0,
+          "Variants": []
+        },
+        {
+          "Name": "AMS_Poter",
+          "Chance": 0.15,
+          "Attachments": [],
+          "QuantityPercent": -1.0,
+          "Max": -1,
+          "Min": 0,
+          "Variants": []
+        },
+        {
+          "Name": "AMS_Vikasol",
+          "Chance": 0.15,
+          "Attachments": [],
+          "QuantityPercent": -1.0,
+          "Max": -1,
+          "Min": 0,
+          "Variants": []
+        },
+        {
+          "Name": "AMS_Energy",
+          "Chance": 0.15,
+          "Attachments": [],
+          "QuantityPercent": -1.0,
+          "Max": -1,
+          "Min": 0,
+          "Variants": []
+        },
+        {
+          "Name": "AMS_Narcotics",
+          "Chance": 0.1,
+          "Attachments": [],
+          "QuantityPercent": -1.0,
+          "Max": -1,
+          "Min": 0,
+          "Variants": []
+        },
+        {
+          "Name": "AMS_Tourniquet",
+          "Chance": 0.2,
+          "Attachments": [],
+          "QuantityPercent": -1.0,
+          "Max": -1,
+          "Min": 0,
+          "Variants": []
+        },
+        {
+          "Name": "AMS_Methadone",
+          "Chance": 0.1,
+          "Attachments": [],
+          "QuantityPercent": -1.0,
+          "Max": -1,
+          "Min": 0,
+          "Variants": []
+        },
+        {
+          "Name": "AMS_BandAid",
+          "Chance": 0.25,
+          "Attachments": [],
+          "QuantityPercent": -1.0,
+          "Max": -1,
+          "Min": 0,
+          "Variants": []
+        },
+        {
+          "Name": "AMS_Splint",
+          "Chance": 0.2,
+          "Attachments": [],
+          "QuantityPercent": -1.0,
+          "Max": -1,
+          "Min": 0,
+          "Variants": []
+        },
+        {
+          "Name": "AMS_MFAK",
+          "Chance": 0.15,
+          "Attachments": [],
+          "QuantityPercent": -1.0,
+          "Max": -1,
+          "Min": 0,
+          "Variants": []
+        },
+        {
+          "Name": "AMS_POX",
+          "Chance": 0.1,
+          "Attachments": [],
+          "QuantityPercent": -1.0,
+          "Max": -1,
+          "Min": 0,
+          "Variants": []
+        },
+        {
+          "Name": "AMS_GasMaskGP21",
+          "Chance": 0.1,
+          "Attachments": [],
+          "QuantityPercent": -1.0,
+          "Max": -1,
+          "Min": 0,
+          "Variants": []
+        },
+        {
+          "Name": "AMS_GasMaskGP21_Filter",
+          "Chance": 0.15,
+          "Attachments": [],
+          "QuantityPercent": -1.0,
+          "Max": -1,
+          "Min": 0,
+          "Variants": []
+        },
+        {
+          "Name": "AMS_Heatpack",
+          "Chance": 0.2,
+          "Attachments": [],
+          "QuantityPercent": -1.0,
+          "Max": -1,
+          "Min": 0,
+          "Variants": []
+        },
+        {
+          "Name": "AMS_WaterStraw",
+          "Chance": 0.1,
+          "Attachments": [],
+          "QuantityPercent": -1.0,
+          "Max": -1,
           "Min": 0,
           "Variants": []
         }
@@ -7954,6 +8215,60 @@
           "Max": 1,
           "Min": 0,
           "Variants": []
+        },
+        {
+          "Name": "AMS_MFAK",
+          "Chance": 0.15,
+          "Attachments": [],
+          "QuantityPercent": -1.0,
+          "Max": -1,
+          "Min": 0,
+          "Variants": []
+        },
+        {
+          "Name": "AMS_Tourniquet",
+          "Chance": 0.15,
+          "Attachments": [],
+          "QuantityPercent": -1.0,
+          "Max": -1,
+          "Min": 0,
+          "Variants": []
+        },
+        {
+          "Name": "AMS_Ai2",
+          "Chance": 0.1,
+          "Attachments": [],
+          "QuantityPercent": -1.0,
+          "Max": -1,
+          "Min": 0,
+          "Variants": []
+        },
+        {
+          "Name": "AMS_NBCPouch",
+          "Chance": 0.05,
+          "Attachments": [],
+          "QuantityPercent": -1.0,
+          "Max": -1,
+          "Min": 0,
+          "Variants": []
+        },
+        {
+          "Name": "AMS_NBCPouch_Green",
+          "Chance": 0.05,
+          "Attachments": [],
+          "QuantityPercent": -1.0,
+          "Max": -1,
+          "Min": 0,
+          "Variants": []
+        },
+        {
+          "Name": "AMS_NBCPouch_Black",
+          "Chance": 0.05,
+          "Attachments": [],
+          "QuantityPercent": -1.0,
+          "Max": -1,
+          "Min": 0,
+          "Variants": []
         }
       ]
     },
@@ -11424,6 +11739,60 @@
           "Attachments": [],
           "QuantityPercent": -1.0,
           "Max": 1,
+          "Min": 0,
+          "Variants": []
+        },
+        {
+          "Name": "AMS_MFAK",
+          "Chance": 0.15,
+          "Attachments": [],
+          "QuantityPercent": -1.0,
+          "Max": -1,
+          "Min": 0,
+          "Variants": []
+        },
+        {
+          "Name": "AMS_Tourniquet",
+          "Chance": 0.15,
+          "Attachments": [],
+          "QuantityPercent": -1.0,
+          "Max": -1,
+          "Min": 0,
+          "Variants": []
+        },
+        {
+          "Name": "AMS_Ai2",
+          "Chance": 0.1,
+          "Attachments": [],
+          "QuantityPercent": -1.0,
+          "Max": -1,
+          "Min": 0,
+          "Variants": []
+        },
+        {
+          "Name": "AMS_GasMaskGP21",
+          "Chance": 0.05,
+          "Attachments": [],
+          "QuantityPercent": -1.0,
+          "Max": -1,
+          "Min": 0,
+          "Variants": []
+        },
+        {
+          "Name": "AMS_GasMaskGP21_Filter",
+          "Chance": 0.1,
+          "Attachments": [],
+          "QuantityPercent": -1.0,
+          "Max": -1,
+          "Min": 0,
+          "Variants": []
+        },
+        {
+          "Name": "AMS_Heatpack",
+          "Chance": 0.15,
+          "Attachments": [],
+          "QuantityPercent": -1.0,
+          "Max": -1,
           "Min": 0,
           "Variants": []
         }

@@ -258,4 +258,8 @@ Do not forget to add attribute act="car", if root class represents moveable vehi
     <ce folder="CustomTypes/Ice_Packs">
         <file name="types_shgelo.xml" type="types" />
     </ce>
+	<ce folder="CustomTypes/AdvancedMedicalSupplies">
+		<file name="types_AMS.xml" type="types" />
+		<file name="cfgspawnabletypes_AMS.xml" type="spawnabletypes" />
+	</ce>
 </economycore>

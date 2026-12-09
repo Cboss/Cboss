@@ -40,6 +40,7 @@
         <category name="civilianguns"/>
         <category name="civilian"/>
         <category name="boat"/>
+        <category name="amsmedchest"/>
         
         
         <category name="vehicleparts"/>

@@ -547,7 +547,11 @@
         "SodaCan_Kvass",
         "Rice",
         "Rope",
-        "Screwdriver"
+        "Screwdriver",
+        "AMS_Bandage",
+        "AMS_BandAid",
+        "AMS_AntiSept",
+        "AMS_Heatpack"
       ],
       "AI_Loot_Special": [
         "NailBox",
@@ -1041,6 +1045,36 @@
         },
         {
           "ClassName": "SHGL_BolsaGelo",
+          "Attach": [],
+          "Contents": []
+        },
+        {
+          "ClassName": "AMS_FirstAidKit",
+          "Attach": [],
+          "Contents": []
+        },
+        {
+          "ClassName": "AMS_BandageBox",
+          "Attach": [],
+          "Contents": []
+        },
+        {
+          "ClassName": "AMS_MFAK",
+          "Attach": [],
+          "Contents": []
+        },
+        {
+          "ClassName": "AMS_Ai2",
+          "Attach": [],
+          "Contents": []
+        },
+        {
+          "ClassName": "AMS_Tourniquet",
+          "Attach": [],
+          "Contents": []
+        },
+        {
+          "ClassName": "AMS_Splint",
           "Attach": [],
           "Contents": []
         }
