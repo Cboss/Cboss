@@ -1262,6 +1262,18 @@
           "replace": "        <category name=\"vehicleparts\"/>\n    </categories>",
           "summary": "define category `vehicleparts`",
           "why": "used by the SahraniPlus mapgroupproto; the 2:07 boot logged 51 'Unknown category'"
+        },
+        {
+          "find": "        <usage name=\"Underground\"/>\n    </usageflags>",
+          "replace": "        <usage name=\"Underground\"/>\n        <usage name=\"HeliCrashMilitary\"/>\n    </usageflags>",
+          "summary": "+usage HeliCrashMilitary",
+          "why": "Defined on the live server (heli crash wreck loot uses it); repo copy was missing it. Found 2026-12-08; exact live placement to be mirrored when the server is reachable"
+        },
+        {
+          "find": "        <category name=\"boat\"/>\n",
+          "replace": "        <category name=\"boat\"/>\n        <category name=\"amsmedchest\"/>\n",
+          "summary": "+category amsmedchest",
+          "why": "used by the Advanced Medical Supplies types (med chest); live 2026-12-09 (Boss OK)"
         }
       ]
     },
@@ -1346,6 +1358,54 @@
           "replace": "\t<ce folder=\"CustomTypes/New folder\">\n\t\t<file name=\"types (1-12-24).xml\" type=\"types\" />\n\t</ce>\n\t<ce folder=\"CustomTypes/MuchFoodPack\">\n\t\t<file name=\"types (1-12-24).xml\" type=\"types\" />\n\t</ce>\n\t<ce folder=\"CustomTypes/LBmaster\">\n\t\t<file name=\"LB_LC_Keys_types.xml\" type=\"types\" />\n\t</ce>\n</economycore>",
           "summary": "mirror Boss's New folder + MuchFoodPack blocks; register LB_LC_Keys_types.xml",
           "why": "live 2026-12-03 (LB chest keys, Boss: go with that); New folder/MuchFoodPack added by Boss on the server"
+        },
+        {
+          "find": "\t<ce folder=\"CustomTypes/BetterFirstAid_Pouches\">\n\t\t\t<file name=\"Better_First_Aid_Types.xml\" type=\"types\" />\n\t\t</ce>\n",
+          "replace": "\t<ce folder=\"CustomTypes/BetterFirstAid_Pouches\">\n\t\t\t<file name=\"Better_First_Aid_Types.xml\" type=\"types\" />\n\t\t</ce>\n\t<ce folder=\"CustomTypes/Baysic_Bar_Items\">\n\t\t\t<file name=\"Baysic_Bar_types.xml\" type=\"types\" />\n\t\t</ce>\t\n",
+          "summary": "mirror Boss's CustomTypes/Baysic_Bar_Items block",
+          "why": "Boss's live edit; live 2026-12-09 (repo had lagged the server)"
+        },
+        {
+          "find": "\t<ce folder=\"CustomTypes/Nemsis\">\n\t\t\t<file name=\"NM_TYPES.xml\" type=\"types\" />\n\t\t\t<file name=\"NM_CFGSPAWNABLETYPES.xml\" type=\"spawnabletypes\" />\n\t\t</ce>\t\n",
+          "replace": "<!-- \t<ce folder=\"CustomTypes/Nemsis\">\n\t\t\t<file name=\"NM_TYPES.xml\" type=\"types\" />\n\t\t\t<file name=\"NM_CFGSPAWNABLETYPES.xml\" type=\"spawnabletypes\" />\n\t\t</ce> -->\t\n",
+          "summary": "Nemsis block commented out",
+          "why": "Nemsis mod dropped by Boss 2026-12-01; live 2026-12-09 (repo had lagged the server)"
+        },
+        {
+          "find": "\t\t\t<file name=\"maharlikaph_boats_spawnabletypes.xml\" type=\"spawnabletypes\" />\n",
+          "replace": "\t\t\t<file name=\"maharlikaph_boats_spawnabletypes.xml\" type=\"spawnabletypes\" />\n\t\t\t<file name=\"maharlikaph_houses.xml\" type=\"types\" />\n",
+          "summary": "register maharlikaph_houses.xml",
+          "why": "Boss's live edit; live 2026-12-09 (repo had lagged the server)"
+        },
+        {
+          "find": "\t\t<file name=\"VWGolfGTI_types.xml\" type=\"types\" />\n",
+          "replace": "\t\t<file name=\"VWGolfGTI_types.xml\" type=\"types\" />\n\t\t<file name=\"Keys.xml\" type=\"types\" />\n",
+          "summary": "register Keys.xml in the CZ cars folder",
+          "why": "Boss's live edit; live 2026-12-09 (repo had lagged the server)"
+        },
+        {
+          "find": "\t<ce folder=\"CustomTypes/GraffitiZ\">\n\t\t<file name=\"types_graffiti.xml\" type=\"types\" />\n\t</ce>\n",
+          "replace": "",
+          "summary": "GraffitiZ block removed",
+          "why": "removed by Boss on the server; live 2026-12-09 (repo had lagged the server)"
+        },
+        {
+          "find": "\t<ce folder=\"CustomTypes/Mass\">\n\t\t<file name=\"Mass_Bags.xml\" type=\"types\" />\n\t\t<file name=\"Mass_Clothing.xml\" type=\"types\" />\n\t\t<file name=\"Mass_Food.xml\" type=\"types\" />\n\t\t<file name=\"Mass_Military_Items.xml\" type=\"types\" />\n\t\t<file name=\"Mass_Military_Vests.xml\" type=\"types\" />\n\t\t<file name=\"Mass_Misc.xml\" type=\"types\" />\n\t\t<file name=\"Mass_Muzzle.xml\" type=\"types\" />\n\t\t<file name=\"Mass_Short_Types.xml\" type=\"types\" />\n\t\t<file name=\"Mass_Weapon_Attachments.xml\" type=\"types\" />\n\t\t<file name=\"Mass_Weapons.xml\" type=\"types\" />\n\t</ce>\n",
+          "replace": "",
+          "summary": "Mass block removed",
+          "why": "removed by Boss on the server; live 2026-12-09 (repo had lagged the server)"
+        },
+        {
+          "find": "\t<ce folder=\"CustomTypes/New folder\">\n\t\t<file name=\"types (1-12-24).xml\" type=\"types\" />\n\t</ce>\n",
+          "replace": "",
+          "summary": "`New folder` block removed",
+          "why": "removed by Boss on the server; live 2026-12-09 (repo had lagged the server)"
+        },
+        {
+          "find": "</economycore>",
+          "replace": "    <ce folder=\"CustomTypes/Ice_Packs\">\n        <file name=\"types_shgelo.xml\" type=\"types\" />\n    </ce>\n\t<ce folder=\"CustomTypes/AdvancedMedicalSupplies\">\n\t\t<file name=\"types_AMS.xml\" type=\"types\" />\n\t\t<file name=\"cfgspawnabletypes_AMS.xml\" type=\"spawnabletypes\" />\n\t</ce>\n</economycore>",
+          "summary": "mirror Boss's Ice_Packs block; register CustomTypes/AdvancedMedicalSupplies types + spawnabletypes",
+          "why": "Ice_Packs is Boss's live edit; AMS added live 2026-12-09 (Boss OK)"
         }
       ]
     },
