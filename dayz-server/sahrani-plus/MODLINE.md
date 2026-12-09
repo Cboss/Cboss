@@ -71,4 +71,4 @@ BRDK Chupakabra/Dinos/HellHunter/LtlCreature; Zombies_BRDK Mobs-1, ZMB_PACK_02; 
 
 ## Added 2026-11-30
 - BeetleAnimalPack @3736703904 (Beetle_tiger, Beetle_Rhino, One_BlackPanter, One_Camel; key Ysama.bikey)
-- Cheetah @3823913708 (Beetle_Cheetah)
+- ~~Cheetah @3823913708 (Beetle_Cheetah)~~ removed from the server 2026-12-09 (types, event, territories dropped)
