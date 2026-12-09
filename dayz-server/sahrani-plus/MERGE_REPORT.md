@@ -18,7 +18,18 @@ Master sha256 `93c1e2b43f54`. Verification: passed.
 
 ## mapgroupproto.xml
 
-Unchanged copy of `../originals/sahraniplus-economy/mapgroupproto.xml` (sha256 `95bcf9b8d36d`). SahraniPlus economy version: matches the installed SahraniPlus 2.0 terrain (Land_S_* buildings); the older map files use Land_smd_* buildings that aren't in the mod (checked on the server 2026-11-27)
+Patched copy of `../originals/sahraniplus-economy/mapgroupproto.xml` (sha256 `95bcf9b8d36d`) → `mpmissions/dayzOffline.SahraniPlus/mapgroupproto.xml`.
+
+| # | Change | Why |
+|---|---|---|
+| 1 | Wreck_UH1Y: usage Military -> HeliCrashMilitary, lootmax 15 -> 8 | Boss's live edit (heli crash loot); mirrored 2026-12-09 |
+| 2 | Wreck_Mi8_Crashed: usage Military -> HeliCrashMilitary, lootmax 15 -> 8 | Boss's live edit (heli crash loot); mirrored 2026-12-09 |
+| 3 | Land_S_hospital: 2 AMS med chests (AMS_MedChest_Red, AMS_MedChest_Green) | Boss 2026-12-09: place the AMS med chests in Sahrani buildings; live 2026-12-09 |
+| 4 | Land_S_PoliceStation_small: 1 AMS med chest (AMS_MedChest_Red) | Boss 2026-12-09: place the AMS med chests in Sahrani buildings; live 2026-12-09 |
+| 5 | Land_z_FireDep: 1 AMS med chest (AMS_MedChest_Red) | Boss 2026-12-09: place the AMS med chests in Sahrani buildings; live 2026-12-09 |
+| 6 | Land_Z_PoliceStation_big: 1 AMS med chest (AMS_MedChest_Red) | Boss 2026-12-09: place the AMS med chests in Sahrani buildings; live 2026-12-09 |
+
+Master sha256 `d1d41075ff26`. Verification: passed.
 
 ## mapclusterproto.xml
 

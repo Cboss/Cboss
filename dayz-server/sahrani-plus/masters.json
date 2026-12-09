@@ -26,10 +26,48 @@
       "why": "SahraniPlus economy version: matches the installed SahraniPlus 2.0 terrain (Land_S_* buildings); the older map files use Land_smd_* buildings that aren't in the mod (checked on the server 2026-11-27)"
     },
     {
-      "type": "copy",
+      "type": "patch",
       "from": "../originals/sahraniplus-economy/mapgroupproto.xml",
       "output": "mpmissions/dayzOffline.SahraniPlus/mapgroupproto.xml",
-      "why": "SahraniPlus economy version: matches the installed SahraniPlus 2.0 terrain (Land_S_* buildings); the older map files use Land_smd_* buildings that aren't in the mod (checked on the server 2026-11-27)"
+      "why": "SahraniPlus economy version: matches the installed SahraniPlus 2.0 terrain (Land_S_* buildings); the older map files use Land_smd_* buildings that aren't in the mod (checked on the server 2026-11-27)",
+      "edits": [
+        {
+          "find": "\t\t<group name=\"Wreck_UH1Y\" lootmax=\"15\">\n\t\t\t\t<usage name=\"Military\" />\n\t\t\t\t<container name=\"lootFloor\" lootmax=\"15\">\n",
+          "replace": "\t\t<group name=\"Wreck_UH1Y\" lootmax=\"8\">\n\t\t\t\t<usage name=\"HeliCrashMilitary\" />\n\t\t\t\t<container name=\"lootFloor\" lootmax=\"8\">\n",
+          "summary": "Wreck_UH1Y: usage Military -> HeliCrashMilitary, lootmax 15 -> 8",
+          "why": "Boss's live edit (heli crash loot); mirrored 2026-12-09"
+        },
+        {
+          "find": "\t\t<group name=\"Wreck_Mi8_Crashed\" lootmax=\"15\">\n\t\t\t\t<usage name=\"Military\" />\n\t\t\t\t<container name=\"lootFloor\" lootmax=\"15\">\n",
+          "replace": "\t\t<group name=\"Wreck_Mi8_Crashed\" lootmax=\"8\">\n\t\t\t\t<usage name=\"HeliCrashMilitary\" />\n\t\t\t\t<container name=\"lootFloor\" lootmax=\"8\">\n",
+          "summary": "Wreck_Mi8_Crashed: usage Military -> HeliCrashMilitary, lootmax 15 -> 8",
+          "why": "Boss's live edit (heli crash loot); mirrored 2026-12-09"
+        },
+        {
+          "find": "\t\t\t</container>\n\t\t</group>\n\t\t<group name=\"Land_S_hospoda_mesto\"",
+          "replace": "\t\t\t</container>\n\t\t\t<dispatch>\n\t\t\t\t<proxy type=\"AMS_MedChest_Red\" pos=\"22.85 0.87 6.20\" rpy=\"0.0 90.0 0.0\" />\n\t\t\t\t<proxy type=\"AMS_MedChest_Green\" pos=\"-2.95 0.87 7.20\" rpy=\"0.0 -90.0 0.0\" />\n\t\t\t</dispatch>\n\t\t</group>\n\t\t<group name=\"Land_S_hospoda_mesto\"",
+          "summary": "Land_S_hospital: 2 AMS med chests (AMS_MedChest_Red, AMS_MedChest_Green)",
+          "why": "Boss 2026-12-09: place the AMS med chests in Sahrani buildings; live 2026-12-09"
+        },
+        {
+          "find": "\t\t\t</container>\n\t\t</group>\n\t\t<group name=\"Land_S_Sara_Hasic_zbroj\"",
+          "replace": "\t\t\t</container>\n\t\t\t<dispatch>\n\t\t\t\t<proxy type=\"AMS_MedChest_Red\" pos=\"3.25 0.84 -1.40\" rpy=\"0.0 90.0 0.0\" />\n\t\t\t</dispatch>\n\t\t</group>\n\t\t<group name=\"Land_S_Sara_Hasic_zbroj\"",
+          "summary": "Land_S_PoliceStation_small: 1 AMS med chest (AMS_MedChest_Red)",
+          "why": "Boss 2026-12-09: place the AMS med chests in Sahrani buildings; live 2026-12-09"
+        },
+        {
+          "find": "\t\t\t</container>\n\t\t</group>\n\t\t<group name=\"Land_z_guardpost01\"",
+          "replace": "\t\t\t</container>\n\t\t\t<dispatch>\n\t\t\t\t<proxy type=\"AMS_MedChest_Red\" pos=\"9.75 0.92 -7.00\" rpy=\"0.0 90.0 0.0\" />\n\t\t\t</dispatch>\n\t\t</group>\n\t\t<group name=\"Land_z_guardpost01\"",
+          "summary": "Land_z_FireDep: 1 AMS med chest (AMS_MedChest_Red)",
+          "why": "Boss 2026-12-09: place the AMS med chests in Sahrani buildings; live 2026-12-09"
+        },
+        {
+          "find": "\t\t\t</container>\n\t\t</group>\n\t\t<group name=\"Land_z_helipad_medic\"",
+          "replace": "\t\t\t</container>\n\t\t\t<dispatch>\n\t\t\t\t<proxy type=\"AMS_MedChest_Red\" pos=\"5.40 0.86 -7.20\" rpy=\"0.0 180.0 0.0\" />\n\t\t\t</dispatch>\n\t\t</group>\n\t\t<group name=\"Land_z_helipad_medic\"",
+          "summary": "Land_Z_PoliceStation_big: 1 AMS med chest (AMS_MedChest_Red)",
+          "why": "Boss 2026-12-09: place the AMS med chests in Sahrani buildings; live 2026-12-09"
+        }
+      ]
     },
     {
       "type": "copy",
