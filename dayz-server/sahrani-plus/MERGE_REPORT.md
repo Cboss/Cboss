@@ -1740,8 +1740,9 @@ Patched copy of `../originals/sahrani-plus/cfglimitsdefinition.xml` (sha256 `587
 |---|---|---|
 | 1 | define usages `Historical` and `Underground` | used by the SahraniPlus mapgroupproto and types; the 2:07 boot logged 18 'Unknown usage' for them |
 | 2 | define category `vehicleparts` | used by the SahraniPlus mapgroupproto; the 2:07 boot logged 51 'Unknown category' |
+| 3 | +usage HeliCrashMilitary | Defined on the live server (heli crash wreck loot uses it); repo copy was missing it. Found 2026-12-08; exact live placement to be mirrored when the server is reachable |
 
-Master sha256 `20d7248efc23`. Verification: passed.
+Master sha256 `e12be89cb6c3`. Verification: passed.
 
 ## food_types.xml
 
@@ -1933,8 +1934,26 @@ Patched copy of `../originals/sahrani-plus/CustomTypes/OH_Mods/OH_Clothing_types
 |---|---|---|
 | 1 | commented out 7 types: OH_double_Armband_Blue, OH_double_Armband_Green, OH_double_Armband_Orange, OH_double_Armband_Pink, OH_double_Armband_Red, OH_double_Armband_White, OH_double_Armband_Yellow | CE logs 'does not exist' for these on the 11/28 boots: the classes are not in the current OH build. Commented out to quiet the log (Boss, 2026-11-28 14:36) |
 | 2 | add 173 new OH classes from the author's list | Boss 2026-11-30 20:54: add the new Pack 7 OH items; settings copied from the closest existing OH item, patches/armbands common, top armour nominal 1; admin/invisible/joke/unfinished items left out. Live 73058109; 21:03 Boss: 36 that copied nominal 0 raised to nominal 2 / min 1; 22:56 Boss: 25 author-list names not in the OH build removed |
+| 3 | OH_Tactical_Belt_holder_black: min 5 -> 1 (nominal 1) | Boss 2026-12-07: min 5 was above nominal 1 (weekly check flag); set min 1 |
+| 4 | OH_Tactical_Belt_holder_green: min 5 -> 1 (nominal 1) | Boss 2026-12-07: min 5 was above nominal 1 (weekly check flag); set min 1 |
+| 5 | OH_Tactical_Belt_holder_Tan: min 5 -> 1 (nominal 1) | Boss 2026-12-07: min 5 was above nominal 1 (weekly check flag); set min 1 |
+| 6 | OH_leg_belt_black: min 5 -> 1 (nominal 1) | Boss 2026-12-07: min 5 was above nominal 1 (weekly check flag); set min 1 |
+| 7 | OH_leg_belt_camo: min 5 -> 1 (nominal 1) | Boss 2026-12-07: min 5 was above nominal 1 (weekly check flag); set min 1 |
+| 8 | OH_military_belt_black: min 5 -> 1 (nominal 1) | Boss 2026-12-07: min 5 was above nominal 1 (weekly check flag); set min 1 |
+| 9 | OH_pouch_belt_black: min 5 -> 1 (nominal 1) | Boss 2026-12-07: min 5 was above nominal 1 (weekly check flag); set min 1 |
+| 10 | OH_pouch_belt_camo: min 5 -> 1 (nominal 1) | Boss 2026-12-07: min 5 was above nominal 1 (weekly check flag); set min 1 |
+| 11 | OH_pouch_belt_multicam: min 5 -> 1 (nominal 1) | Boss 2026-12-07: min 5 was above nominal 1 (weekly check flag); set min 1 |
+| 12 | OH_pouch_belt_DM: min 5 -> 1 (nominal 1) | Boss 2026-12-07: min 5 was above nominal 1 (weekly check flag); set min 1 |
+| 13 | OH_Tactical_Belt_black: min 5 -> 1 (nominal 1) | Boss 2026-12-07: min 5 was above nominal 1 (weekly check flag); set min 1 |
+| 14 | OH_Tactical_Belt_Camo: min 5 -> 1 (nominal 1) | Boss 2026-12-07: min 5 was above nominal 1 (weekly check flag); set min 1 |
+| 15 | OH_Tactical_Belt_green: min 5 -> 1 (nominal 1) | Boss 2026-12-07: min 5 was above nominal 1 (weekly check flag); set min 1 |
+| 16 | OH_Tactical_Belt_Tan: min 5 -> 1 (nominal 1) | Boss 2026-12-07: min 5 was above nominal 1 (weekly check flag); set min 1 |
+| 17 | OH_mil_jacket_tan: +usage HeliCrashMilitary | Boss's own live edit, kept (Boss 2026-12-08: "keep the tags") |
+| 18 | OH_mil_jacket_black: +usage HeliCrashMilitary | Boss's own live edit, kept (Boss 2026-12-08: "keep the tags") |
+| 19 | OH_mil_pants_tan: +usage HeliCrashMilitary | Boss's own live edit, kept (Boss 2026-12-08: "keep the tags") |
+| 20 | OH_tactical_pants_Green: +usage HeliCrashMilitary | Boss's own live edit, kept (Boss 2026-12-08: "keep the tags") |
 
-Master sha256 `26818faa1739`. Verification: passed.
+Master sha256 `4352c59c4bea`. Verification: passed.
 
 ## Advanced_Teleports_types.xml
 

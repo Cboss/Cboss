@@ -89,6 +89,7 @@
         <usage name="DRS"/>
         <usage name="Historical"/>
         <usage name="Underground"/>
+        <usage name="HeliCrashMilitary"/>
     </usageflags>
     <valueflags>
         <value name="Tier1"/>
